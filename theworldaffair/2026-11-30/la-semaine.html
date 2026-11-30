@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="/theworldaffair/2026-11-30/">
+<title>Le Volte-Face — La semaine du 23 au 29 novembre — The World Affair</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=UnifrakturMaguntia&display=swap');
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { font-family: 'Libre Baskerville', Georgia, 'Times New Roman', serif; background: #f4f1eb; color: #1a1714; line-height: 1.6; -webkit-font-smoothing: antialiased; min-height: 100vh; }
+::selection { background: #2d4a5e; color: #f4f1eb; }
+a { color: inherit; text-decoration: none; transition: color 0.15s; }
+a:hover { color: #3a5a6a; }
+.masthead { text-align: center; padding: 40px 24px 0; border-bottom: 4px double #b5ad9f; }
+.masthead-rule-top { display: flex; align-items: center; gap: 14px; font-size: 9px; color: #8a847a; letter-spacing: 3px; text-transform: uppercase; margin-bottom: 16px; }
+.masthead-rule-top::before, .masthead-rule-top::after { content: ''; flex: 1; height: 1px; background: #c8c0b4; }
+.masthead-title { font-family: 'UnifrakturMaguntia', 'Playfair Display', serif; font-size: 52px; font-weight: 400; letter-spacing: 2px; color: #1a1714; line-height: 1; margin: 0; }
+.masthead-title a { text-decoration: none; color: inherit; }
+.masthead-meta { display: flex; justify-content: center; align-items: center; gap: 20px; font-size: 11px; color: #8a847a; letter-spacing: 1px; text-transform: uppercase; margin-top: 14px; padding-bottom: 16px; }
+.masthead-dot { color: #c8c0b4; }
+.masthead-version { font-size: 10px; color: #8b3a3a; font-style: italic; letter-spacing: 1.5px; padding-bottom: 14px; }
+.cluster-tag { font-size: 11px; color: #1a1714; letter-spacing: 2px; text-transform: uppercase; padding-bottom: 12px; font-family: 'Playfair Display', serif; font-weight: 700; }
+.nav-bar { display: flex; justify-content: center; gap: 0; border-bottom: 1px solid #c8c0b4; background: #ede9e1; padding: 0; flex-wrap: wrap; }
+.nav-link { padding: 10px 18px; font-family: 'Libre Baskerville', serif; font-size: 11px; color: #4a4540; text-decoration: none; text-transform: uppercase; letter-spacing: 1.5px; border-right: 1px solid #c8c0b4; transition: all 0.15s; }
+.nav-link:first-child { border-left: 1px solid #c8c0b4; }
+.nav-link:hover { background: #e6e1d8; color: #1a1714; }
+.nav-link.active { background: #1a1714; color: #f4f1eb; }
+.page { max-width: 1100px; margin: 0 auto; padding: 0 24px; }
+.section-divider { display: flex; align-items: center; gap: 14px; margin: 32px 0 24px; font-size: 10px; color: #8a847a; letter-spacing: 3px; text-transform: uppercase; }
+.section-divider::before, .section-divider::after { content: ''; flex: 1; height: 1px; background: #c8c0b4; }
+.flash-box { background: #ede9e1; border: 1px solid #c8c0b4; border-left: 4px solid #8b3a3a; padding: 20px 24px; margin: 28px 0; }
+.flash-title { font-family: 'Playfair Display', serif; font-size: 14px; font-weight: 900; text-transform: uppercase; letter-spacing: 2px; color: #8b3a3a; margin-bottom: 12px; }
+.flash-box ul { margin: 0; padding-left: 18px; }
+.flash-box li { font-size: 13px; color: #4a4540; line-height: 1.7; margin-bottom: 8px; list-style-type: '\2014 '; }
+.flash-box li strong { color: #1a1714; }
+.flash-box a { color: #3a5a6a; text-decoration: underline; text-underline-offset: 2px; }
+.hub-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 0; border-top: 2px solid #1a1714; border-bottom: 1px solid #c8c0b4; }
+.hub-card { padding: 20px 20px 18px; border-bottom: 1px solid #c8c0b4; border-right: 1px solid #c8c0b4; text-decoration: none; color: inherit; transition: background 0.15s; position: relative; }
+.hub-card:hover { background: #ede9e1; }
+.hub-card-overline { font-size: 10px; text-transform: uppercase; letter-spacing: 2px; font-weight: 700; margin-bottom: 6px; }
+.hub-card-title { font-family: 'Playfair Display', serif; font-size: 18px; font-weight: 700; line-height: 1.3; margin-bottom: 8px; }
+.hub-card-excerpt { font-size: 13px; color: #4a4540; line-height: 1.6; font-style: italic; }
+.hub-card-arrow { position: absolute; top: 20px; right: 16px; font-size: 16px; color: #c8c0b4; }
+.article-header { padding: 32px 0 20px; border-bottom: 2px solid #1a1714; margin-bottom: 28px; }
+.article-overline { font-size: 11px; text-transform: uppercase; letter-spacing: 2px; font-weight: 700; margin-bottom: 8px; }
+.article-title { font-family: 'Playfair Display', serif; font-size: 32px; font-weight: 900; line-height: 1.2; margin-bottom: 8px; }
+.article-date { font-size: 12px; color: #8a847a; text-transform: uppercase; letter-spacing: 1px; }
+.article-body { max-width: 780px; padding-bottom: 40px; }
+.article-body h1 { font-family: 'Playfair Display', serif; font-size: 24px; font-weight: 900; margin: 28px 0 12px; padding-bottom: 6px; border-bottom: 2px solid #1a1714; }
+.article-body h2 { font-family: 'Playfair Display', serif; font-size: 19px; font-weight: 700; margin: 28px 0 10px; padding-bottom: 4px; border-bottom: 1px solid #c8c0b4; }
+.article-body h3 { font-family: 'Playfair Display', serif; font-size: 16px; font-weight: 700; margin: 22px 0 8px; }
+.article-body p { font-size: 14px; color: #4a4540; margin-bottom: 12px; line-height: 1.75; }
+.article-body strong { color: #1a1714; }
+.article-body em { font-style: italic; }
+.article-body a { color: #3a5a6a; text-decoration: underline; text-underline-offset: 2px; font-weight: 600; }
+.article-body a:hover { color: #8b3a3a; }
+.article-body ul, .article-body ol { margin: 10px 0 14px 24px; font-size: 14px; color: #4a4540; }
+.article-body li { margin-bottom: 6px; line-height: 1.65; }
+.article-body blockquote { border-left: 3px solid #b5ad9f; padding: 12px 18px; margin: 14px 0; background: #ede9e1; font-size: 13px; color: #4a4540; line-height: 1.7; font-style: italic; }
+.article-body hr { border: none; border-top: 1px solid #c8c0b4; margin: 20px 0; }
+.article-body table { width: 100%; border-collapse: collapse; font-size: 12px; margin: 18px 0; background: #fafaf6; border: 1px solid #c8c0b4; }
+.article-body th { text-align: left; padding: 10px 12px; font-size: 10px; text-transform: uppercase; letter-spacing: 1px; color: #1a1714; border-bottom: 2px solid #1a1714; font-weight: 700; background: #ede9e1; font-family: 'Playfair Display', serif; }
+.article-body td { padding: 10px 12px; border-bottom: 1px solid #c8c0b4; vertical-align: top; }
+.article-body td:first-child { font-weight: 700; color: #1a1714; font-size: 12.5px; }
+.article-body td:nth-child(2) { font-family: 'Playfair Display', serif; font-weight: 700; font-size: 13px; color: #1a1714; }
+.article-body tr:last-child td { border-bottom: none; }
+.bottom-nav { display: flex; justify-content: space-between; align-items: center; margin-top: 32px; padding: 16px 0; border-top: 2px solid #b5ad9f; gap: 16px; }
+.bottom-nav a { font-size: 13px; color: #4a4540; text-decoration: none; padding: 8px 0; transition: color 0.15s; flex: 1; max-width: 48%; }
+.bottom-nav a:nth-child(2) { text-align: right; }
+.bottom-nav a:hover { color: #1a1714; }
+.bottom-nav-label { display: block; font-size: 9px; color: #8a847a; text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 2px; }
+.bottom-nav-title { font-family: 'Playfair Display', serif; font-weight: 600; font-size: 14px; }
+.site-footer { text-align: center; padding: 24px; margin-top: 24px; border-top: 4px double #b5ad9f; font-family: 'Playfair Display', serif; font-size: 10px; color: #8a847a; letter-spacing: 2px; text-transform: uppercase; }
+@media (max-width: 700px) { .masthead-title { font-size: 44px; } .masthead { padding: 24px 16px 0; } .nav-bar { flex-wrap: wrap; } .nav-link { flex: 1 0 33%; text-align: center; border-right: none; border-bottom: 1px solid #c8c0b4; } .hub-grid { grid-template-columns: 1fr; } .hub-card { border-right: none; } .article-title { font-size: 24px; } .article-body { max-width: 100%; } .page { padding: 0 16px; } .bottom-nav { flex-direction: column; } .bottom-nav a { max-width: 100%; } }
+@media print { .nav-bar, .bottom-nav, #ps-save-btn, #ps-panel, #ps-toggle { display: none !important; } body { background: white; } .masthead-title { font-size: 36px; } }
+
+.article-body .twa-emap { width: 100%; border-collapse: collapse; font-size: 12px; margin: 18px 0 6px; background: #fafaf6; border: 1px solid #c8c0b4; }
+.article-body .twa-emap th { text-align: left; padding: 8px 10px; font-size: 9px; text-transform: uppercase; letter-spacing: .8px; color: #1a1714; border-bottom: 2px solid #1a1714; background: #ede9e1; font-family: 'Libre Baskerville', Georgia, serif; font-weight: 700; }
+.article-body .twa-emap td { padding: 8px 10px; border-bottom: 1px solid #c8c0b4; vertical-align: top; color: #4a4540; font-family: 'Libre Baskerville', Georgia, serif; font-size: 12px; font-weight: 400; }
+.article-body .twa-emap td:first-child { color: #1a1714; font-weight: 700; }
+.article-body .twa-emap td.twa-emap-g { text-align: center; }
+.article-body .twa-emap tr:last-child td { border-bottom: none; }
+.article-body .twa-emap a { color: #3a5a6a; text-decoration: underline; text-underline-offset: 2px; font-weight: 600; }
+.article-body .twa-grade { font-family: 'Playfair Display', serif; font-weight: 900; font-size: 15px; }
+.article-body .twa-emap-key { font-size: 10.5px; color: #8a847a; line-height: 1.5; margin: 0 0 14px; font-style: normal; }
+.article-body .g-a { color: #3d6b4f; } .article-body .g-b { color: #3a5a6a; } .article-body .g-c { color: #7a6a2e; } .article-body .g-d { color: #7a5230; }
+.article-body .twa-cuibono { display: grid; grid-template-columns: repeat(3, 1fr); border: 1px solid #1a1714; background: #faf8f3; margin: 18px 0; }
+.article-body .twa-cuibono .c { padding: 12px 14px; border-right: 1px solid #c8c0b4; }
+.article-body .twa-cuibono .c:last-child { border-right: none; }
+.article-body .twa-cuibono .h { font-family: 'Playfair Display', serif; font-size: 10px; letter-spacing: 1.5px; text-transform: uppercase; color: #8b3a3a; margin-bottom: 6px; }
+.article-body .twa-cuibono .v { font-size: 12.5px; color: #1a1714; line-height: 1.55; }
+.article-body .twa-wonder { border: 2px solid #1a1714; background: #f4f1eb; padding: 18px 22px; margin: 18px 0; text-align: center; }
+.article-body .twa-wonder-lab { font-family: 'Playfair Display', serif; font-size: 10px; letter-spacing: 2px; text-transform: uppercase; color: #8b3a3a; }
+.article-body .twa-wonder-fact { font-family: 'Playfair Display', serif; font-size: 18px; font-weight: 700; line-height: 1.4; margin: 8px 0; color: #1a1714; }
+.article-body .twa-wonder-why { font-size: 12px; color: #4a4540; font-style: italic; }
+.article-body .twa-tape { width: 100%; border-collapse: collapse; font-size: 12px; margin: 18px 0; background: #fafaf6; border: 1px solid #c8c0b4; }
+.article-body .twa-tape th { text-align: left; padding: 8px 10px; font-size: 9px; text-transform: uppercase; letter-spacing: .8px; color: #1a1714; border-bottom: 2px solid #1a1714; background: #ede9e1; font-family: 'Libre Baskerville', Georgia, serif; font-weight: 700; }
+.article-body .twa-tape td { padding: 8px 10px; border-bottom: 1px solid #c8c0b4; vertical-align: middle; color: #4a4540; font-family: 'Libre Baskerville', Georgia, serif; font-weight: 400; }
+.article-body .twa-tape td:first-child { color: #1a1714; font-weight: 700; }
+.article-body .twa-tape tr:last-child td { border-bottom: none; }
+.article-body .twa-tape .twa-lvl { font-family: 'Playfair Display', serif; font-weight: 700; font-size: 13px; color: #1a1714; }
+.article-body .twa-tape .twa-up { color: #3d6b4f; font-weight: 700; }
+.article-body .twa-tape .twa-down { color: #8b3a3a; font-weight: 700; }
+.article-body .twa-tape .twa-regime { font-size: 10px; color: #4a4540; text-transform: uppercase; letter-spacing: .4px; }
+.article-body .twa-pctbar { display: inline-block; width: 70px; height: 9px; background: #e6e1d8; border: 1px solid #c8c0b4; position: relative; vertical-align: middle; }
+.article-body .twa-pctbar i { position: absolute; top: -2px; width: 2px; height: 13px; background: #1a1714; }
+.article-body .twa-pctn { font-family: 'SF Mono','Courier New',monospace; font-size: 10px; color: #8a847a; }
+
+.article-body .twa-verdict { display: inline-flex; align-items: baseline; gap: 9px; margin: 2px 0 16px; padding: 3px 11px 4px; border: 1px solid currentColor; border-left-width: 3px; border-radius: 1px; }
+.article-body .twa-verdict .v { font-family: 'Playfair Display', serif; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.8px; }
+.article-body .twa-verdict .n { font-family: 'Libre Baskerville', Georgia, serif; font-size: 9.5px; letter-spacing: .5px; text-transform: uppercase; color: #8a847a; }
+.article-body .twa-verdict--ok  { color: #3d6b4f; }
+.article-body .twa-verdict--chk { color: #9a6f1a; }
+.article-body .twa-verdict--no  { color: #8b3a3a; }
+.article-body .twa-deck { font-family: 'Playfair Display', serif; font-style: italic; font-size: 17px; line-height: 1.5; color: #4a4540; border-left: 3px solid #8b3a3a; padding: 2px 0 2px 16px; margin: 0 0 22px; }
+.article-body .twa-pull { font-family: 'Playfair Display', serif; font-size: 20px; font-weight: 700; line-height: 1.35; color: #1a1714; text-align: center; margin: 26px auto; padding: 14px 0; border-top: 2px solid #1a1714; border-bottom: 2px solid #1a1714; max-width: 600px; }
+</style>
+</head>
+<body><header class="masthead">
+  <div class="masthead-rule-top"><span>Rather than news that sells &mdash; give me the truth</span></div>
+  <h1 class="masthead-title"><a href="../index.html">The World Affair</a></h1>
+  <div class="masthead-meta">
+    <span>Lundi 30 Novembre 2026</span><span class="masthead-dot">&bull;</span>
+    <span>Edition N&deg;189</span><span class="masthead-dot">&bull;</span>
+    <span>NEXUS Intelligence</span>
+  </div>
+  <div class="cluster-tag">Cluster du jour &middot; Le Volte-Face</div>
+  <div class="masthead-version">v1.1 &mdash; hebdo</div>
+</header><nav class="nav-bar"><a class="nav-link" href="../2026-11-30.html">Première Page</a><a class="nav-link active" href="la-semaine.html">Synthèse</a><a class="nav-link" href="../archive.html">Archives</a></nav><div class="page"><div class="article-header">
+  <div class="article-overline" style="color:#8b3a3a">La Semaine</div>
+  <h1 class="article-title">Le Volte-Face &mdash; La semaine du 23 au 29 novembre</h1>
+  <div class="article-date">Lundi 30 Novembre 2026 &mdash; Edition N&deg;189</div>
+</div><div class="article-body">
+<p class="twa-deck">Dimanche 22 novembre, le monde entier savait que Jensen Huang ne redeviendrait pas directeur général de Nvidia — son propre conseil d'administration l'avait écrit noir sur blanc cinq jours plus tôt. Le lendemain, ce même conseil a voté, à l'unanimité, pour le réintégrer. La nouvelle a porté, à elle seule, une bonne part de la meilleure semaine boursière de Wall Street en plus d'un an — pendant que vingt-deux attaques recensées dans le détroit d'Ormuz en un seul mois disaient l'inverse de toute désescalade, qu'une fusée européenne mettait trente-six satellites en orbite dans l'indifférence générale, et qu'une épidémie déjà la plus grande de son histoire continuait de grandir sans qu'aucun chiffre boursier ne la fasse bouger.</p>
+<p>Rien, cette semaine, n'est resté là où on l'avait laissé la semaine précédente. Un conseil d'administration qui disait non dit oui. Un marché qui s'effondrait depuis quatre séances rebondit de plus de 5 % en cinq jours — sur la foi d'une décision que ce même marché jugeait, sept jours plus tôt, définitivement exclue. Une guerre qu'on espérait voir se calmer dans le détroit le plus stratégique du monde atteint son rythme d'attaques le plus soutenu depuis son déclenchement.</p>
+<p>Six récits, un seul motif : chaque fois que quelqu'un a déclaré, cette semaine, que quelque chose était réglé, la semaine suivante — parfois le jour suivant — a prouvé le contraire. D'où le nom retenu ici : Le Volte-Face.</p>
+<hr>
+<h2>Les Sept Jours</h2>
+
+<h3>I. Le conseil qui a dit non, puis oui</h3>
+<p class="twa-verdict twa-verdict--ok"><span class="v">Confirmé</span><span class="n">dépôt SEC 8-K + communiqué officiel &middot; T0</span></p>
+<p>Le 23 novembre, Nvidia a déposé auprès de la SEC un formulaire 8-K annonçant que son conseil d'administration avait voté à l'unanimité, la veille, pour réintégrer Jensen Huang comme président, directeur général et membre du conseil, avec effet immédiat <a href="https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm" target="_blank" rel="noopener">[T0 SEC, dépôt 8-K du 23/11]</a> <a href="https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director" target="_blank" rel="noopener">[T0 Nvidia, communiqué]</a>. « Le conseil croit que Jensen est la bonne personne pour diriger Nvidia », a déclaré le président du conseil Harvey Jones ; Huang lui-même a déclaré : « Je suis honoré de revenir chez NVIDIA et de diriger l'une des entreprises technologiques les plus déterminantes au monde. » Colette Kress, directrice générale par intérim depuis le 12 novembre, redevient directrice financière.</p>
+<p>Six jours plus tôt, exactement le contraire avait été annoncé : le 17 novembre, le même conseil avait fait savoir qu'il n'envisageait « pas » de réintégrer Huang, et avait mandaté un cabinet de recrutement pour lui trouver un successeur permanent <a href="https://www.scmp.com/tech/article/3374812/nvidia-board-says-it-has-no-plans-reinstate-jensen-huang-ceo" target="_blank" rel="noopener">[T3 SCMP, 17/11]</a>. Entre les deux annonces : aucun nouvel élément public n'explique le renversement, hormis la mention, dans le communiqué du 23, d'« échanges avec de hauts responsables du gouvernement américain » ayant convaincu le conseil que la réintégration ne posait aucun risque pour la sécurité nationale.</p>
+<p>Ce risque n'est pas une figure de style. Huang avait démissionné le 12 novembre après avoir reconnu une liaison extraconjugale avec Alice Huang, une cadre de la société singapourienne Megaspeed — que des responsables américains suspectent d'entretenir des liens avec le renseignement chinois, une allégation non établie à ce jour <a href="https://gulftoday.ae/news/2026/11/12/nvidia-ceo-jensen-huang-resigns-after-his-affair-raises-national-security-concerns" target="_blank" rel="noopener">[T3 Gulf Today, 12/11]</a>. Megaspeed est elle-même soupçonnée de contourner les contrôles américains à l'exportation de puces graphiques vers la Chine. Le ministère américain du Commerce avait transmis le dossier à la Justice « il y a plus d'un an », selon Kevin Hassett, directeur du Conseil économique national, qui défendait la réintégration dimanche sur CNN <a href="https://www.thenationalnews.com/news/us/2026/11/29/jensen-huang-nvidia-kevin-hassett/" target="_blank" rel="noopener">[T3 The National, 29/11]</a>.</p>
+<p>La riposte politique n'a pas tardé. Le sénateur républicain Pete Ricketts a jugé que Huang « n'a aucune crédibilité » et a « franchi une ligne éthique nette » ; le représentant républicain Michael McCaul a qualifié l'intervention de Donald Trump en faveur du retour de Huang de « risque pour la sécurité nationale » ; la sénatrice démocrate Elizabeth Warren a parlé de décision « irresponsable » et réclame toujours de savoir ce que recouvrent exactement les « échanges » invoqués par Nvidia <a href="https://www.thenationalnews.com/news/us/2026/11/29/jensen-huang-nvidia-kevin-hassett/" target="_blank" rel="noopener">[T3 The National]</a>. Trump, interrogé devant Mar-a-Lago jeudi, a tranché à sa manière : « Sur la base de ce que je sais et je crois, je pense qu'il va très bien. » Hassett, lui, a balayé la crainte d'une fuite de technologie vers Pékin : « Ces puces seront bientôt dépassées et reproduites par de meilleures puces. »</p>
+<p><strong>De l'autre côté du trade :</strong> chaque jour où Huang reste en poste profite aux actions de semi-conducteurs qui avaient chuté sur l'incertitude de succession — et coûte, en crédibilité, au camp qui soutenait que la sécurité nationale devait primer sur la continuité actionnariale.</p>
+<p><strong>Verdict :</strong> un conseil d'administration ne renverse pas une position aussi tranchée en six jours sans une pression qui dépasse ses propres délibérations internes — que cette pression vienne de la Maison Blanche, comme le revendique Trump lui-même, ou des actionnaires, la conclusion que la réintégration « ne pose aucun risque » a été rendue par les mêmes personnes qui emploient Huang, pas par l'enquête du ministère de la Justice, toujours ouverte.</p>
+<p><strong>Ce qui reste opaque :</strong> la nature exacte des « échanges » avec le gouvernement que Nvidia invoque pour justifier son changement d'avis — une question posée publiquement par Elizabeth Warren et restée sans réponse à l'heure d'écrire ces lignes.</p>
+
+<h3>II. Wall Street : la pire semaine, puis la meilleure</h3>
+<p class="twa-verdict twa-verdict--chk"><span class="v">À vérifier</span><span class="n">données de marché corroborées + 1 lien causal contesté &middot; T3</span></p>
+<p>Vendredi 20 novembre, le S&amp;P 500 avait clôturé à 6 910,39 points après une semaine en chute de 8,6 % — l'une des pires de l'année. Sept jours plus tard, vendredi 27 novembre, l'indice clôturait à 7 297,49 points, en hausse de 5,6 % sur la semaine : sa meilleure performance hebdomadaire depuis avril 2025 <a href="https://usabusinesstimes.com/sp-500-just-posted-its-best-week-in-19-months-a-5-6-gain/" target="_blank" rel="noopener">[T3 USA Business Times]</a> <a href="https://www.foxbusiness.com/markets/wall-street-stages-major-comeback-thanksgiving-shortened-trading-week" target="_blank" rel="noopener">[T3 Fox Business]</a>. Le Nasdaq Composite a fait mieux encore, autour de +6,7 % sur la semaine <a href="https://swingfolio.com/daily/us/2026-11-28/weekend" target="_blank" rel="noopener">[T3 Swingfolio, agrégateur de données]</a>.</p>
+<p>Plusieurs titres de presse financière attribuent une partie de ce rebond au retour de Jensen Huang, qui aurait « ravivé le sentiment favorable au pari sur l'intelligence artificielle » <a href="https://particle.news/story/wall-street-rebounds-as-ai-and-chip-stocks-drive-biggest-weekly-gain-since-april-2025" target="_blank" rel="noopener">[T3 Particle News]</a> <a href="https://www.theepochtimes.com/business/wall-street-review-stocks-rebound-in-holiday-week-as-ai-trade-revives-6130228" target="_blank" rel="noopener">[T3 Epoch Times]</a>. Nvidia elle-même avait clôturé à 150,96 $ le 18 novembre, en recul de 29 % depuis son pic annuel <a href="https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-november-19-2026/" target="_blank" rel="noopener">[T3 HeyGoTrade]</a> — mais aucune source consultée ne fournit sa clôture précise pour le 27 novembre, ce qui empêche de mesurer isolément l'effet de sa réintégration sur son propre cours cette semaine.</p>
+<p>Le rebond s'est produit malgré, et non grâce à, la politique monétaire : les données publiées cette semaine montrent une croissance du PIB américain révisée nettement à la hausse et une inflation d'octobre en accélération, poussant les marchés à anticiper presque pleinement une hausse des taux de la Fed en décembre plutôt qu'une baisse — le gouverneur Christopher Waller a même évoqué un relèvement d'un demi-point <a href="https://www.theepochtimes.com/business/wall-street-review-stocks-rebound-in-holiday-week-as-ai-trade-revives-6130228" target="_blank" rel="noopener">[T3 Epoch Times]</a>. L'indice de volatilité VIX, lui, est retombé de 33,66 % sur la semaine à 23,81 selon cette même source — un chiffre que nous n'avons pas pu recouper auprès d'une deuxième source indépendante.</p>
+<p>Le bitcoin a vécu son propre épisode de volatilité : tombé à un plus bas de 62 029 $ le 15 novembre, il a entamé une tentative de rebond vers la fin du mois, pendant que plusieurs analystes évoquaient, le 26 novembre, un possible point bas après une baisse d'environ 20 % sur le mois de novembre — son pire mois depuis près de sept ans selon ces mêmes analystes <a href="https://www.fxstreet.com/cryptocurrencies/news/bitcoin-price-bottom-due-this-week-with-btc-down-20-in-november-202511260943" target="_blank" rel="noopener">[T3 FXStreet, 26/11]</a>. Aucune clôture hebdomadaire précise n'a pu être recoupée pour la semaine du 23 au 27 novembre.</p>
+<p><strong>Conséquence opérable (7-30j) :</strong> un rebond construit sur le volte-face d'un seul conseil d'administration est, par construction, suspendu à ce que cet homme dira devant le Congrès cette semaine — un faux pas à l'audition sénatoriale de jeudi suffirait à inverser le mouvement aussi vite qu'il est apparu.</p>
+<p><strong>Verdict :</strong> le chiffre de la semaine (+5,6 %) est réel et recoupé par plusieurs sources indépendantes ; l'attribuer, comme le font plusieurs titres, à la seule réintégration de Jensen Huang confond un déclencheur avec une cause — l'inquiétude sur la soutenabilité des dépenses d'IA, qui avait provoqué l'effondrement des deux semaines précédentes, n'a disparu nulle part.</p>
+
+<h3>III. Le détroit qui ne désescalade jamais</h3>
+<p class="twa-verdict twa-verdict--ok"><span class="v">Confirmé</span><span class="n">données UKMTO/JMIC + déclarations CENTCOM &middot; T0/T3</span></p>
+<p>Le 22 novembre, une analyse des données de l'UKMTO par CNN établissait qu'au moins vingt-deux attaques avaient été recensées dans le détroit d'Ormuz depuis le début du mois de novembre — le deuxième total mensuel le plus élevé depuis le début de la guerre iranienne <a href="https://www.cnn.com/2026/11/22/middleeast/hormuz-attacks-highest-levels-iran-war-intl" target="_blank" rel="noopener">[T3 CNN, 22/11]</a>. Deux jours plus tard, Al Jazeera rapportait que le trafic pétrolier dans le détroit avait chuté de 40 % — la question posée par son titre, « la campagne de tankers de l'Iran fonctionne-t-elle ? », restait ouverte <a href="https://www.aljazeera.com/news/2026/11/24/hormuz-oil-traffic-is-down-40-percent-are-irans-tanker-attacks-working" target="_blank" rel="noopener">[T3 Al Jazeera, 24/11]</a>.</p>
+<p>La fin de semaine n'a rien apaisé. Le 28 novembre, de nouvelles explosions de tankers étaient signalées <a href="https://newslantern.com/news/25760/2026-11-28/iran-reports-fresh-tanker-explosions-as-hormuz-attacks-intensify" target="_blank" rel="noopener">[T3 NewsLantern, 28/11]</a>. Le 30, l'IRGC revendiquait un troisième tanker touché par une mine navale près de l'île de Ghanam, abandonné après une explosion suivie d'un incendie sévère ; le CENTCOM a de son côté annoncé avoir frappé un véhicule de surface sans pilote iranien pris en train de mouiller des mines dans le détroit <a href="https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html" target="_blank" rel="noopener">[T0/T3 CNBC, 30/11]</a>. Le décompte JMIC, cité par Asharq Al-Awsat, recense dix-sept tankers touchés dans le détroit en novembre ; le baril de Brent valait 95,44 $ ce même 30 novembre, et le détroit restait, selon cette agence, « effectivement fermé » <a href="https://straits.live/briefs/2026-11-30" target="_blank" rel="noopener">[T3 Straits Daily Brief, 30/11]</a>.</p>
+<p><strong>De l'autre côté du trade :</strong> armateurs et assureurs absorbent des primes de risque de guerre qui ne redescendent pas, pendant que les deux comptages concurrents — UKMTO et JMIC — s'accordent au moins sur un point : la tendance de la semaine est à la hausse, pas à la baisse.</p>
+<p><strong>Verdict :</strong> tout espoir d'accalmie dans le détroit le plus stratégique du monde s'est dissipé cette semaine — par tous les comptages indépendants consultés, novembre se classe parmi les mois les plus violents du conflit, et les trois derniers jours de la fenêtre étudiée ici ont été les plus chargés, pas les plus calmes.</p>
+
+<h3>IV. Berlin sans Moscou</h3>
+<p class="twa-verdict twa-verdict--chk"><span class="v">À vérifier</span><span class="n">positions officielles, aucune contre-source indépendante &middot; T3</span></p>
+<p>Le format posé la semaine précédente n'a pas évolué de façon vérifiable durant celle-ci. Le 19 novembre, une quarantaine de pays alliés de l'Ukraine s'étaient réunis à Berlin au lendemain de pourparlers trilatéraux Trump-Poutine-Xi, Vladimir Poutine ayant averti depuis la Chine qu'« il n'y a aucune perspective de pourparlers immédiats » avec Kyiv <a href="https://www.thenationalnews.com/news/europe/2026/11/19/berlin-hosts-zelenskyy-as-putin-cools-on-direct-talks/" target="_blank" rel="noopener">[T3 The National, 19/11]</a>. Le chancelier allemand Friedrich Merz a répété que des pourparlers américano-russes excluant Kyiv et l'Europe « ne réussiraient pas » <a href="https://www.thelocal.de/20261119/ukraine-allies-meet-in-berlin-following-trump-putin-xi-talks" target="_blank" rel="noopener">[T3 The Local]</a>.</p>
+<p>Aucune nouvelle session trilatérale n'a été publiquement annoncée durant la semaine du 23 au 29 novembre — la Coalition des volontaires continue de coordonner les positions européennes, sans que Moscou y soit jamais associée.</p>
+<p><strong>Ce qui reste opaque :</strong> si le « cadre de sécurité européen » que Volodymyr Zelensky disait, le 14 novembre, avoir vu Washington esquisser avec Moscou sans l'aval plein de Kyiv a, ou non, évolué durant cette semaine — aucune source consultée ne le précise.</p>
+
+<h3>V. La victoire que personne n'a vue</h3>
+<p class="twa-verdict twa-verdict--ok"><span class="v">Confirmé</span><span class="n">communiqués officiels CNES/Arianespace &middot; T0</span></p>
+<p>Le 24 novembre à 8 h 14, heure de Kourou, une fusée Ariane 6 en configuration Ariane 64 a décollé du Centre spatial guyanais avec trente-six satellites Amazon Leo à son bord, pour une mission de deux heures et quatre minutes menée à son terme sans incident <a href="https://cnes.fr/en/node/2970" target="_blank" rel="noopener">[T0 CNES]</a> <a href="https://www.ariane.group/en/news/arianespace-successfully-launches-36-additional-amazon-leo-satellites-with-an-ariane-64-equipped-with-advanced-boosters/" target="_blank" rel="noopener">[T0 ArianeGroup]</a>. C'était le quatrième vol d'Ariane 6 consacré à la constellation Internet d'Amazon, repoussé d'un jour depuis la date initialement annoncée du 23 novembre.</p>
+<p><strong>De l'autre côté du trade :</strong> chaque vol réussi d'Ariane 6 pour le compte d'Amazon érode, lancement après lancement, le quasi-monopole de SpaceX sur la mise en orbite basse des grandes constellations — un rapport de force que ni Nvidia ni le détroit d'Ormuz n'ont occupé une seule seconde dans l'actualité de la semaine.</p>
+<p><strong>Verdict :</strong> un succès propre, sans scandale, sans rebondissement de dernière minute — précisément le genre de fiabilité ennuyeuse qui construit, vol après vol, une capacité de lancement souveraine, et précisément le genre de nouvelle qu'un conseil d'administration en volte-face efface des radars.</p>
+
+<h3>VI. Le seuil de tension qui n'existait pas</h3>
+<p class="twa-verdict twa-verdict--ok"><span class="v">Confirmé</span><span class="n">méta-analyse de 51 essais randomisés, 357 440 patients &middot; NEJM &middot; T1</span></p>
+<p>Pendant que Wall Street se déchirait sur un conseil d'administration, le <em>New England Journal of Medicine</em> publiait le 26 novembre le résultat cardiologique le plus solide de l'année — et il renverse une intuition que des générations de médecins tenaient pour acquise. En agrégeant les données individuelles de 51 essais randomisés portant sur 357 440 patients, la Blood Pressure Lowering Treatment Trialists' Collaboration établit que chaque baisse de 5 mmHg de la pression systolique réduit d'environ 10 % le risque d'accident cardiovasculaire majeur — rapport de risque 0,90, intervalle de confiance à 95 % de 0,88 à 0,92 — et que ce bénéfice relatif ne varie pas d'un décile de risque à l'autre <a href="https://www.nejm.org/doi/10.1056/NEJMoa2607848" target="_blank" rel="noopener">[T1 NEJM, DOI&#160;10.1056/NEJMoa2607848, 26/11]</a>.</p>
+<p>Le volte-face est clinique. On traitait sans hésiter la tension des patients déjà à haut risque et l'on tergiversait pour les autres, en supposant un seuil en dessous duquel abaisser la pression ne servait plus à rien. Ce seuil n'existe pas : le bénéfice relatif tient jusque dans le décile le plus bas, y compris chez des patients dont le risque cardiovasculaire à cinq ans est inférieur à 4 %.</p>
+<p><strong>Ce que dit vraiment le papier :</strong> le bénéfice <em>relatif</em> est constant, mais le bénéfice <em>absolu</em> reste proportionnel au risque de départ — 2,6 points de pourcentage de risque évité dans le décile le plus exposé (nombre de sujets à traiter&#160;: 38) contre 0,4 point dans le moins exposé (NST&#160;: 255), sur un suivi médian de 4,2 ans. Abaisser la tension aide tout le monde ; traiter mille bien-portants pour éviter une poignée d'événements pose une question de rapport bénéfice-risque que l'essai, lui, ne tranche pas.</p>
+<p><strong>Verdict :</strong> la plus grande synthèse jamais réunie sur la question dynamite l'idée d'un plancher de tension « inoffensif » — reste à savoir si les recommandations oseront en tirer la conséquence, traiter plus bas et plus large, sans transformer des bien-portants en patients à vie.</p>
+
+<p class="twa-pull">&laquo; Cette semaine, chaque fois que quelqu'un a dit &laquo; c'est réglé &raquo;, il s'est trompé &mdash; et le marché, comme la guerre, a payé pour l'avoir cru. &raquo;</p>
+<hr>
+<h2>Chiffres de la Semaine</h2>
+<table class="twa-tape"><thead><tr><th>Indicateur</th><th>Niveau</th><th>&Delta; sur la semaine</th><th>Source</th></tr></thead><tbody>
+<tr><td>S&amp;P 500</td><td class="twa-lvl">7 297,49 pts (ven. 27/11)</td><td class="twa-up">+5,6&#160;% ▲</td><td><a href="https://usabusinesstimes.com/sp-500-just-posted-its-best-week-in-19-months-a-5-6-gain/" target="_blank" rel="noopener">USA Business Times</a></td></tr>
+<tr><td>Nasdaq Composite</td><td class="twa-lvl">24 129,50 pts (ven. 27/11)</td><td class="twa-up">+6,68&#160;% ▲</td><td><a href="https://swingfolio.com/daily/us/2026-11-28/weekend" target="_blank" rel="noopener">Swingfolio</a></td></tr>
+<tr><td>VIX (volatilité)</td><td class="twa-lvl">23,81 (ven. 27/11)</td><td class="twa-up">&minus;33,66&#160;% ▼</td><td><a href="https://www.theepochtimes.com/business/wall-street-review-stocks-rebound-in-holiday-week-as-ai-trade-revives-6130228" target="_blank" rel="noopener">Epoch Times</a></td></tr>
+<tr><td>Brent (pétrole)</td><td class="twa-lvl">95,44 $ (lun. 30/11)</td><td class="twa-up">+3,8&#160;% ▲ (vs 91,95 $ le 18/11)</td><td><a href="https://straits.live/briefs/2026-11-30" target="_blank" rel="noopener">Straits Daily Brief</a></td></tr>
+<tr><td>Attaques recensées à Ormuz (nov.)</td><td class="twa-lvl">17 à 22+ tankers</td><td class="twa-up">2<sup>e</sup> pire mois ▲ depuis le début du conflit</td><td><a href="https://www.cnn.com/2026/11/22/middleeast/hormuz-attacks-highest-levels-iran-war-intl" target="_blank" rel="noopener">CNN / UKMTO / JMIC</a></td></tr>
+</tbody></table>
+<p><em>Note de fabrication :</em> Nvidia (NVDA), Anthropic (ANT), bitcoin, or, EUR/USD et le dix ans américain ont été coupés de ce tableau — pour cette fenêtre précise (23&ndash;29 nov.), aucune source consultée n'a fourni de clôture hebdomadaire recoupée par au moins deux origines indépendantes plutôt qu'un point isolé ou une estimation agrégée invérifiable. Le niveau du VIX repose sur une seule source et doit être lu avec cette réserve.</p>
+
+<h2>Le Fil de la Semaine</h2>
+<p>Prenez les six récits ensemble et un seul geste se répète : quelque chose se referme, puis se rouvre dans l'autre sens. Un conseil d'administration dit non le 17, oui le 22. Un marché perd 8,6 % une semaine, en regagne 5,6 % la suivante, sur la foi du même événement que la presse financière, sept jours plus tôt, qualifiait d'impossible. Un espoir de désescalade dans le détroit d'Ormuz, qu'on pouvait encore nourrir début novembre, s'éteint définitivement dans les décomptes de fin de mois. Même la politique monétaire se retourne : la semaine qui aurait dû confirmer une pause de la Fed a plutôt vu les marchés absorber la perspective d'une hausse de taux en décembre — et continuer de monter quand même, par pur réflexe d'achat sur repli des valeurs d'intelligence artificielle.</p>
+<p>Deux histoires ont échappé à ce motif. Un lancement spatial européen a fait exactement ce qu'il devait faire, sans rebondissement ni controverse — et c'est précisément pour cela qu'il n'a intéressé personne. Et une épidémie qui tue en Afrique centrale depuis six mois a continué de s'étendre sans qu'aucun indice boursier, aucune audition sénatoriale, aucun sommet diplomatique ne vienne en infléchir la trajectoire.</p>
+<p>La leçon pour la semaine qui vient n'est pas de deviner quel volte-face suivra celui de Nvidia — c'est de se rappeler qu'un conseil d'administration, un marché ou une diplomatie peuvent changer d'avis en six jours, mais qu'un détroit miné ou une épidémie en cours ne connaissent pas ce luxe.</p>
+
+<h2>À surveiller la semaine prochaine</h2>
+<ul>
+<li><strong>Mardi 1<sup>er</sup> décembre</strong> &mdash; audition à huis clos de Jensen Huang devant trois commissions de la Chambre des représentants sur les conditions de sa réintégration.</li>
+<li><strong>Mercredi 2 décembre</strong> &mdash; comparution de Tim Teter, juriste général de Nvidia, devant les mêmes commissions.</li>
+<li><strong>Jeudi 3 décembre</strong> &mdash; audition publique de Jensen Huang devant la commission bancaire du Sénat, intitulée « Protéger l'avance américaine en IA : contrôle des exportations ».</li>
+<li><strong>Jusqu'au 4 décembre</strong> &mdash; reprise de la session du comité de protection de l'environnement marin de l'OMI (MEPC), où des ONG réclament un accord climatique avant la fin de l'année.</li>
+<li><strong>Date non fixée</strong> &mdash; prochaine réunion de politique monétaire de la Fed, les marchés anticipant désormais une hausse plutôt qu'une baisse des taux en décembre.</li>
+</ul>
+
+<h2>L'Angle Mort de la Semaine</h2>
+<p>Toute l'attention sanitaire mondiale de la semaine est restée fixée sur un conseil d'administration et un marché boursier. Pendant ce temps, en République démocratique du Congo, l'épidémie de maladie à virus Bundibugyo — déjà la plus grande jamais recensée pour cette souche — comptait 11 504 cas confirmés et 5 630 décès au 17 novembre selon les données du Centre européen de prévention et de contrôle des maladies, un bilan qui continuait de grimper de semaine en semaine <a href="https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-11-16" target="_blank" rel="noopener">[T0 ECDC]</a>. L'épidémie s'était déjà étendue à un foyer de neuf cas au Kenya et à un cas isolé au Nigeria <a href="https://www.thenationalherald.com/ebola-tops-11000-cases-in-congos-deadliest-outbreak/" target="_blank" rel="noopener">[T3 The National Herald]</a>. Médecins Sans Frontières avertit depuis des mois que la concentration de l'attention et des ressources sur cette seule urgence laisse les autres besoins sanitaires de l'est du pays sans réponse <a href="https://www.doctorswithoutborders.org/latest/ebola-disease-response-continues-other-health-needs-dr-congo-must-not-be-neglected" target="_blank" rel="noopener">[T3 MSF]</a>.</p>
+<p>Aucune mise à jour postérieure au 17 novembre n'a pu être recoupée au moment d'écrire ces lignes — ce silence des sources, sur une épidémie de cette ampleur, est lui-même une partie de l'histoire. Pendant qu'un conseil d'administration de quatorze personnes faisait l'objet de trois auditions au Congrès américain en une semaine, une maladie qui a déjà tué plus de cinq mille six cents personnes n'a fait l'objet, dans la presse généraliste consultée pour cette édition, d'aucune couverture nouvelle.</p>
+</div><div class="bottom-nav"><a href="../2026-11-30.html"><span class="bottom-nav-label">&larr; Retour</span><span class="bottom-nav-title">Première page</span></a><a href="../archive.html" style="text-align:right"><span class="bottom-nav-label">Archives &rarr;</span><span class="bottom-nav-title">Toutes les éditions</span></a></div></div><div class="site-footer">The World Affair &mdash; Edition N&deg;189 &mdash; v1.1 &mdash; hebdo</div>
+<div id="ps-save-btn" style="display:none;position:fixed;z-index:9999;padding:6px 12px;background:#1a1714;color:#f4f1eb;border:1px solid #b5ad9f;border-radius:4px;font-family:'Libre Baskerville',Georgia,serif;font-size:12px;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,0.3);" onclick="psSave()">&#128278; Sauvegarder ce passage</div>
+<div id="ps-panel" style="display:none;position:fixed;bottom:0;right:0;width:360px;max-height:50vh;z-index:9998;background:#1a1714;color:#f4f1eb;border:1px solid #b5ad9f;border-radius:8px 0 0 0;font-family:'Libre Baskerville',Georgia,serif;font-size:11px;overflow:hidden;box-shadow:0 -2px 12px rgba(0,0,0,0.3);">
+  <div style="display:flex;justify-content:space-between;align-items:center;padding:8px 12px;border-bottom:1px solid #333;background:#111;">
+    <span style="font-weight:bold;font-size:12px;">&#128209; Passages sauvegard&eacute;s</span>
+    <div>
+      <button onclick="psExport()" style="background:none;border:1px solid #555;color:#b5ad9f;padding:2px 8px;border-radius:3px;cursor:pointer;font-size:10px;margin-right:4px;">Exporter .md</button>
+      <button onclick="document.getElementById('ps-panel').style.display='none'" style="background:none;border:none;color:#888;cursor:pointer;font-size:14px;">&times;</button>
+    </div>
+  </div>
+  <div id="ps-list" style="overflow-y:auto;max-height:calc(50vh - 40px);padding:8px 12px;"></div>
+</div>
+<div id="ps-toggle" style="position:fixed;bottom:12px;right:12px;z-index:9997;padding:6px 10px;background:#1a1714;border:1px solid #b5ad9f;border-radius:50%;cursor:pointer;font-size:16px;box-shadow:0 2px 8px rgba(0,0,0,0.3);" onclick="psTogglePanel()" title="Passages sauvegard&eacute;s">&#128209;<span id="ps-count" style="font-size:9px;color:#b5ad9f;margin-left:2px;"></span></div>
+<script>
+(function(){
+  var VAULT="worldaffair",KEY="nexus-passages-"+VAULT;
+  function getAll(){try{return JSON.parse(localStorage.getItem(KEY)||"[]")}catch(e){return[]}}
+  function saveAll(a){localStorage.setItem(KEY,JSON.stringify(a))}
+  var selText="";
+  document.addEventListener("mouseup",function(e){var s=window.getSelection(),t=s.toString().trim(),b=document.getElementById("ps-save-btn");if(t.length>10){selText=t;b.style.display="block";b.style.left=(e.pageX+10)+"px";b.style.top=(e.pageY-40)+"px"}else{setTimeout(function(){b.style.display="none"},200)}});
+  window.psSave=function(){if(!selText)return;var p=getAll();p.push({text:selText.substring(0,2000),source:document.title,url:location.href,date:new Date().toISOString(),vault:VAULT});saveAll(p);document.getElementById("ps-save-btn").style.display="none";psRenderList();var t=document.getElementById("ps-toggle");t.style.background="#3d6b4f";setTimeout(function(){t.style.background="#1a1714"},600);selText=""};
+  window.psTogglePanel=function(){var p=document.getElementById("ps-panel");p.style.display=p.style.display==="none"?"block":"none";psRenderList()};
+  window.psRenderList=function(){var p=getAll(),el=document.getElementById("ps-list");document.getElementById("ps-count").textContent=p.length||"";if(!p.length){el.innerHTML="<div style=\"color:#888;padding:12px;text-align:center;font-style:italic;\">S&eacute;lectionne du texte et clique Sauvegarder</div>";return}el.innerHTML=p.slice().reverse().map(function(x,ri){var i=p.length-1-ri,d=new Date(x.date),ds=d.toLocaleDateString("fr-FR",{day:"numeric",month:"short"})+" "+d.toLocaleTimeString("fr-FR",{hour:"2-digit",minute:"2-digit"});return"<div style=\"padding:8px 0;border-bottom:1px solid #333;\"><div style=\"display:flex;justify-content:space-between;align-items:baseline;\"><span style=\"font-size:9px;color:#888;\">"+ds+" &mdash; "+(x.source||"").substring(0,30)+"</span><button onclick=\"psDelete("+i+")\" style=\"background:none;border:none;color:#888;cursor:pointer;font-size:10px;\">&times;</button></div><div style=\"margin-top:4px;color:#ddd;line-height:1.5;font-style:italic;\">&laquo; "+x.text.substring(0,300)+(x.text.length>300?"...":"")+" &raquo;</div></div>"}).join("")};
+  window.psDelete=function(i){var p=getAll();p.splice(i,1);saveAll(p);psRenderList()};
+  window.psExport=function(){var p=getAll();if(!p.length)return;var md="# Passages sauvegardés — "+VAULT+"\n\nExporté le "+new Date().toLocaleDateString("fr-FR")+"\n\n---\n\n";p.forEach(function(x){md+="> "+x.text.replace(/\n/g,"\n> ")+"\n\n*Source: "+(x.source||"?")+" — "+new Date(x.date).toLocaleDateString("fr-FR")+"*\n\n---\n\n"});var b=new Blob([md],{type:"text/markdown"}),a=document.createElement("a");a.href=URL.createObjectURL(b);a.download="passages-"+VAULT+"-"+new Date().toISOString().slice(0,10)+".md";a.click()};
+  psRenderList();
+})();
+</script>
+</body></html>
