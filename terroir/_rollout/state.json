@@ -681,6 +681,18 @@
    ],
    "notes": "Run by hand at Arnaud's request on top of the unmerged GOLD6 branch terroir-uplift/Barcelona-Catalunya-2026-10-15 (the live page has no board yet). Board rebuilt for 20 Nov-early Jan (12 cards, 4 groups). MICHELIN gala moved 24 Nov -> 1 Dec (general election 29 Nov). Own-site checks applied to 12 venues (Disfrutar EUR 325; Lasarte Wed-Sat; Suculent Mon-Fri, no. 45; Els Pescadors closed 24 Dec-14 Jan; Can Cisa, La Plata, Bodega Quimet now confirmed). Formatgeria La Seu dropped (closed; Casa Carot at Dagueria 16). Still owed: Disfrutar's days, Flash Flash, Skye Coffee, El Xampanyet, Bar Mut, Sortidors, Can Paixano, Bar Tomás, Bacoa, Escribà Rambla (leans open) - phone or Maps; the 17 dead old links; MICHELIN results after 1 Dec.",
    "live": "2026-11-20 deploy run 44785689306 green; live index.html byte-identical (414666 B); glass live PASS"
+  },
+  {
+   "slug": "Prague-Cechy",
+   "date": "2026-11-30",
+   "branch": "terroir-hot/Prague-Cechy-2026-11-30",
+   "status": "needs-network",
+   "asof": "2026-09-27",
+   "review": "2026-11-15",
+   "checks": [
+    "network: curl https://www.wikipedia.org/ -> 000 (agent proxy CONNECT 403, host not allowed); en.wikipedia.org, timeanddate.com, google.com, littoralicious.com also 000"
+   ],
+   "notes": "Board untouched; no research done. Selection: all 9 boarded guides have an open branch (Kendwa, Diani, Catania, Siracusa, Taormina: terroir-uplift/* with real work; Prague, Ostrava, Wien, Barcelona: terroir-hot/* needs-network stubs only). Prague picked, as on 2026-11-09 and 2026-11-16, as the oldest as-of (2026-09-27) whose open branches are stubs only. Live review dates: Prague 2026-11-15 passed, Kendwa and Diani 2026-10-01 passed, Catania, Siracusa, Taormina and Wien 2026-11-30 expire today, so the gate fails those guides from tomorrow. Sixth straight needs-network run: the cloud environment needs web access (at least wikipedia.org plus the source hosts) for this routine to work."
   }
  ]
 }
