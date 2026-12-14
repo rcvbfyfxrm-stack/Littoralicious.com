@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="/theworldaffair/2026-12-14/">
+<title>Le Verrou Grippé — The World Affair</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=UnifrakturMaguntia&display=swap');
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { font-family: 'Libre Baskerville', Georgia, 'Times New Roman', serif; background: #f4f1eb; color: #1a1714; line-height: 1.6; -webkit-font-smoothing: antialiased; min-height: 100vh; }
+::selection { background: #2d4a5e; color: #f4f1eb; }
+a { color: inherit; text-decoration: none; transition: color 0.15s; }
+a:hover { color: #3a5a6a; }
+.masthead { text-align: center; padding: 40px 24px 0; border-bottom: 4px double #b5ad9f; }
+.masthead-rule-top { display: flex; align-items: center; gap: 14px; font-size: 9px; color: #8a847a; letter-spacing: 3px; text-transform: uppercase; margin-bottom: 16px; }
+.masthead-rule-top::before, .masthead-rule-top::after { content: ''; flex: 1; height: 1px; background: #c8c0b4; }
+.masthead-title { font-family: 'UnifrakturMaguntia', 'Playfair Display', serif; font-size: 52px; font-weight: 400; letter-spacing: 2px; color: #1a1714; line-height: 1; margin: 0; }
+.masthead-title a { text-decoration: none; color: inherit; }
+.masthead-meta { display: flex; justify-content: center; align-items: center; gap: 20px; font-size: 11px; color: #8a847a; letter-spacing: 1px; text-transform: uppercase; margin-top: 14px; padding-bottom: 16px; }
+.masthead-dot { color: #c8c0b4; }
+.masthead-version { font-size: 10px; color: #8b3a3a; font-style: italic; letter-spacing: 1.5px; padding-bottom: 14px; }
+.cluster-tag { font-size: 11px; color: #1a1714; letter-spacing: 2px; text-transform: uppercase; padding-bottom: 12px; font-family: 'Playfair Display', serif; font-weight: 700; }
+.nav-bar { display: flex; justify-content: center; gap: 0; border-bottom: 1px solid #c8c0b4; background: #ede9e1; padding: 0; flex-wrap: wrap; }
+.nav-link { padding: 10px 18px; font-family: 'Libre Baskerville', serif; font-size: 11px; color: #4a4540; text-decoration: none; text-transform: uppercase; letter-spacing: 1.5px; border-right: 1px solid #c8c0b4; transition: all 0.15s; }
+.nav-link:first-child { border-left: 1px solid #c8c0b4; }
+.nav-link:hover { background: #e6e1d8; color: #1a1714; }
+.nav-link.active { background: #1a1714; color: #f4f1eb; }
+.page { max-width: 1100px; margin: 0 auto; padding: 0 24px; }
+.section-divider { display: flex; align-items: center; gap: 14px; margin: 32px 0 24px; font-size: 10px; color: #8a847a; letter-spacing: 3px; text-transform: uppercase; }
+.section-divider::before, .section-divider::after { content: ''; flex: 1; height: 1px; background: #c8c0b4; }
+.flash-box { background: #ede9e1; border: 1px solid #c8c0b4; border-left: 4px solid #8b3a3a; padding: 20px 24px; margin: 28px 0; }
+.flash-title { font-family: 'Playfair Display', serif; font-size: 14px; font-weight: 900; text-transform: uppercase; letter-spacing: 2px; color: #8b3a3a; margin-bottom: 12px; }
+.flash-box ul { margin: 0; padding-left: 18px; }
+.flash-box li { font-size: 13px; color: #4a4540; line-height: 1.7; margin-bottom: 8px; list-style-type: '\2014 '; }
+.flash-box li strong { color: #1a1714; }
+.flash-box a { color: #3a5a6a; text-decoration: underline; text-underline-offset: 2px; }
+.hub-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 0; border-top: 2px solid #1a1714; border-bottom: 1px solid #c8c0b4; }
+.hub-card { padding: 20px 20px 18px; border-bottom: 1px solid #c8c0b4; border-right: 1px solid #c8c0b4; text-decoration: none; color: inherit; transition: background 0.15s; position: relative; }
+.hub-card:hover { background: #ede9e1; }
+.hub-card-overline { font-size: 10px; text-transform: uppercase; letter-spacing: 2px; font-weight: 700; margin-bottom: 6px; }
+.hub-card-title { font-family: 'Playfair Display', serif; font-size: 18px; font-weight: 700; line-height: 1.3; margin-bottom: 8px; }
+.hub-card-excerpt { font-size: 13px; color: #4a4540; line-height: 1.6; font-style: italic; }
+.hub-card-arrow { position: absolute; top: 20px; right: 16px; font-size: 16px; color: #c8c0b4; }
+.article-header { padding: 32px 0 20px; border-bottom: 2px solid #1a1714; margin-bottom: 28px; }
+.article-overline { font-size: 11px; text-transform: uppercase; letter-spacing: 2px; font-weight: 700; margin-bottom: 8px; }
+.article-title { font-family: 'Playfair Display', serif; font-size: 32px; font-weight: 900; line-height: 1.2; margin-bottom: 8px; }
+.article-date { font-size: 12px; color: #8a847a; text-transform: uppercase; letter-spacing: 1px; }
+.article-body { max-width: 780px; padding-bottom: 40px; }
+.article-body h1 { font-family: 'Playfair Display', serif; font-size: 24px; font-weight: 900; margin: 28px 0 12px; padding-bottom: 6px; border-bottom: 2px solid #1a1714; }
+.article-body h2 { font-family: 'Playfair Display', serif; font-size: 19px; font-weight: 700; margin: 28px 0 10px; padding-bottom: 4px; border-bottom: 1px solid #c8c0b4; }
+.article-body h3 { font-family: 'Playfair Display', serif; font-size: 16px; font-weight: 700; margin: 22px 0 8px; }
+.article-body p { font-size: 14px; color: #4a4540; margin-bottom: 12px; line-height: 1.75; }
+.article-body strong { color: #1a1714; }
+.article-body em { font-style: italic; }
+.article-body a { color: #3a5a6a; text-decoration: underline; text-underline-offset: 2px; font-weight: 600; }
+.article-body a:hover { color: #8b3a3a; }
+.article-body ul, .article-body ol { margin: 10px 0 14px 24px; font-size: 14px; color: #4a4540; }
+.article-body li { margin-bottom: 6px; line-height: 1.65; }
+.article-body blockquote { border-left: 3px solid #b5ad9f; padding: 12px 18px; margin: 14px 0; background: #ede9e1; font-size: 13px; color: #4a4540; line-height: 1.7; font-style: italic; }
+.article-body hr { border: none; border-top: 1px solid #c8c0b4; margin: 20px 0; }
+.article-body table { width: 100%; border-collapse: collapse; font-size: 12px; margin: 18px 0; background: #fafaf6; border: 1px solid #c8c0b4; }
+.article-body th { text-align: left; padding: 10px 12px; font-size: 10px; text-transform: uppercase; letter-spacing: 1px; color: #1a1714; border-bottom: 2px solid #1a1714; font-weight: 700; background: #ede9e1; font-family: 'Playfair Display', serif; }
+.article-body td { padding: 10px 12px; border-bottom: 1px solid #c8c0b4; vertical-align: top; }
+.article-body td:first-child { font-weight: 700; color: #1a1714; font-size: 12.5px; }
+.article-body td:nth-child(2) { font-family: 'Playfair Display', serif; font-weight: 700; font-size: 13px; color: #1a1714; }
+.article-body tr:last-child td { border-bottom: none; }
+.bottom-nav { display: flex; justify-content: space-between; align-items: center; margin-top: 32px; padding: 16px 0; border-top: 2px solid #b5ad9f; gap: 16px; }
+.bottom-nav a { font-size: 13px; color: #4a4540; text-decoration: none; padding: 8px 0; transition: color 0.15s; flex: 1; max-width: 48%; }
+.bottom-nav a:nth-child(2) { text-align: right; }
+.bottom-nav a:hover { color: #1a1714; }
+.bottom-nav-label { display: block; font-size: 9px; color: #8a847a; text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 2px; }
+.bottom-nav-title { font-family: 'Playfair Display', serif; font-weight: 600; font-size: 14px; }
+.site-footer { text-align: center; padding: 24px; margin-top: 24px; border-top: 4px double #b5ad9f; font-family: 'Playfair Display', serif; font-size: 10px; color: #8a847a; letter-spacing: 2px; text-transform: uppercase; }
+@media (max-width: 700px) { .masthead-title { font-size: 44px; } .masthead { padding: 24px 16px 0; } .nav-bar { flex-wrap: wrap; } .nav-link { flex: 1 0 33%; text-align: center; border-right: none; border-bottom: 1px solid #c8c0b4; } .hub-grid { grid-template-columns: 1fr; } .hub-card { border-right: none; } .article-title { font-size: 24px; } .article-body { max-width: 100%; } .page { padding: 0 16px; } .bottom-nav { flex-direction: column; } .bottom-nav a { max-width: 100%; } }
+@media print { .nav-bar, .bottom-nav, #ps-save-btn, #ps-panel, #ps-toggle { display: none !important; } body { background: white; } .masthead-title { font-size: 36px; } }
+.article-body .twa-verdict { display: inline-flex; align-items: baseline; gap: 9px; margin: 2px 0 16px; padding: 3px 11px 4px; border: 1px solid currentColor; border-left-width: 3px; border-radius: 1px; }
+.article-body .twa-verdict .v { font-family: 'Playfair Display', serif; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.8px; }
+.article-body .twa-verdict .n { font-family: 'Libre Baskerville', Georgia, serif; font-size: 9.5px; letter-spacing: .5px; text-transform: uppercase; color: #8a847a; }
+.article-body .twa-verdict--ok  { color: #3d6b4f; }
+.article-body .twa-verdict--chk { color: #9a6f1a; }
+.article-body .twa-verdict--no  { color: #8b3a3a; }
+.article-body .twa-deck { font-family: 'Playfair Display', serif; font-style: italic; font-size: 17px; line-height: 1.5; color: #4a4540; border-left: 3px solid #8b3a3a; padding: 2px 0 2px 16px; margin: 0 0 22px; }
+</style>
+</head>
+<body><header class="masthead">
+  <div class="masthead-rule-top"><span>Rather than news that sells &mdash; give me the truth</span></div>
+  <h1 class="masthead-title"><a href="../index.html">The World Affair</a></h1>
+  <div class="masthead-meta">
+    <span>Lundi 14 D&eacute;cembre 2026</span><span class="masthead-dot">&bull;</span>
+    <span>Edition N&deg;191</span><span class="masthead-dot">&bull;</span>
+    <span>NEXUS Intelligence</span>
+  </div>
+  <div class="cluster-tag">Cluster du jour &middot; Le Verrou Grippé</div>
+  <div class="masthead-version">v1.1 &mdash; hebdo</div>
+</header><nav class="nav-bar"><a class="nav-link" href="../2026-12-14.html">Premi&egrave;re Page</a><a class="nav-link active" href="la-semaine.html">La Semaine</a><a class="nav-link" href="../archive.html">Archives</a></nav><div class="page"><div class="article-header">
+  <div class="article-overline" style="color:#8b3a3a">La Semaine</div>
+  <h1 class="article-title">Le Verrou Grippé &mdash; La semaine du 7 au 13 décembre 2026</h1>
+  <div class="article-date">Lundi 14 D&eacute;cembre 2026 &mdash; Edition N&deg;191</div>
+</div><div class="article-body">
+<p class="twa-deck">Cette semaine, chaque verrou censé tenir — une clause secrète, une clé de signature, un détroit, un taux directeur — a grippé, cédé, ou laissé deviner depuis combien de temps il avait déjà sauté.</p>
+
+<p>Le fait qui résume tout : mardi, CBS News a sorti des classeurs du Congrès la preuve qu'en 2020, pour faire passer son rachat de Mellanox, Nvidia avait promis à Pékin, en secret, de ne jamais rapatrier aux États-Unis une technologie israélienne jugée critique — et que l'entreprise l'a reconnu, à huis clos, devant des élus américains. Quarante-huit heures plus tard, le même groupe prévenait dans ses propres comptes que ses partenaires « neocloud » risquaient de ne plus pouvoir financer leurs centres de données. Jeudi, la Réserve fédérale a remonté ses taux et annoncé deux hausses de plus pour 2027 ; Wall Street a signé dans la foulée l'une de ses pires séances de l'année, les banques américaines sont officiellement entrées en marché baissier, et le bitcoin a connu l'une des pires journées de capitulation de son histoire récente avant de rebondir de 17 % en quarante-huit heures. <a href="https://cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang">CBS News</a>, <a href="https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm">Réserve fédérale</a>, <a href="https://www.zerohedge.com/news/2026-12-11/bank-stocks-enter-bear-market">ZeroHedge</a>.</p>
+
+<p>Ailleurs, les mêmes verrous grippaient en silence : un ministère tchèque débranché de l'internet public sans que personne ne sache encore qui a tourné la clé, une faille chez HashiCorp qui touche potentiellement aux outils qui signent une bonne part des infrastructures cloud du monde, et un détroit d'Ormuz qui reste scotché à quatre cinquièmes sous son trafic d'avant-guerre, semaine après semaine, sans que cela fasse plus la une de personne. Deux paris, à l'inverse, ont tenu exactement comme annoncé — la France a verrouillé huit réacteurs nucléaires de plus en plein jour, et un jury d'art n'a eu besoin du secret de personne pour trancher.</p>
+
+<hr>
+<h2>Les Sept Jours</h2>
+
+<h3>I. L'empire pris en étau</h3>
+<p class="twa-verdict twa-verdict--ok"><span class="v">Confirmé</span><span class="n">aveu au Congrès + CBS · 5 reprises indépendantes</span></p>
+<p>Le secret a tenu six ans. Pour faire approuver en 2020 son rachat à 6,9 milliards de dollars de Mellanox, Nvidia a promis à Pékin, dans une clause tenue confidentielle, de ne jamais transférer aux États-Unis une technologie israélienne que la Chine jugeait critique — et dont elle avait, un temps, le pouvoir de bloquer le transfert en bloquant la fusion. L'enquête de <a href="https://cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang">CBS News</a>, publiée mardi, s'appuie sur des documents que le conseil juridique de Nvidia, Tim Teter, a fini par reconnaître authentiques devant une commission de la Chambre siégeant à huis clos. Le député républicain John Moolenaar a employé le mot qui fâche — « accord secret » — en pleine audition.</p>
+<p>Jensen Huang, lui, a changé de mot sans changer les faits : devant le Sénat, il a préféré parler d'un « accord non public », refusant le qualificatif de « secret » sans jamais contester l'existence de la clause — une nuance que CBS a aussitôt relevée (<a href="https://www.timesofisrael.com/nvidia-pledged-to-keep-israeli-mellanox-technology-out-of-us-in-secret-china-deal/">Times of Israel</a>). Plus embarrassant : CBS a retrouvé la trace d'une société chinoise, majoritairement détenue par un fonds d'État, qui a assemblé en mai 2024 — après le début des restrictions américaines — une grappe d'environ 1 000 puces Nvidia H800 reliées par un réseau Mellanox. Nvidia répond qu'elle a « toujours respecté » les règles d'exportation ; elle n'a, à ce stade, rien démenti sur l'existence de la clause elle-même (<a href="https://fastcompany.com/91655199/mellanox-nvidia-china-scandal">Fast Company</a>).</p>
+<p><strong>Ce qui reste opaque :</strong> quelle technologie précise couvre la promesse de non-rapatriement, et si elle engage encore Nvidia aujourd'hui. Le secrétaire au Commerce Howard Lutnick doit à son tour témoigner le 17 décembre — la semaine prochaine, pas celle-ci.</p>
+
+<p class="twa-verdict twa-verdict--ok"><span class="v">Confirmé</span><span class="n">10-Q Nvidia (T0) · Fortune, Stocktwits, TIKR</span></p>
+<p>Le deuxième coup est tombé sans attendre. Dans son propre rapport trimestriel, Nvidia a prévenu que ses partenaires « neocloud » — CoreWeave, Nebius, IREN — « ont connu, et pourraient continuer de connaître, des retards » pour lever des capitaux, sécuriser du foncier, de l'électricité, et achever leurs centres de données dans les temps. Le déclencheur concret : Bloomberg a révélé le 9 décembre que Nscale venait de suspendre la construction d'un centre de données en Virginie-Occidentale destiné à Anthropic, faute d'avoir obtenu à temps une garantie de crédit — de Nvidia elle-même (<a href="https://www.tikr.com/blog/no-more-jensen-put-for-ai-put-differently-neoclouds-just-lost-their-safety-net">TIKR</a>). CoreWeave a chuté de 5 % dans la séance, Nebius et IREN avec elle (<a href="https://stocktwits.com/news-articles/markets/equity/crwv-iren-nbis-dip-as-nvidia-warns-of-neocloud-funding-risks-says-adverse-market-conditions-could-further-constrain-financing/cN5ZpWwR9DS">Stocktwits</a>).</p>
+<p>Le montant exact du filet de sécurité que Nvidia tend à ces partenaires reste disputé — jusqu'à 9,5 milliards de dollars selon <a href="https://fortune.com/2026/12/12/nscale-data-center-stall-nvidia-financing-ai-boom-outlook/">Fortune</a>, 3,5 milliards selon d'autres lectures du même dépôt — mais la direction du mouvement ne l'est pas : les obligations CoreWeave émises en juin à 9,625 % se négocient désormais autour de 15 %. Le marché, lui, a tranché : il n'y a plus de « Jensen put ».</p>
+
+<h3>II. Le prix du resserrement</h3>
+<p class="twa-verdict twa-verdict--ok"><span class="v">Confirmé</span><span class="n">communiqué FOMC (T0) · AP, Reuters, LPL</span></p>
+<p>Mercredi, la Fed a relevé ses taux d'un quart de point, à 4,00–4,25 %, par un vote unanime à 12 voix — et son président Kevin Warsh a signalé deux hausses supplémentaires pour 2027, malgré les attaques publiques de Donald Trump contre la décision (<a href="https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm">Réserve fédérale</a>, <a href="https://www.centralbanking.com/node/7978186">Central Banking</a>). L'inflation sous-jacente, remontée à 2,9 % sur un an — son plus haut niveau en cinq mois — a pesé plus lourd que l'inquiétude pour la croissance.</p>
+<p>Le marché a mis deux jours à accuser le coup. Jeudi, le S&amp;P 500 a perdu 2,9 % dans la séance, le Nasdaq 100 3,2 %, le Dow 3,1 % — entraînés par Nvidia (−5,5 %), qui venait d'avertir le même jour sur le financement de ses partenaires. Sur l'ensemble de la semaine arrêtée vendredi, le S&amp;P 500 cède 3,16 % à 7 066,17 points, le Nasdaq Composite 2,5 % à 23 587,96, le Dow environ 3,5 % (<a href="https://krdo.com/?p=1782634">KRDO/AP</a>, <a href="https://www.lpl.com/research/blog/weekly-market-performance-december-11-2026.html">LPL Research</a>).</p>
+<p>Les banques américaines, elles, sont passées en marché baissier officiel : l'indice KBW a clôturé jeudi 21 % sous son pic d'août — une première depuis avril 2025 — puis a encore reculé vendredi malgré un rebond partiel, à 22 % sous son sommet (<a href="https://www.zerohedge.com/news/2026-12-11/bank-stocks-enter-bear-market">ZeroHedge</a>, <a href="https://www.faf.ae/home/2026/12/12/banks-in-the-bears-grip-fridays-rebound-leaves-americas-financial-giants-still-deep-in-trouble">FAF</a>).</p>
+
+<p class="twa-verdict twa-verdict--chk"><span class="v">À vérifier</span><span class="n">trackers multiples · cause encore disputée</span></p>
+<p>Le bitcoin a vécu sa propre panique, tombant vers 41 000 dollars en milieu de semaine — une volatilité qui aurait, selon plusieurs teneurs de marché, dépassé le pic atteint lors de l'effondrement de FTX fin 2022. Une partie de la rumeur attribuait la chute à la crainte qu'une avancée en cryptographie ne menace le chiffrement même de Bitcoin et d'Ethereum ; des chercheurs ont depuis contesté cette lecture, sans que la source originale de l'alerte soit identifiée avec certitude (<a href="https://forklog.com/en/bitcoin-rebounds-nearly-17-from-local-low-after-record-capitulation/">Forklog</a>). Le marché, lui, a rebondi de près de 17 % depuis ce plus bas pour revenir autour de 47 400 dollars vendredi — l'ether, plus lent, restait sous les 1 500 dollars, en recul d'environ 5,9 % sur la semaine (<a href="https://bitcoinworld.co.in/bitcoin-ethereum-xrp-rebound-fed-decision/">BitcoinWorld</a>).</p>
+
+<h3>III. Des verrous qui ne tiennent plus</h3>
+<p class="twa-verdict twa-verdict--ok"><span class="v">Confirmé</span><span class="n">avis HCSEC-2026-64 · 3 médias indépendants</span></p>
+<p>Des comptes-robots détournés sur GitHub ont permis à des attaquants de pousser des workflows malveillants dans douze dépôts HashiCorp entre le 5 et le 7 décembre — avec, redoute l'entreprise, un accès possible aux identifiants qui signent ses propres logiciels (le service « Signore ») et synchronisent le Terraform Registry (<a href="https://bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software">BleepingComputer</a>). Si ces clés étaient compromises, l'infrastructure cloud de « milliers » d'entreprises deviendrait, en théorie, falsifiable à la source (<a href="https://www.csoonline.com/article/4257890/why-the-hashicorp-breach-is-more-dangerous-than-a-source-code-compromise.html">CSOonline</a>). HashiCorp affirme n'avoir trouvé, à ce stade, aucun code malveillant dans ses versions déjà publiées, mais recommande de suspendre les mises à jour automatiques et de faire tourner les identifiants de signature (<a href="https://labs.cloudsecurityalliance.org/research/csa-research-note-hashicorp-ci-bot-signing-key-theft-2026121/">Cloud Security Alliance</a>) — un « non, pas encore » qui ne clôt rien.</p>
+
+<p class="twa-verdict twa-verdict--ok"><span class="v">Confirmé</span><span class="n">ministre sur le record · 3 médias indépendants</span></p>
+<p>Jeudi après-midi, le ministère tchèque de l'Intérieur a détecté une intrusion qu'il qualifie lui-même d'« inhabituellement agressive » — et a débranché, le soir même, l'intégralité de son réseau de l'internet public. Vendredi, l'identité numérique eDoklady, le portail Citoyen, le PVS et la délivrance des passeports, cartes d'identité et permis de conduire étaient tous hors service ; la Banque nationale tchèque a de son côté restreint ses accès depuis l'étranger (<a href="https://therecord.media/cyberattack-hits-czech-interior-ministry">The Record</a>, <a href="https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/">BleepingComputer</a>). Le ministre Lubomír Metnar a confirmé l'incident sur le record, sans confirmer — ni exclure — un rançongiciel (<a href="https://www.expats.cz/czech-news/article/cyberattack-disrupts-czech-government-websites-and-edoklady-digital-ids">Expats.cz</a>).</p>
+<p><strong>Ce qui reste opaque :</strong> à la clôture de cette édition, aucune attribution, aucune méthode confirmée — un État membre de l'UE et de l'OTAN a son identité numérique éteinte, et personne n'explique encore pourquoi.</p>
+
+<h3>IV. Le pari qui tient</h3>
+<p class="twa-verdict twa-verdict--ok"><span class="v">Confirmé</span><span class="n">décision du Conseil de politique nucléaire + CA EDF (T0)</span></p>
+<p>Celui-là, au moins, n'a rien de secret. Lundi 8 décembre, le président Macron a validé la construction de huit réacteurs EPR2 supplémentaires, portant à quatorze le programme nucléaire français engagé depuis 2022 — quatre sites concernés : Chinon, Nogent-sur-Seine, Le Blayais et Creys-Malville/Mépieu (<a href="https://www.aljazeera.com/news/2026/12/8/frances-macron-announces-major-nuclear-energy-expansion">Al Jazeera</a>). Le conseil d'administration d'EDF a pris dans la foulée sa décision finale d'investissement pour les trois premières paires de réacteurs (Penly, Gravelines, Bugey), et la Commission européenne a déjà validé le schéma de financement public des six premiers (<a href="https://world-nuclear-news.org/articles/edf-takes-epr2-programme-final-investment-decision">World Nuclear News</a>, <a href="https://www.ans.org/news/article-8651/france-announces-plans-for-eight-new-epr2-reactors/">ANS Nuclear Newswire</a>).</p>
+<p>Seule friction notable : Jean-Luc Mélenchon a qualifié la décision d'« irresponsable ». Pour le reste, le financement est bouclé, les sites sont nommés, et personne ne conteste les faits eux-mêmes — un contraste presque déroutant, cette semaine, avec tout ce qui précède.</p>
+
+<h3>V. La mer, toujours en guerre</h3>
+<p class="twa-verdict twa-verdict--ok"><span class="v">Confirmé</span><span class="n">UKMTO + OMI, comptage officiel (T0)</span></p>
+<p>Le détroit d'Ormuz n'a pas fait de gros titre cette semaine — c'est bien le problème. Le rapport hebdomadaire de l'UKMTO, pour la semaine arrêtée au 11 décembre, dénombre 70 navires sortants et 91 entrants : 80 % sous le niveau d'avant-guerre, un chiffre qui ne bouge quasiment plus depuis des semaines (<a href="https://www.tehrantimes.com/news/533048/Tehran">UKMTO via Tehran Times</a>). L'OMI, de son côté, a porté son décompte officiel d'incidents confirmés à 155 au 8 décembre. Les attaques, elles, continuent au rythme habituel : un pétrolier de GNL touché près de Khasab le 7 décembre, un pétrolier chypriote visé par un drone le même jour, un second pétrolier de GNL touché le 9 et pris en feu (<a href="https://gcaptain.com/six-tankers-attacked-in-four-days-as-u-s-disables-blockade-runner-and-loses-f-16-near-hormuz/">gCaptain</a>).</p>
+<p>Le cabinet d'analyse maritime Windward, dans son rapport annuel publié le 8 décembre, ne prévoit aucune amélioration en 2027 : attaques intermittentes persistantes, taux de fret durablement élevés, pavillons de complaisance toujours plus utilisés pour maquiller les cargaisons (<a href="https://safety4sea.com/windward-global-maritime-security-risks-set-to-persist-in-2027/">Safety4Sea</a>). Un détroit à l'arrêt depuis des mois, dont plus personne, désormais, n'attend qu'il reparte — ce qui, en soi, est devenu la nouvelle.</p>
+
+<h3>VI. Un jury qui ne cède pas</h3>
+<p class="twa-verdict twa-verdict--ok"><span class="v">Confirmé</span><span class="n">communiqué Tate (T0) · 4 médias indépendants</span></p>
+<p>Mercredi, à la MIMA de Middlesbrough, l'artiste britannique Simeon Barclay a remporté le Turner Prize 2026 pour « The Ruin », une installation vidéo et parole scandée sur la désindustrialisation du nord de l'Angleterre et l'identité de classe — 25 000 livres, devant trois finalistes (Kira Freije, Marguerite Humeau, Tanoa Sasraku) qui repartent chacune avec 10 000 livres (<a href="https://www.tate.org.uk/press/press-releases/simeon-barclay-wins-turner-prize-2026">Tate</a>, <a href="https://www.itv.com/news/2026-12-10/british-artist-simeon-barclay-wins-turner-prize-2026">ITV</a>). Né à Huddersfield en 1975, Barclay travaille depuis des années la mémoire ouvrière du Yorkshire — un sujet que le jury n'a eu à négocier avec personne pour le couronner (<a href="https://www.euronews.com/2026/12/10/simeon-barclay-wins-turner-prize-2026-for-work-exploring-british-identity">Euronews</a>).</p>
+
+<hr>
+<h2>Chiffres de la Semaine</h2>
+<table>
+<thead><tr><th>Indicateur</th><th>Niveau (11 déc., clôture)</th><th>&Delta; sur la semaine</th><th>Source</th></tr></thead>
+<tbody>
+<tr><td>S&amp;P 500</td><td>7 066,17</td><td>&minus;3,16 %</td><td><a href="https://krdo.com/?p=1782634">AP/KRDO</a></td></tr>
+<tr><td>Nasdaq Composite</td><td>23 587,96</td><td>&minus;2,5 %</td><td><a href="https://krdo.com/?p=1782634">AP/KRDO</a></td></tr>
+<tr><td>Dow Jones</td><td>&asymp;48 993</td><td>&minus;3,5 %</td><td><a href="https://www.lpl.com/research/blog/weekly-market-performance-december-11-2026.html">LPL Research</a></td></tr>
+<tr><td>Indice bancaire KBW</td><td>&mdash;</td><td>&minus;22 % depuis le pic d'ao&ucirc;t (march&eacute; baissier)</td><td><a href="https://www.zerohedge.com/news/2026-12-11/bank-stocks-enter-bear-market">ZeroHedge</a></td></tr>
+<tr><td>Bitcoin (BTC)</td><td>&asymp;47 400 $</td><td>+17 % depuis le plus bas de la semaine (&asymp;41 000 $)</td><td><a href="https://forklog.com/en/bitcoin-rebounds-nearly-17-from-local-low-after-record-capitulation/">Forklog</a></td></tr>
+<tr><td>Ethereum (ETH)</td><td>&asymp;1 450&ndash;1 500 $</td><td>&minus;5,9 %</td><td><a href="https://bitcoinworld.co.in/bitcoin-ethereum-xrp-rebound-fed-decision/">BitcoinWorld</a></td></tr>
+<tr><td>VIX</td><td>26,23</td><td>pic hebdomadaire</td><td><a href="https://www.home.saxo/en-gb/content/articles/macro/market-quick-take---nosedive-in-global-risk-sentiment-continues---11-december-2026-11122026">Saxo</a></td></tr>
+<tr><td>Brent</td><td>&asymp;87 $</td><td>sous 89 $</td><td><a href="https://www.home.saxo/en-gb/content/articles/macro/market-quick-take---nosedive-in-global-risk-sentiment-continues---11-december-2026-11122026">Saxo</a></td></tr>
+<tr><td>Or</td><td>&asymp;3 700&ndash;3 727 $/once</td><td>tendance haussi&egrave;re bris&eacute;e</td><td><a href="https://www.home.saxo/en-gb/content/articles/macro/market-quick-take---nosedive-in-global-risk-sentiment-continues---11-december-2026-11122026">Saxo</a></td></tr>
+<tr><td>EUR/USD</td><td>1,0775</td><td>plus bas depuis d&eacute;but 2025 (1,0754)</td><td><a href="https://www.home.saxo/en-gb/content/articles/macro/market-quick-take---nosedive-in-global-risk-sentiment-continues---11-december-2026-11122026">Saxo</a></td></tr>
+<tr><td>10 ans am&eacute;ricain</td><td>&asymp;4,875 %</td><td>stable, achat refuge jeudi</td><td><a href="https://www.home.saxo/en-gb/content/articles/macro/market-quick-take---nosedive-in-global-risk-sentiment-continues---11-december-2026-11122026">Saxo</a></td></tr>
+</tbody>
+</table>
+
+<hr>
+<h2>Le Fil de la Semaine</h2>
+<p>Un même geste, répété sous des formes différentes : quelqu'un referme quelque chose, et le mécanisme grince. La Fed resserre ses taux et le marché se fissure plutôt que de plier proprement. Nvidia referme six ans de silence sur Pékin et c'est le silence lui-même qui devient la preuve. Un ministère tchèque coupe son propre réseau pour se protéger et c'est la coupure qui révèle l'ampleur du problème. Même HashiCorp, l'entreprise dont le métier est de fabriquer des clés numériques, découvre que ses propres clés ont pu être volées.</p>
+<p>Deux exceptions, et elles se ressemblent : la France n'a rien caché de son pari nucléaire — chaque chiffre, chaque site, chaque décision du conseil d'administration est public, daté, contestable — et le jury du Turner Prize n'a pas eu besoin de secret pour choisir une œuvre sur la mémoire ouvrière plutôt qu'un geste plus consensuel. Ce qui tient cette semaine, c'est précisément ce qui n'a jamais prétendu être verrouillé.</p>
+<p>Le reste — les marchés, les clauses, les ministères, le détroit — appartient à une autre catégorie : celle des systèmes qui se croyaient fermés et qui découvrent, les uns après les autres, qu'ils ne l'étaient pas.</p>
+
+<hr>
+<h2>À surveiller la semaine prochaine</h2>
+<ul>
+<li><strong>17 décembre</strong> — Howard Lutnick, secrétaire au Commerce, témoigne devant le Sénat sur l'application des contrôles à l'export à la lumière de la clause secrète Nvidia-Pékin (<a href="https://cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang">CBS News</a>).</li>
+<li><strong>Semaine du 14 décembre</strong> — le ministère tchèque de l'Intérieur doit confirmer ou infirmer l'hypothèse d'un rançongiciel, et rétablir ou non eDoklady avant les fêtes (<a href="https://therecord.media/cyberattack-hits-czech-interior-ministry">The Record</a>).</li>
+<li><strong>À tout moment</strong> — HashiCorp doit confirmer si le vol de clés de signature a réellement atteint des paquets publiés du Terraform Registry, ou seulement son infrastructure interne (<a href="https://labs.cloudsecurityalliance.org/research/csa-research-note-hashicorp-ci-bot-signing-key-theft-2026121/">Cloud Security Alliance</a>).</li>
+<li><strong>Avant fin décembre</strong> — surveiller une action de notation ou un refinancement chez CoreWeave/Nebius, dont la dette se négocie désormais près de 15 %, contre 9,625 % en juin (<a href="https://www.tikr.com/blog/no-more-jensen-put-for-ai-put-differently-neoclouds-just-lost-their-safety-net">TIKR</a>).</li>
+<li><strong>Janvier 2027</strong> — tester la prévision de Windward : le trafic à Ormuz reste-t-il scotché à 80 % sous son niveau d'avant-guerre, ou une nouvelle escalade le fait-il encore chuter (<a href="https://safety4sea.com/windward-global-maritime-security-risks-set-to-persist-in-2027/">Safety4Sea</a>) ?</li>
+</ul>
+
+<hr>
+<h2>L'Angle Mort de la Semaine</h2>
+<p>Pendant que les marchés, Nvidia et deux ministères accaparaient toute l'attention, l'épidémie de maladie à virus Bundibugyo en République démocratique du Congo a continué de s'aggraver sans qu'aucune grande rédaction généraliste ne la rouvre cette semaine. Selon le dernier bilan de l'ECDC (données au 8 décembre), elle totalise désormais 12 956 cas confirmés et 6 445 morts — déjà la plus grande épidémie de ce virus jamais documentée — après 472 cas et 283 décès supplémentaires en une semaine dans l'Ituri, le Nord-Kivu, le Haut-Uele et le Tshopo (<a href="https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-10">ECDC</a>). Le même 7 décembre, le Nigeria a été déclaré indemne d'Ebola après 42 jours sans nouveau cas — une vraie bonne nouvelle, noyée dans le même silence — tandis que le Kenya signale de son côté un foyer de neuf cas, dont deux décès (<a href="https://www.contagionlive.com/view/ebola-outbreak-nears-12-700-cases-as-drc-confirmed-deaths-reach-6289">Contagion Live</a>). Aucun traitement ni vaccin homologués ne cible spécifiquement le virus Bundibugyo ; ceux qui existent visent Ebola Zaïre. Le détroit a son verrou grippé ; cette épidémie a le sien — celui de l'attention — et il ne tient plus du tout.</p>
+</div><div class="bottom-nav"><a href="../2026-12-14.html"><span class="bottom-nav-label">&larr; Retour</span><span class="bottom-nav-title">Premi&egrave;re page</span></a><a href="../archive.html" style="text-align:right"><span class="bottom-nav-label">Archives &rarr;</span><span class="bottom-nav-title">Toutes les &eacute;ditions</span></a></div></div><div class="site-footer">The World Affair &mdash; NEXUS Intelligence &mdash; v1.1 &mdash; hebdo</div>
+</body></html>
