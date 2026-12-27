@@ -88,16 +88,36 @@
 
 <p>Eight categories. Each one opens with what the technique is, then the books that teach it and what you get from each. <mark>Every link goes to the publisher, the author or a named bookseller, or to a text you read on the page.</mark> Links and stock were checked on 27 December 2026; euro figures beside dollar prices use that week's rate, before shipping and tax.</p>
 
-<div class="tiles">
-    <div class="tile" style="--t:#2d4a5e"><a class="tile__name" href="#whole">Modernist cooking</a><span class="tile__how">Start with Modernist Cuisine at Home.</span></div>
-    <div class="tile" style="--t:#5f7f7a"><a class="tile__name" href="#sous-vide">Sous vide</a><span class="tile__how">Start with Baldwin, then Roca.</span></div>
-    <div class="tile" style="--t:#c4a35a"><a class="tile__name" href="#textures">Gels, foams, spheres</a><span class="tile__how">Start with the Hydrocolloids Primer.</span></div>
-    <div class="tile" style="--t:#46618a"><a class="tile__name" href="#nitrogen">Liquid nitrogen</a><span class="tile__how">Start with the safety primer.</span></div>
-    <div class="tile" style="--t:#a8664f"><a class="tile__name" href="#broth">Broth</a><span class="tile__how">One book: Camarena.</span></div>
-    <div class="tile" style="--t:#8a6a4f"><a class="tile__name" href="#bread">Bread and pizza</a><span class="tile__how">Start with Modernist Bread at Home.</span></div>
-    <div class="tile" style="--t:#7a6a8a"><a class="tile__name" href="#restaurants">Restaurant books</a><span class="tile__how">Start with Tickets Evolution.</span></div>
-    <div class="tile" style="--t:#6f8a6a"><a class="tile__name" href="#science">The science</a><span class="tile__how">Start with McGee.</span></div>
-</div>
+<style>
+/* The bookshelf index: this article only. Flat colour, no gradient, no shadow, square corners. */
+.bookshelf { display: grid; grid-template-columns: 1fr 1fr; margin: var(--space-8) 0; }
+.bookshelf__row { display: flex; align-items: flex-end; gap: 4px; padding: 0 6px; height: 312px; border-bottom: 10px solid #8a6a4f; }
+.prose .bookshelf__book { --c: color-mix(in srgb, var(--t) 84%, #000); flex: var(--w) 1 0; min-width: 0; height: var(--h); display: flex; align-items: center; justify-content: flex-start;
+  writing-mode: vertical-rl; padding: 24px 0 20px; background: var(--c); color: #fff; text-decoration: none; position: relative; transition: transform .18s ease; }
+.bookshelf__book::before, .bookshelf__book::after { content: ""; position: absolute; left: 0; right: 0; height: 5px; border-top: 1px solid currentColor; border-bottom: 1px solid currentColor; opacity: .55; }
+.bookshelf__book::before { top: 10px; } .bookshelf__book::after { bottom: 8px; }
+.prose .bookshelf__book--light { --c: var(--t); color: #0a0a0a; }
+.prose .bookshelf__book:hover, .prose .bookshelf__book:focus-visible { transform: translateY(-8px); }
+.bookshelf__text { display: block; line-height: 1.3; }
+.bookshelf__name { display: block; font-family: var(--font-serif); font-size: 1.12rem; font-weight: 700; white-space: nowrap; }
+.bookshelf__pick { display: block; font-size: .76rem; white-space: nowrap; }
+@media (max-width: 640px) { .bookshelf { grid-template-columns: 1fr; row-gap: 14px; } }
+@media (prefers-reduced-motion: reduce) { .prose .bookshelf__book { transition: none; } }
+</style>
+<nav class="bookshelf" aria-label="The eight categories">
+    <div class="bookshelf__row">
+        <a class="bookshelf__book" href="#whole" style="--t:#2d4a5e; --h:300px; --w:1.25"><span class="bookshelf__text"><span class="bookshelf__name">Modernist cooking</span><span class="bookshelf__pick">Start with Modernist Cuisine at Home</span></span></a>
+        <a class="bookshelf__book" href="#sous-vide" style="--t:#5f7f7a; --h:262px; --w:1"><span class="bookshelf__text"><span class="bookshelf__name">Sous vide</span><span class="bookshelf__pick">Start with Baldwin, then Roca</span></span></a>
+        <a class="bookshelf__book bookshelf__book--light" href="#textures" style="--t:#c4a35a; --h:284px; --w:1.1"><span class="bookshelf__text"><span class="bookshelf__name">Gels, foams, spheres</span><span class="bookshelf__pick">Start with the Hydrocolloids Primer</span></span></a>
+        <a class="bookshelf__book" href="#nitrogen" style="--t:#46618a; --h:250px; --w:1"><span class="bookshelf__text"><span class="bookshelf__name">Liquid nitrogen</span><span class="bookshelf__pick">Start with the safety primer</span></span></a>
+    </div>
+    <div class="bookshelf__row">
+        <a class="bookshelf__book" href="#broth" style="--t:#a8664f; --h:236px; --w:0.85"><span class="bookshelf__text"><span class="bookshelf__name">Broth</span><span class="bookshelf__pick">One book: Camarena</span></span></a>
+        <a class="bookshelf__book" href="#bread" style="--t:#8a6a4f; --h:292px; --w:1.15"><span class="bookshelf__text"><span class="bookshelf__name">Bread and pizza</span><span class="bookshelf__pick">Start with Modernist Bread at Home</span></span></a>
+        <a class="bookshelf__book" href="#restaurants" style="--t:#7a6a8a; --h:270px; --w:1.1"><span class="bookshelf__text"><span class="bookshelf__name">Restaurant books</span><span class="bookshelf__pick">Start with Tickets Evolution</span></span></a>
+        <a class="bookshelf__book" href="#science" style="--t:#6f8a6a; --h:246px; --w:1"><span class="bookshelf__text"><span class="bookshelf__name">The science</span><span class="bookshelf__pick">Start with McGee</span></span></a>
+    </div>
+</nav>
 
 <h2 id="whole">Modernist cooking, the whole subject</h2>
 <p><strong>Definition.</strong> Cooking that uses laboratory knowledge and tools, such as exact temperature, vacuum, gelling powders and extreme cold, to control texture and flavour.</p>
