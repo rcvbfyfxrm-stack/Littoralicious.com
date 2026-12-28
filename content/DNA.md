@@ -20,58 +20,89 @@ you haven't earned the next line yet.*
   is literal: the `.sous` block opens the page with one sentence you would say out loud to your sous
   chef, and everything below is the science behind it. **Those three templates only** (founder ruling
   2026-09-08). Elsewhere the piece opens on its own register, and the same discipline applies in prose.
-- **Then the sum-up.** An `.article-toc` with a one-line description under every section — the reader
-  sees the whole piece and clicks to what they came for. No promise box (founder rule 2026-08-26).
-  Rare words define themselves on click; stories sit where they bite.
-- **One idea per section.** `<h2>` headings that promise value; short paragraphs; bold
-  lead-ins. No walls of text — a wall is where focus dies.
-- **Re-hook the eye.** Break long stretches with a `.note--quote` pull-quote — one striking line.
-- **Land the insight where it's earned.** `.note--key` ("Key Point") at each decision point;
-  `.note--science` for the mechanism, exactly where it bites.
-- **Make it usable mid-read.** `.note--action` for the move; `.note--warning` for the failure mode.
+- **Then the template's own device** (rebuilt 2026-12-28). Each template opens on its signature: the
+  label, the steps, the chronicle, the slip, the ticket, the ledger, the ticks, the chart, the verdict,
+  the log. It shows the whole piece at a glance, which is the job the `.article-toc` sum-up did; a
+  rebuilt template carries no contents list. No promise box (founder rule 2026-08-26). Rare words
+  define themselves on click; stories sit where they bite.
+- **One idea per section.** A heading says something about its section ("Ten minutes of hard boil bind
+  the oil into the broth", never "The Mechanism"). No line under it, no number before it. Short
+  paragraphs, 130 words at most. No walls of text — a wall is where focus dies.
+- **One box, the move.** `.note--action` with its own label (Tonight, Order, Keep, Before you sign),
+  once per piece. The mechanism is written in the prose, exactly where it bites. No pull-quote box; the
+  Essay sets one sentence apart with `p.pull`.
+- **One marked phrase.** `<mark>` on the number or the words to remember, once.
+- **On board, in one fixed place.** `p.onboard` holds what changes on a yacht, and only when something
+  true and specific follows from the piece.
 - **Never stall the reader.** Define jargon inline with `.term` — they never leave the page to look something up.
 - **Do not close on a repeat.** The closing takeaway box is retired on every template (founder rule
   2026-09-05): the sous-chef line at the top already carries it, and a reader who left never reaches
   a summary at the foot. End on the last real thing you have to say, then the folded sources.
-- **Cite with a marker, not a parenthesis.** A fact that needs a source takes a numbered `.ref`; the
-  reader clicks it and checks the claim without leaving the sentence. Full citations sit folded at the
-  foot.
+- **Cite with a marker, not a parenthesis.** A fact that needs a source takes a numbered `.ref`, or
+  names its source in the sentence ("The FDA Food Code gives…"); never an author and year in brackets.
+  With a marker the reader clicks and checks the claim without leaving the sentence. Full citations sit
+  folded at the foot.
+
+**Short is the rule (founder, 2026-12-28).** Every template states a word budget, and it is a ceiling.
+*"For important article like sourdough you can do a more in depth article but only for special topic"*:
+a deeper piece is written only on a topic Arnaud has named.
+
+The pages built before 2026-12-28 keep their devices (the sum-up, the pull-quote, the Key Point and
+Science boxes, the cards and tiles), and their CSS stays in `style.css`. Do not write them on a rebuilt
+template.
 
 **The focus test:** read it as a tired chef at 11 PM, mid-charter. If your eye drifts even
 once — cut, tighten, or add a hook. Ship only when it doesn't.
 
-## Captivating design — the toolkit
+## Captivating design — the notebook
 
-Plain prose loses people. **Every article is designed to be read** — boxes, highlights, and
-visual beats that hold the eye the whole way down. Reach for these (all locked CSS, no new styling):
+> Rebuilt 2026-12-28 on the founder's brief: *"more unique, more direct, less long, more clear and more
+> interesting and captivating for professional chefs specially that work on yacht… the bible of
+> yachtchefs… better design while keeping kind of notebook feeling. make each template better more
+> unique of its own."*
 
-**Boxes / callouts** (each auto-labels itself):
-- `<div class="article-toc">` with `article-toc__desc` lines — the sum-up (the promise box is retired).
-- `<span class="term" data-def="…">` — click-to-define; `data-kind="story"` for a tale. `pair-cards` for pairings; `details.fold.fold--specimen` for the ingredient intro's specimen case (the sketch on the glass, the name and the origin folded inside).
-- `<div class="note note--key"><p>…</p></div>` → **Key Point** · `note--science` → **The Science** ·
-  `note--action` → **Takeaway** · `note--warning` → **Warning** · `note--quote` → pull-quote.
-- **Custom-labeled box** (clever, use it): `<div class="note" data-label="The Number"><p>…</p></div>`
-  — any label you invent: `data-label="Myth"`, `"At Sea"`, `"Field Test"`, `"In One Line"`.
+A page reads like a working notebook: plain prose under headings that say something, and **one signature
+device per template** that no other template uses. The devices are new classes in
+`assets/css/notebook.css`; `style.css` is untouched. Markup contracts: `DESIGN-LOCK.md` → *The notebook set*.
 
-**Highlighting (surlignement)** — pull the eye to the words that matter:
-- `<mark>key phrase</mark>` or `<span class="highlight">…</span>` — yellow highlight on the
-  one phrase per section that must land. `<span class="term">jargon</span>` for inline defs.
-  Bold the lead-in of a paragraph so a skimmer still gets the point.
+| # | Template | Its device |
+|---|---|---|
+| 01 | Ingredient Profile | `dl.specimen-tag` — the specimen label, double-ruled, beside the pen sketch |
+| 02 | Technique | `ol.steps` — the instruction large, the reason as a note under it |
+| 03 | Heritage | `ol.chronicle`, dated entries on a rule, and `p.legend`, the story struck through |
+| 04 | Study Decoded | `div.slip` — the library slip, a typed catalogue card with its stamp |
+| 05 | Recipe Blueprint | the `rcp` engine and the galley cards — LOCKED, unchanged |
+| 06 | Supply Alert & Forecast | `div.ticket` — a docket torn off a pad |
+| 07 | Career & Industry | `table.ledger` — the money in its own ruled column, the source on every row |
+| 08 | Galley Operations | `ul.ticks` — a list with a box to tick, grouped by where you stand |
+| 09 | Port Call | `table.chart` over the supplier map |
+| 10 | Equipment Review | `div.verdict` with its stamps, and `table.tested` |
+| 11 | Weekly Brief | `dl.log` — the week entered item by item |
+| 12 | Essay | the plain page, and `p.pull`, one sentence set apart |
 
-**Visual blocks** (vary them so no two pieces feel identical):
-- The dark **Identity Card** (ingredient facts), the green **Science callout** (chemistry list),
-  the wheat **Pairing grid**, the **At-a-Glance** stats grid, labelled `<div class="divider">`s.
-- A **"one big number"** stat, a **before/after** two-column, a **myth-vs-mechanism** pair.
+**On every rebuilt template:**
+- `<div class="sous">` on Technique, Study Decoded and Equipment Review only.
+- `<div class="note note--action" data-label="…">` — the one box, the move. No other box.
+- `<mark>` once; `<span class="term" data-def="…">` on every rare word; `<sup class="ref">` markers, or
+  the source named in the sentence.
+- `<p class="onboard">` — what changes on a yacht, when something true follows.
+- `details.fold.fold--sources` at the foot.
+- Still sanctioned where they speak: the pen sketch (`figure.specimen`), one `data-table`, the smart
+  explainer on a technique, the Port Call map.
 
-**Clever patterns:**
-- **The scannable spine:** someone reading ONLY the boxes, `<mark>`s, bold lead-ins and `<h2>`s
-  should still get the entire argument. Build that skim-path on purpose.
-- **One hook per screen:** never more than ~150 words of unbroken prose before a box, highlight,
-  pull-quote, or divider re-grabs the eye.
-- **Vary the rhythm:** rotate which devices you use piece to piece — predictable = invisible.
-- Lead a section with the payoff, not the wind-up. Close on a single takeaway box.
+### Authentic, and not AI (founder, 2026-12-28: *"make all authentic and doest read AI"*)
 
-Design serves focus, never decoration. If a box doesn't earn attention, cut it.
+- **True only.** Every name, number, date and quote comes from a source read that day, or from Arnaud.
+- **Never write for him.** No "I", no "we tested", no "tested at sea" from a routine. The slot
+  *In Arnaud's hand* (`p.hand`) is filled by him alone.
+- **Plain sentences.** Two dashes at most in a piece. No list of three for rhythm. No turn of the kind
+  "it is not this, it is that". No paired slogan.
+- **The title is one plain statement** a chef could repeat. No colon, no question, no exclamation mark.
+- **Say each thing once.**
+
+The older toolkit (the sum-up, the Key Point / The Science / Warning boxes, pull-quotes, the Identity
+Card, stat grids, pairing cards, tiles, dividers, kickers) stays in `style.css` for the pages built with
+it and for the Recipe Blueprint. Design serves focus, never decoration.
 
 ## Mission
 
@@ -107,7 +138,8 @@ Then serious cooks who want the *why*. Write to a competent professional; never 
 - **Direct.** "Do this," not "you might consider." Specific: numbers, °C, times.
 - **Honest about uncertainty.** "Worked 14 of 16 trials," not false certainty.
 - **Sourced, not asserted.** The blueprint signature: *"Three modifications. Five sources. One [dish]."*
-- **Tested at sea.** Practicality is the proof; sign-off *"Tested at sea."*
+- **Tested at sea** is the standard. The words are printed only where Arnaud ran the test himself and
+  said so; a routine never writes them (2026-12-28: authentic means true).
 - **Warm underneath the rigour.** Nurture, not flex.
 - No padding, no hype, **no emoji anywhere** — not in body, not in template chrome, not in box labels. Emoji read as AI and break the human-publication voice. Lean on the locked CSS components for visual beats instead. (Functional UI glyphs in a separate tool — ★/✓/⚠ in Port Call, crew-catalog — are tolerated; decorative emoji are not.) Respect the reader's competence.
 - **Spelling:** house style leans British for cooking terms (flavour, colour, caramelise).
@@ -203,26 +235,28 @@ not create a new format. **Auto-select the template** — infer it from what the
 test → Technique (slug the-method-technique), study → Study Decoded (slug the-evidence), city → Port Call,
 gear → Equipment Review (slug the-locker), career → Career & Industry (slug trade-winds), galley ops →
 Galley Operations (slug tight-ship), sourcing or forecast → Supply Alert & Forecast (slug signal-fire),
-culture → Heritage (slug littoral-heritage-article), digest → Weekly Brief). **Never ask which template** — pick it, state the fit in
+culture → Heritage (slug littoral-heritage-article), digest → Weekly Brief, an argument or a ranking
+explained → Essay). **Never ask which template** — pick it, state the fit in
 one line (e.g. *"Template fit: Technique (02)"*), and proceed.
 
-| # | Template | Section | Length | Use for |
+| # | Template | Section | Budget | Use for |
 |---|---|---|---|---|
-| 01 | Ingredient Profile | Ingredients | 6–9 min | The one ingredient template: the specimen case (sketch on the glass; name + origin folded), the taste, the science, the pairings as cards, the galley tiles, how to buy |
-| 02 | Technique | Techniques & Recipes | 8–15 min | Technique brief — Provoke → Instruct → Prove. A counted test lives in The Bench slot inside Prove. Not a recipe |
-| 03 | Heritage | Heritage | 10–20 min | Culture & history — the founding facts ride the historical arrow; no Origin Card |
-| 04 | Study Decoded | Food Science | 1–2 min | Single-study translation — numbered source markers, sources folded |
-| 05 | Recipe Blueprint | Techniques & Recipes | 8–15 min | The recipe — ratio, science, two services, galley cards |
-| 06 | Supply Alert & Forecast | Industry & Ports | **2–4 min** | An alert, in ONE section: what moved, the context, how it hits us, what to do about it — plus the call with its horizon and falsifier |
-| 07 | Career & Industry | Industry & Ports | 4–8 min | Regional shifts / career & industry |
-| 08 | Galley Operations | Techniques & Recipes | **3–5 min** | ONE galley problem solved — context, the fix, why it works, what it costs. "How to stop scrubbing oven trays", not "how the galley runs" |
-| 09 | Port Call | Industry & Ports | **8–12 min** | City provisioning guide on a real supplier map, read three ways by dwell time, with a search bar and a keep-list. The supplier detail lives in the cards, so the prose is shorter than the old text-table guide. Provisioning only — eating out is the Terroir guide's job |
-| 10 | Equipment Review | Techniques & Recipes | **4–6 min** | Equipment review — the verdict first, then the engineering that earns it |
-| 11 | Weekly Brief | Industry & Ports | 3–5 min | Digest |
-| 12 | Essay | Industry & Ports | 4–8 min | The plain page — the answer, then three to six sections, one device each at most. For a reading list, a ranking explained, an argument |
+| 01 | Ingredient Profile | Ingredients | 1,600 words | One ingredient: the specimen label and the sketch, what to buy and how to keep it, where the flavour sits, how to use it, the dock's belief checked, the namesakes |
+| 02 | Technique | Techniques & Recipes | 1,350 words | One technique: the sous-chef line, the steps each with its reason, the mechanism (the explainer when it moves), what it does not do, the numbers. Not a recipe |
+| 03 | Heritage | Heritage | 1,400 words | A dish's documented life: the definition, the chronicle, the legend struck through and the record, the method as first written, who guards the name, how it is served |
+| 04 | Study Decoded | Food Science | 450 words | One paper: the sous-chef line, the library slip, what was done and found, what it does not prove, what a chef does with it. A deep version (about 1,100 words) only on a special topic Arnaud has named |
+| 05 | Recipe Blueprint | Techniques & Recipes | 8–15 min | The recipe — ratio, science, two services, galley cards. **LOCKED, not rebuilt** |
+| 06 | Supply Alert & Forecast | Industry & Ports | 600 words | An alert: the ticket (price, window, order), what moved, what to buy, what would prove the call wrong, the report-back date |
+| 07 | Career & Industry | Industry & Ports | 1,400 words | One question about the working life: the figures, the ledger with a source on every row, what moves the figure, the rule behind it named to its paragraph |
+| 08 | Galley Operations | Techniques & Recipes | 1,000 words | ONE job in the galley, as the list a chef works down, then why it runs in that order. "How to receive a week of provisions", not "how the galley runs" |
+| 09 | Port Call | Industry & Ports | 1,300 words | City provisioning guide: the port's hard fact, the chart over the real supplier map, the stops by time alongside, the agent's order in writing. Provisioning only — eating out is the Terroir guide's job |
+| 10 | Equipment Review | Techniques & Recipes | 1,100 words | Kit judged for a galley: the sous-chef line, the verdict stamps, what was tested and by whom, what each choice costs |
+| 11 | Weekly Brief | Industry & Ports | 900 words | The week entered item by item, then what closed and what is still open |
+| 12 | Essay | Industry & Ports | 1,100 words | The plain page — the answer, then three to five sections, one sentence set apart. For an argument, a ranking explained, a question the trade keeps asking |
 
-**Length:** prefer the ruthless 8–12 minute cut. Formats listed longer (Heritage,
-Port Call) must open with the two-minute-version block so depth is opt-in.
+**Length (founder, 2026-12-28): short is the rule.** The budgets are ceilings, counted in words of
+prose; the device, the tables and the sources are extra. A deeper piece is written only on a special
+topic Arnaud has named. Sourdough is the one named so far.
 
 **Warmth is mandatory in food-facing templates** (Ingredient Profile, Heritage,
 Blueprint, Evidence, Method): every piece carries at least one tradition/people beat — the
@@ -231,8 +265,8 @@ Grandmother pillar must be visible, not implied.
 Social posts have their own canon: `content/SOCIAL-POSTS.md` (max 3 posts per article, every
 post teaches — substance before volume).
 
-Manifesto / framework pieces use the **Industry & Ports** category (slug `the-bridge`) with a Technique or Supply Alert & Forecast
-structure — there is no free-form essay format.
+Manifesto / framework pieces are **Essays** (12), in the **Industry & Ports** category (slug
+`the-bridge`). The Essay is the plain page; it is never the way out of a template that fits.
 
 ## Design identity (the lock)
 
@@ -240,7 +274,8 @@ Refined light **journal**. Tokens: paper `#fafafa`, ink `#0a0a0a`, sea `#2d4a5e`
 `#94a3b8`; Georgia serif headlines, system sans body, SF Mono for data; Perfect-Fourth
 scale (1.333). No gradients, no rounded corners on content blocks, no stock photography,
 monochrome images. Metric units (Fahrenheit in parens). The sealed CSS is
-`assets/css/style.css` — match the latest file, never improvise the look.
+`assets/css/style.css` — match the latest file, never improvise the look. Since 2026-12-28 each rebuilt
+template has one notebook device, as new classes in `assets/css/notebook.css`; `style.css` is unchanged.
 Motion serves focus, never decoration — the sanctioned animations are the technical-pencil
 draw-on figure and the reader-driven **smart explainer** for techniques and science mechanisms,
 used only when the mechanism visibly moves (see DESIGN-LOCK Motion + META-PROMPT).

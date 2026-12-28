@@ -2,6 +2,7 @@
 <html lang="en" data-theme="light">
 <head>
 {{HEAD}}
+    <link rel="stylesheet" href="../assets/css/notebook.css">
 </head>
 <body>
 
@@ -38,70 +39,40 @@
 
             <div class="article__content container" style="max-width: 78ch; margin: 0 auto; padding: var(--space-8) var(--space-4);">
 
-                <!-- BODY:BEGIN — Template 12, ESSAY (file essay). ADDED 2026-11-06 (founder: "for article that dont really fit any template like this one maybe. do something different. Clear, direct, concised simple with depth. No Noise."). THE PLAIN PAGE: for a piece whose subject is real but whose shape is none of the other eleven — a reading list, a ranking explained, an argument, a question the trade keeps asking. It is NOT the escape hatch from a template that fits: an ingredient is still 01, a recipe still 05, a single study still 04. SPINE: the sous-chef line (the answer, one sentence) → one short paragraph saying what the piece covers and when the facts were checked → three to six h2 sections, each with its one-line kicker → Sources, folded. Each section carries prose and AT MOST ONE device: a list, or one small table, or one callout. IDENTITY (META-PROMPT grid): OPENING REGISTER = the answer, stated flat · SIGNATURE = the absence of furniture — the h2s and kickers alone tell the whole piece · PRO-HOOK = one number or fact per section the reader did not have, with its named source · CAPTIVATE (founder 2026-11-06: "more littoralicious and captivating so people stay focus"), locked components only, each OPTIONAL: a `glance` strip of three or four TRUE surprising numbers after the intro; when the piece is N named things, a `tiles` index (one tile per section: the section name linking to its anchor + the one thing to make or know, one hue per tile, make the last tile `tile--wide` if the row would leave a gap); ONE `note--quote` pull-quote; B&W photos cropped landscape 4:3 around the subject, never a full-height portrait. FORBIDDEN = numbers between sections (founder 2026-11-06), verdict chips, cards, the sum-up TOC, more than two callouts besides the one pull-quote, two devices in a row with no prose between, a closing recap, any sentence that only announces the next one, any number in the glance strip that is not sourced in the body. LENGTH: 4-8 min, about 800-1,600 words; cut to it. TEST before shipping: delete every adjective you cannot defend with a fact; if a section's kicker and first sentence say the same thing, cut the sentence. -->
+                <!-- READER RULES (founder, 2026-08-26): every rare word carries a click definition, span.term with data-def; concision is law. No contents list: the template's own device opens the page. -->
+<!-- BODY:BEGIN — Template 12, ESSAY (file essay), rebuilt 2026-12-28 on the founder's 2026-11-06 brief ("clear, direct, concised simple with depth. No Noise."). THE PLAIN PAGE, for a piece whose subject is real and whose shape is none of the other eleven: an argument, a ranking explained, a question the trade keeps asking. Never the way out of a template that fits: an ingredient is still 01, a recipe still 05, a single study still 04. Reference build: articles/the-50-best-what-the-list-measures.html. SPINE: the answer in two sentences · the facts, dated · three to five sections · one sentence set apart · what a chef does with it · sources, folded. BUDGET: 1,100 words of prose at most. IDENTITY: OPENING = the answer, stated flat, in the first paragraph · SIGNATURE = the absence of furniture: a plain page, numbered source markers, and ONE sentence set apart · PRO-HOOK = one fact per section the reader did not have, with its named source · FORBIDDEN = a sous-chef line (it belongs to templates 02, 04 and 10); any box, card, tile, strip or table; a second sentence set apart; an accusation the sources do not carry (write "we found no public evidence of", and say what was looked at); a quote without its date and where it was said; an ending that repeats the opening. -->
+<!-- AUTHENTIC, AND NOT AI (founder, 2026-12-28: "make all authentic and doest read AI"). True only: every name, number, date and quote comes from a source read today, or from Arnaud. Never write "I", "we tested" or "tested at sea" for him. Plain sentences. At most two dashes in the whole piece. No list of three for rhythm. No turn of the kind "it is not this, it is that", and no paired slogan. A heading says something about its section; it never names the slot ("Ten minutes of hard boil bind the oil into the broth", never "The Mechanism"). No line under a heading, no numbers between sections, no contents list, no pull-quote box, no closing takeaway. The title is one plain statement a chef could repeat, with no colon, question or exclamation mark. A fact that needs a source names it in the sentence or takes a numbered marker; never an author and year in brackets. Say each thing once. SHORT IS THE RULE: the budget above is a ceiling. A longer piece is written only on a special topic Arnaud has named. -->
 
-<div class="sous">
-    <p>[The answer in one sentence, spoken the way a sous-chef would say it across the pass: what is true, and what to do about it. No preamble.]</p>
-</div>
+<p>[The answer, in two sentences: what is true, and the limit of what can be known.]</p>
+<p>[The facts that prompted the piece: what happened, where, on what date, who said what, each with its marker<sup class="ref" data-kind="source" data-word="[Author YEAR]" data-def="[Full citation, and the exact figures the source supplies.]"></sup>.]</p>
 
-<p>[One paragraph, three sentences at most: what this piece covers, what it leaves out, and the date the facts were checked. Put the single most useful fact in <mark>a mark</mark>.]</p>
+<h2>[The first part of the argument, as a statement]</h2>
+<p>[The facts, in order, each with its source marker. Figures as the source prints them.]</p>
+<p>[What follows from them, and what does not.]</p>
 
-<!-- OPTIONAL — the glance strip: three or four true numbers, each sourced in the body.
-<div class="glance">
-    <div class="glance__cell"><span class="glance__num">[n]</span><span class="glance__label">[what it counts]</span></div>
-</div>
+<h2>[The other side, given its full strength, as a statement]</h2>
+<p>[What the other side says and what supports it. What was checked and not found.]</p>
+<!-- ONE SENTENCE SET APART. Once per piece, or not at all. The sentence the whole argument turns on, in the essay's own words, never a quote. -->
+<p class="pull">[The sentence.]</p>
+<p>[What would settle the question, and whether anyone publishes it.]</p>
+
+<h2>[What a chef does with it, as a statement]</h2>
+<p>[How to use the subject at work: with guests, for a stage, for a hire. Plain and specific, with no moral.]</p>
+<p>[The context that keeps the judgement fair.]</p>
+
+<!-- IN ARNAUD'S HAND. Optional. A note from his own galley, in his own words, dictated or typed by him. A drafting or rewriting routine NEVER fills this slot and never invents it: leave it out.
+<p class="hand">[His words only.]</p>
 -->
-
-<!-- OPTIONAL — the tiles index, when the piece is N named things. One line before it, then one tile per section.
-<p>[One line: what the tiles are.]</p>
-<div class="tiles">
-    <div class="tile" style="--t:#2d4a5e"><a class="tile__name" href="#one">[Section]</a><span class="tile__how">[the one thing to make or know].</span></div>
-</div>
--->
-
-
-<h2 id="one">[First section: a plain noun phrase, never a question]</h2>
-<p class="kicker">[the one thing this section gives the reader, in one line]</p>
-
-<p>[Prose. Lead with the fact, then the reason. Numbers in units, names in full, sources as <sup class="ref" data-kind="source" data-word="[short name]" data-def="[the full reference: author, title, publisher or journal, year, DOI or URL, and the exact figure used]"></sup> markers. Never more than about 150 words before a heading, a list or a table.]</p>
-
-<h2 id="two">[Second section]</h2>
-<p class="kicker">[its one line]</p>
-
-<p>[One line that frames the list, so it does not sit straight under the kicker.]</p>
-
-<ul>
-    <li><strong>[The item, named.]</strong> [The one clause that makes it worth the reader's time.]</li>
-    <li><strong>[Item.]</strong> [Its clause.]</li>
-</ul>
-
-<h2 id="three">[Third section]</h2>
-<p class="kicker">[its one line]</p>
-
-<p>[Prose. A section may instead carry ONE small table (two or three columns, words short enough for a phone) or ONE callout — never both, and never a callout straight after a list.]</p>
-
-<!-- OPTIONAL — at most two callouts in the whole piece, each where it earns it: note--warning for the thing that hurts someone, note--science for the mechanism a claim stands on. Delete if unused.
-<div class="note note--warning">
-    <p>[The failure, and the tell that you have hit it.]</p>
-</div>
--->
-
-<h2 id="use">[Last section: what a chef does with this — the use, not a recap]</h2>
-<p class="kicker">[the action, in one line]</p>
-
-<p>[What changes in the galley or the career tomorrow. If the honest answer is "nothing yet", say so and say what would change it.]</p>
-
-<!-- SOURCES, FOLDED. Keep the inner div.article-sources markup exactly as it is: the linter exempts that block by matching this opening tag. -->
+<!-- SOURCES, FOLDED. One paragraph per source, in the order the piece uses them, numbered when the piece carries markers. Say what was read and when. Keep the inner div.article-sources exactly as it is: the linter exempts that block by this opening tag. -->
 <details class="fold fold--sources">
     <summary><span class="fold__title">Sources</span><span class="fold__chev"></span></summary>
     <div class="fold__body">
         <div class="article-sources">
             <strong>Sources</strong>
-            <p>[Every source behind a printed fact, named in full, with the date it was read.]</p>
+            <p>[Author or body. &ldquo;Title.&rdquo; <em>Publication</em>, date. DOI or page. What was read, and when.]</p>
         </div>
     </div>
 </details>
-
 <!-- BODY:END -->
 
                 <!-- Article Engagement -->

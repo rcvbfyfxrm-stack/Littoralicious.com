@@ -25,32 +25,29 @@
 6. **WARM.** The Grandmother pillar visible — mandatory in food-facing templates, recommended
    everywhere. Rigour is the method; nurture is the reason.
 
-## THE OPENING (law) — the sous-chef line, then the sum-up
+## THE OPENING (law) — the sous-chef line on three templates, the template's own device on all
 
 **Founder ruling, 2026-09-08: the sous-chef line belongs to three templates — Technique (02), Study
 Decoded (04) and Equipment Review (10) — and nowhere else.** On those, the `.sous` block is the first
 thing on the page, before the template's own opening register — one sentence in the imperative, specific, no
 hedge, the kind a chef actually says out loud across a galley. The piece then earns it. This is what
-makes the Gear Review lead with the verdict, the Supply Alert lead with the move, and the Study
-Decoded lead with the finding rather than the paper.
+makes the Gear Review lead with the verdict, the Technique lead with the whole method in a sentence,
+and the Study Decoded lead with the finding rather than the paper.
 
 **It replaced the closing takeaway box on every template** (the old "The one thing" / "Say it at the
 pass"). The answer is not repeated at the foot: a reader who needed it has already had it, and a
 reader who left never reached the repeat. Do not re-add a closing takeaway.
 
-Founder rule, 2026-08-26: **no template promises what you get before you buy it.** The second opening
-device is the **sum-up** — the `article-toc` with a one-line description under every section, so the reader
-sees the whole piece in one glance and clicks straight to what they came for. It sits after the intro
-(the specimen case and the taste on an ingredient piece — the sous-chef line is the one thing allowed
-above the case, because it is the payoff and not a scene line; the lede paragraph elsewhere) and
-before the first section. The promise box (`summary-box "What you'll get"`) is retired
-from every template; the CSS stays for older pages.
+Founder rule, 2026-08-26: **no template promises what you get before you buy it.** The promise box
+(`summary-box "What you'll get"`) is retired from every template; the CSS stays for older pages.
 
-The sum-up is skipped only where it makes no sense: a piece too short to need a map, or a template
-whose own signature device pays off sooner and better — **04** (the claim, settled by the Citation
-Card), **06** (one section since 2026-09-05: the Signal Board pays off immediately and there is no map
-to draw), **11** (Since last week). Never copy another template's opener. `tools/lint.mjs` checks the
-law, not the box: any locked payoff device counts, as long as it lands inside ~150 words.
+**Since the rebuild of 2026-12-28 the second opening device is the template's own signature** — the
+label, the steps, the chronicle, the slip, the ticket, the ledger, the ticks, the chart, the verdict, the
+log (grid below). It lands inside the first 150 words and shows the reader the whole piece in one
+glance, which was the job of the `article-toc` sum-up. A rebuilt template carries no sum-up; the sum-up
+stays on the pages built before the rebuild. The Essay (12) opens on its answer, a plain paragraph.
+Never copy another template's opener. `tools/lint.mjs` checks the law, not the box: any locked payoff
+device counts, as long as it lands inside ~150 words.
 
 **Three reader devices go with it (same rule, 2026-08-26):**
 - **Click-to-define.** Every rare word carries a definition on click — `<span class="term"
@@ -58,20 +55,18 @@ law, not the box: any locked payoff device counts, as long as it lands inside ~1
   lines. Names with a story (Daphne, the wreath) carry the tale the same way: `data-kind="story"`.
 - **No Stories section.** Tales live where they bite — a small `note--quote` box beside the passage,
   or behind the word — never gathered at the end.
-- **Pairings are cards.** `pair-cards`: the pairing on the card, the reason on click; the wild card
-  starred. Where the pairings were found by shared compounds, one line after the grid points at the
-  **Pairing Wheel** in the Spoon Lab (`<a href="#pairings" data-open-lab>`) and says plainly that it is
-  simmering, not ready — never a date. Galley intel opens on concrete ideas — ways to use it, compound logic and all.
+- **Pairings are a short list** on the rebuilt Ingredient Profile: five entries at most, two to four
+  ingredients each, the reason in a sentence. (`pair-cards` and the Pairing Wheel line belong to the
+  pages built before 2026-12-28.)
 
-**The ingredient standard (locked 2026-08-26).** `templates/shore-larder.html` is the one ingredient template (the deep-dive was deleted 2026-09-01) —
-`articles/bay-leaf.html` is the reference build: the specimen case, first on the page (no "0540, the dry store" scene line — founder rule 2026-09-01)
-(the sketch on the glass, the name and the origin folded inside) → the taste (closing on what it does in the hand — the snap, the crack, the smell) → sum-up, outside the case → the old habit teased → Science (numbers, Blind Spot, chemistry,
-**Is it a remedy?** with the dose gap, the folk use that holds, and **how to use it that way**) → Pairings
-(register chips, 2–5 ingredients, one COMPOUND card naming the shared molecule and its share of both oils) →
-Galley Intel (carreaux tiles) → How to Buy (the varieties as CARDS — flavour profile, best for, a little story
-told nowhere else) → the one thing. Retired for good: the promise box, the Cook's
-Reason box, the Stories section, the Quick Reference card, and the Galley Batch box unless it teaches
-something a pro does not know.
+**The ingredient template (rebuilt 2026-12-28).** `templates/shore-larder.html` is the one ingredient
+template; `articles/bay-leaf.html` is the reference build: the specimen label → the sketch → what to buy
+and how to keep it → where the flavour sits → the form to buy and what processing does to it → how to
+use it (one table, the pairings as a short list, one box) → the belief the dock repeats, checked, with
+the look-alike and the remedy evidence → the namesakes → sources. The standard of 2026-08-26 (the
+specimen case fold, the three voices, pairing cards, galley tiles, the varieties as cards) is retired
+from the template; its CSS stays for older pages. Retired for good, as before: the promise box, the
+Cook's Reason box, the Stories section, the Quick Reference card.
 
 **Concision is a law, not a style.** Say it once. Clear, direct, efficient, without losing substance;
 a repeated fact is a cut, not an emphasis.
@@ -103,8 +98,9 @@ funds/margins); and **six candidate Learning-Contract facts — keep the best th
 started before the hunt is finished will smuggle in filler.
 
 **2 · BUILD.** Scaffold with `npm run new -- --template <name>`. Fill every mandatory beat of the
-template; open in the template's opening register; locked components only, a prose bridge between
-any two boxes; rotate devices vs the last 3–5 pieces (gate 0c). Write the headnote/lede last.
+template and stay inside its word budget; open on the template's device; the template's own components
+only, one box at most. (On a page built before 2026-12-28: a prose bridge between any two boxes, and
+rotate devices vs the last 3–5 pieces, gate 0c.) Write the title and the lede last.
 
 **3 · FINAL EDIT — a separate, adversarial pass. Never merged with drafting.**
 The editor's job is to attack the draft, not admire it:
@@ -112,13 +108,19 @@ The editor's job is to attack the draft, not admire it:
   cut what can't reach B. (This is where fabricated citations die.)
 - **E2 The cut.** Remove ~⅓. Every sentence pulls or dies. Canned template bridge lines shipped
   verbatim ("Before the numbers…") are filler — rewrite them piece-specific or cut.
-- **E3 Spine test.** Boxes + `<mark>`s + bold lead-ins + h2s alone must tell the whole argument.
-- **E4 Stack scan.** No two boxes adjacent; ≤~150 words of unbroken prose; kickers under h2s.
+- **E3 Spine test.** The device + the headings + the marked phrase + the one box alone must tell the
+  whole argument.
+- **E4 Stack scan.** One box at most; no paragraph over 130 words; nothing under a heading but its
+  prose. (On a page built before 2026-12-28: no two boxes adjacent, ≤~150 words of unbroken prose,
+  kickers under h2s.)
 - **E5 Placeholder scan.** No `000`, no `[bracket]`, no `placeholder`, no `{{`, no empty box.
 - **E6 Learning Contract.** The three facts present, marked, sourced; one in the first two screens.
 - **E7 Identity check.** Signature object present; opening register honoured; forbidden moves
   absent; sameness audit vs the last 3–5 pieces passed.
 - **E8 The 11 PM read.** The DNA test, as a tired chef, on a phone. The eye drifts once → not done.
+  Then the authenticity read (DNA → *Authentic, and not AI*): a dash too many, a list of three for
+  rhythm, a "not this, it is that", a heading that names its slot, a test nobody ran. Each one is a
+  rewrite.
 
 **4 · PROVE.** `npm run build` → `npm run validate` → `npm run lint` (0 errors). Then **render the
 article headless and read the rendered page** — render contracts fail silently; the file being
@@ -134,17 +136,18 @@ the **pro learns**, and what it must **never** do. Two templates that answer ali
 
 | # | Template | The promise | Opening register | Signature object | Pro-hook (Learning Contract lead) | Forbidden moves |
 |---|---|---|---|---|---|---|
-| 01 | Ingredient Profile | The fast, warm field profile of one ingredient — the only ingredient template | **The sous-chef line, then the specimen case OPEN** — readable on arrival, sketch on the glass, Latin name, one hint line; the name, the origin and the three voices inside; then the taste, closing on the hand | The specimen case + "In the mouth" + the three voices (dock / tradition / science) + the four numbers in The Science + the pairing cards with the littoral wild card + the galley tiles + the varieties as cards + the printable ingredient card | **The Blind Spot** — what most pros have wrong about this everyday ingredient, opening The Science | A scene line above the case (the sous-chef line is not one); a promise box; a Cook's Reason box; a Stories section; the old deep-dive dossier (id-card, register ladder, compound table); a second stat grid; an unsourced folk etymology; a closing takeaway box |
-| 02 | Technique | One technique — provoked, instructed, proved (not a recipe). **v2, 2026-09-28: concise, 6–9 min, straight to the point** | **The sous-chef line, then the failure everyone has had** — the standard approach and the break it produces | **The explainer** (the mechanism drawn live, reader-driven, with its gauge and readout) + the numbered step rail (`tq-steps`) + The Numbers (`tq-scale` on one axis, else one table) + the hard line where one exists (`tq-line`) + the When-It-Breaks rows (`tq-breaks`) + At sea / On charter (`tq-duo`) + lineage note; The Bench slot for a counted test | The threshold number on a primary paper, in a `<mark>` in The Move's key note; on a tested piece, the trial that disobeyed the prediction | Recipe content (Recipe Blueprint's, 05); steps without a reason; a table squeezed onto a phone; parenthetical citations (use `.ref`); hidden failed trials; post-hoc certainty |
-| 03 | Heritage | A dish's documented life, told warm | **The sous-chef line, then a dated scene** — a real recorded moment (year, place, hands), watched | The **historical arrow** (the only template where time passes, and now it points) carrying the founding facts + Legend vs Record + Tradition Ledger + the spoken line | **Documented-vs-legend** — the origin story pros repeat, corrected against the record | Undated round-number history; ingredient-profile machinery; **the Origin Card** (retired 2026-09-05 — its facts ride the arrow); a closing takeaway box |
-| 04 | Study Decoded | One paper, decoded to one galley move | **The sous-chef line** — the finding as a sentence said out loud, actable tonight | Citation Card with grade chip; numbered `.ref` markers instead of parentheticals; sources folded at the foot; The Best Evidence Against; the 1–2 min discipline | "What Cooks Already Knew" + honest limitations (calibration, not just facts) + saying plainly where the thing measured is not the dish a cook means | Multi-study essays; running past 2 min; any stacked box; **a parenthetical citation in the body prose**; a closing takeaway box |
-| 05 | Recipe Blueprint | A recipe engineered: ratio, science, two services | **The sensory payoff** — headnote sentence one, what the dish does when it works | The `rcp` engine + two galley cards + "Did you know" | The ratio (memorise once, rescale anything) + one measured number with DOI | Re-ordering ings/steps post-publish; baker's % outside the ratio box; touching the locked card design |
-| 06 | Supply Alert & Forecast | An alert: what moved, why, how it hits us, what to do — in **one section** | **The sous-chef line** — the move, spoken, over the dated number | Signal Board (now: number / direction / window) + the three bold beats + The Move + Forecast Scorecard with "Falsifies if" | **Where It Really Comes From** — real provenance vs label, who clips the margin — and the second-order effect on the product, not just the price | An essay without the board; unfalsifiable calls (don't ship); "certain"; fake urgency; a call with no report-back date; **more than one section**; re-growing the ledger, the case-against, the provisioning table or the watch list (cut 2026-09-05 — the honesty they carried lives in "Falsifies if"); a closing takeaway box |
-| 07 | Career & Industry | The rulebook moving under your feet, by region | **The dockside myth** — what everyone repeats, and the shift making it dangerous | The comparison rack (case-grid / hub-grid / band-ladder) | The named statute + exact threshold pros half-know + The Trap | Hand-rolled grids; advice without the named rule; one-rule-fits-all |
-| 08 | Galley Operations | **One galley problem, solved** — context, the fix, why it works, what it costs | **The sous-chef line** — the fix itself, in one imperative sentence | The numbered fix a chef runs tonight, timed + the mechanism with its number + the Station Map (`galley-plan`) **only where the problem is genuinely spatial** | The mechanism behind a fix everyone half-knows, sourced + the honest count from real service | A whole-galley system essay; more than one problem per piece; a seven-section protocol; a Setup Checklist or Proof-It-Scales section (cut 2026-09-05); vibes instead of counts; a closing takeaway box |
-| 09 | Port Call | The port, decoded from the berth &mdash; provisioning only | **The port's single hard fact** — the constraint that shapes every decision | The supplier **map** with the berth at its centre + the three angles (no time / a few hours / a day or more) + the search bar + the keep-list + the Agent Brief | The one number repeated at the pass (cold-chain figure, named agency) + who actually feeds the fishmongers | Tourism prose; anything about eating out (Terroir's job); unverified suppliers; a sous-chef line; borrowing `terroir/_assets/guide/` |
-| 10 | Equipment Review | Gear judged against the job, counted — **the answer first** | **The sous-chef line, then WHAT YOU NEED** — the named shopping list with a reason each, then the Verdict chip | The Verdict chip (BUY / SKIP / BUY IF) **pinned at the top** + `glance` spec grid + the counted test + when-not-to | The maker's claim checked against the physics with a named standard + the trial data, conditions named. Register: every number carries its unit *and* its galley consequence | Brochure rewrites; softened verdicts; specs without price/footprint/draw; **burying the verdict below the argument**; an adjective where a unit belongs; a closing takeaway box; **judging a field of two when the trade names ten**; picking one winner where two are genuinely level |
-| 11 | Weekly Brief | The continuing conversation | **Since last week** — the carried thread, first | The serial frame (Since last week settles closed calls / Watching next) + note rotation | One named source + one figure per item; the flip thresholds in Watching next | More than 5 items; two consecutive same-type notes; a one-shot list |
+| 01 | Ingredient Profile | One ingredient: what to buy, how to keep it, how to use it, what the trade has wrong — the only ingredient template | **The specimen label**, then the order to give the supplier | `dl.specimen-tag` beside the pen sketch | **The blind spot** — what most pros have wrong about this everyday ingredient, with the paper that shows it | A sous-chef line; a fold around anything but the sources; pairing cards, tiles, a stat grid; a remedy claim the trials cannot carry; a history section; a recipe for a dish |
+| 02 | Technique | One technique: the steps, each with its reason, then the proof (not a recipe) | **The sous-chef line, then the steps** | `ol.steps` with `steps__why`; the explainer when the mechanism visibly moves; one table of numbers | The threshold number on a primary paper, marked once | A step without its reason; recipe content (Recipe Blueprint's, 05); a second table; a failure story before the steps; a citation in brackets; certainty about a test nobody ran |
+| 03 | Heritage | A dish's documented life, and what a chef may honestly tell a guest | **The definition**, then the dates | `ol.chronicle` + `p.legend` (the story struck through, then the record) | **Documented-vs-legend** — the origin story pros repeat, corrected against a named document | A sous-chef line; undated round-number history; an etymology with no dictionary behind it; a scene the record does not hold; quantities for the dish (05); a timeline graphic, cards, a ledger table |
+| 04 | Study Decoded | One paper, read for what it shows and for what it cannot show | **The sous-chef line, then the library slip** | `div.slip` with its stamp, the rows "tested" and "not tested", and the checked line | The row "not tested" and the best evidence in people | A schedule, a dose or a number the paper did not test; a computed figure the paper does not print; a health claim the evidence cannot carry; a fourth heading; a second paper decoded; a citation in brackets |
+| 05 | Recipe Blueprint | A recipe engineered: ratio, science, two services — **LOCKED, not rebuilt** | **The sensory payoff** — headnote sentence one, what the dish does when it works | The `rcp` engine + two galley cards + "Did you know" | The ratio (memorise once, rescale anything) + one measured number with DOI | Re-ordering ings/steps post-publish; baker's % outside the ratio box; touching the locked card design |
+| 06 | Supply Alert & Forecast | An alert: one product, one dated number, one order, and what would prove the call wrong | **The ticket** — the price, the window, the order | `div.ticket` + the falsifier + "We report back: [date]" | The gap between the quoted commodity and the named product a galley buys, and what the moment does to the product itself | A sous-chef line; a call with no falsifier and no report-back date (don't ship); "certain"; urgency the number does not carry; a superlative with no source; a second product; more than three headings |
+| 07 | Career & Industry | One question about the working life, answered with the published figures and the rule behind them | **The figures**, in the first sentence | `table.ledger`, the source on every row | The named rule to its paragraph, and the division that turns a monthly figure into an hourly one | A sous-chef line; a figure with no named source; one number where the sources give a range; an illustration presented as a real case; cards, racks, band ladders; legal or tax advice given as certain |
+| 08 | Galley Operations | **One job in the galley**, as the list a chef works down | **The job in numbers**, then the list | `ul.ticks`, grouped by where you stand | The rulebook number behind a habit everyone half-knows, with the rule named | A sous-chef line; more than one job; a tick that cannot be done today; a count nobody counted; a station map unless the job is about space; a seven-section protocol |
+| 09 | Port Call | The port, decoded from the berth — provisioning only | **The port's single hard fact** — the constraint that shapes every order | `table.chart` over the supplier **map** (Port Call's own kit) + the agent's order in writing | Who really holds the card, the auction or the cold chain, and the one number repeated at the pass | A sous-chef line; a venue detail not read on its own page; tourism prose; anything about eating out (Terroir's job); a rating; borrowing `terroir/_assets/guide/` |
+| 10 | Equipment Review | Kit judged for a galley — **the verdict first** | **The sous-chef line, then the stamps** | `div.verdict` (BUY / SKIP, one stamped line per product) + `table.tested` | The maker's claim or the trade's rule checked against a named standard or a counted study | A softened verdict; a product with no model, price and date; someone else's test described as ours; an adjective where a unit belongs; **judging a field of two when the trade names ten**; picking one winner where two are genuinely level |
+| 11 | Weekly Brief | The continuing conversation: the week, entered item by item | **The one action for the week** | `dl.log` + the last section, what closed and what is still open | One named source and one figure in every entry; the thresholds of the open calls | A sous-chef line; more than five entries; an entry with no dated source; a call with no settling date; a sign-off; a box |
+| 12 | Essay | The plain page: an argument, a ranking explained, a question the trade keeps asking | **The answer**, stated flat | The absence of furniture: numbered markers and `p.pull`, one sentence set apart | One fact per section the reader did not have, with its named source | A sous-chef line; any box, card, tile, strip or table; a second sentence set apart; an accusation the sources do not carry; a quote without its date; an ending that repeats the opening |
 
 **The call-back loop (founder law, 2026-08-24).** Every Supply Alert & Forecast ends with one
 line — *We report back: [date]* — and the Weekly Brief's "Since last week" beat must settle every
@@ -165,5 +168,8 @@ Where nothing moves, no animation — never decorate.
 - The cloud routines (auto-draft, rewrite-queue, publish-and-post) obey phases 3–4 before any
   apply, and phase 5 always: `draft:true`, Arnaud gates live.
 - `npm run lint` currently enforces: headline rules, emoji, banned words, unsourced phrasing,
-  British spelling, the opening payoff device, `<mark>` presence, 150-word runs. The rest of the final edit
+  British spelling, the opening payoff device, `<mark>` presence, 150-word runs. On a page that links
+  `notebook.css` (a rebuilt template): the notebook devices count as the opening, a paragraph over 130
+  words replaces the 150-word rule, and it warns on more than two dashes, a claimed test, a second box,
+  a citation in brackets, a colon in the title, and a sous-chef line outside 02, 04 and 10. The rest of the final edit
   (E1–E3, E5–E8) is judgment — run it as its own pass, never assume the linter caught it.

@@ -11,8 +11,9 @@ yacht-chef food-science **publication** (https://www.littoralicious.com). Read t
 2. **Match the design lock.** The look is sealed in `assets/css/style.css` (refined light
    journal; Georgia serif + system sans; paper `#fafafa`, ink `#0a0a0a`, sea `#2d4a5e`).
    Copy markup from the most recent equivalent file — never improvise the look.
-3. **Never invent an article template.** Pick one of the 11 fixed templates (see DNA.md);
-   fill the body only.
+3. **Never invent an article template.** Pick one of the 12 fixed templates (see DNA.md);
+   fill the body only. Eleven were rebuilt on 2026-12-28, each around one device of its own; the
+   Recipe Blueprint (05) is locked.
 4. **Run the fact-check pass on every science claim.** Non-negotiable gate — DNA.md →
    *Source rule* → *The fact-check pass*, stated in full for readers in
    `articles/the-source-standard.html`. Grade A/B/C, cut anything below B, and run the eight
@@ -28,11 +29,12 @@ yacht-chef food-science **publication** (https://www.littoralicious.com). Read t
 ## Writing editorial — rules-first
 
 **The first law (DNA.md): never lose focus.** Every line must pull the reader to the next —
-that is the bar for publishing. Build focus in with the locked components: on Technique, Study
+that is the bar for publishing. Build focus in with the template's own parts: on Technique, Study
 Decoded and Equipment Review the `.sous` line up top (the sentence you'd say to your sous chef, with
-the whole piece as its argument; those three templates only, founder ruling 2026-09-08), the
-`.article-toc` sum-up, `.note--quote` pull-quotes to re-hook, `.note--key`/`.note--science` insights
-where earned, `.term` for inline jargon, one takeaway to close.
+the whole piece as its argument; those three templates only, founder ruling 2026-09-08), then the
+template's signature device, headings that say something, one box at most (the move), `.term` for
+inline jargon, and no closing takeaway. Stay inside the word budget in the template file: short is the
+rule, and a deeper piece is written only on a special topic Arnaud has named.
 
 Before drafting any article/page, open the response with **two things**, in order:
 1. A compact **rules summary** (~150 words): the first law (never lose focus), mission, the
@@ -40,20 +42,21 @@ Before drafting any article/page, open the response with **two things**, in orde
 2. A **"Template fit:"** line — **auto-select** the matching template (never ask which);
    infer it from what the piece is and state it in one line (e.g. *"Template fit: Recipe Blueprint (05)"*). Then scaffold with `npm run new -- --template <name> …`.
 
-Then write — and **design it to captivate**: boxes (`sous`, `note--key/science/action/
-warning`, custom `note[data-label]`), highlighting (`<mark>` / `.highlight` / `.term`), pull-quotes,
-stat grids, labelled dividers. Build a **scannable spine** (boxes + bold lead-ins + h2s alone
-tell the whole story); never more than ~150 words of unbroken prose before a visual beat re-grabs
-the eye; vary the devices piece to piece. See DNA.md → *Captivating design*. If the piece fits no
+Then write, and keep it **authentic, and not AI** (founder, 2026-12-28): true only, plain sentences,
+two dashes at most, no list of three for rhythm, no "it is not this, it is that", never "I" or "tested
+at sea" written for Arnaud. Build a **scannable spine** (the device + the headings + the marked phrase +
+the one box alone tell the whole story); no paragraph over 130 words. See DNA.md → *Captivating design
+— the notebook*. On a page built before 2026-12-28, keep the components it was built with. If the piece fits no
 template, stop and propose narrowing or splitting — never invent a format. (Skip the summary only
 on a tiny fix, or when Arnaud says to.)
 
-**Template files.** All 11 template bodies exist in `templates/`, each named for its format
+**Template files.** All 12 template bodies exist in `templates/`, each named for its format
 and used via `npm run new -- --template <name>`: `shore-larder` (01 Ingredient Profile),
 `the-method-technique` (02 Technique — a counted test is its Bench slot; not a recipe),
 `littoral-heritage-article` (03), `the-evidence` (04), `recipe-blueprint` (05 Recipe Blueprint = the
 recipe), `signal-fire` (06 Supply Alert & Forecast — one template), `trade-winds` (07), `tight-ship`
-(08), `port-call` (09), `the-locker` (10), `weekly-brief` (11). Deleted 2026-09-01: the deep-dive,
+(08), `port-call` (09), `the-locker` (10), `weekly-brief` (11), `essay` (12). The rebuilt ones link
+`assets/css/notebook.css`, the stylesheet of their devices (new classes only; `style.css` is unchanged). Deleted 2026-09-01: the deep-dive,
 the-horizon, the-lab. Shell helpers (not article types):
 `standard.html` (generic fallback), `section.html` (section index pages), `og-image.html`.
 Keep the masthead, footer, head-generation, and tokens identical across them; vary only the BODY.
@@ -92,7 +95,8 @@ re-lints. `tools/undraft.mjs` is the gated promotion to live — a draft is bloc
 lint errors or a queued rewrite (atomic: one blocked slug blocks the whole batch; `--force`
 overrides loudly). `tools/review.mjs` deploys a draft to the Firebase preview channel and reads
 back review notes. `npm run lint` is the editorial gate (emoji, banned words, headline rules,
-summary-box, spine, British spelling) — distinct from `npm run validate`, the structure gate.
+the opening device, spine, British spelling; on a rebuilt template also paragraph length, dashes, a
+claimed test, a second box, citations in brackets) — distinct from `npm run validate`, the structure gate.
 CI (the live deploy Action) runs `npm run validate` and deploys `firestore.rules` before hosting.
 
 ## Repository map
@@ -104,6 +108,7 @@ tools/*.mjs            build · validate · lint · new · draft · rewrite · u
 templates/*.html       fixed article + section templates  (DEPLOYED — the Studio reads them live)
 content/DNA.md         editorial DNA  (not deployed)
 assets/css/style.css   the sealed design system
+assets/css/notebook.css  the notebook set: one device per rebuilt template (2026-12-28), new classes only
 assets/js/             main.js (site behaviour) · community.js (Firestore comments) · firebase-config.js
 index.html             homepage (generated card block)
 <section>.html         shore-larder · the-method · littoral-heritage · the-evidence · the-bridge

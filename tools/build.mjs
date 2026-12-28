@@ -6,7 +6,7 @@
 //              data/draft-articles.json. Never touches hand-written prose.
 import fs from "node:fs";
 import {
-  ROOT, ORIGIN, HOMEPAGE_LIMIT, FEED_LIMIT, ASSET_VER, p, read, exists,
+  ROOT, ORIGIN, HOMEPAGE_LIMIT, FEED_LIMIT, ASSET_VER, NOTEBOOK_VER, p, read, exists,
   loadArticles, live, drafts, homepageCard, dispatchCard, replaceBetween,
   esc, log, warn,
 } from "./lib.mjs";
@@ -126,6 +126,7 @@ if (CHECK) {
 // Matches the stylesheet link with OR without an existing ?v= hash, so an
 // unversioned link (e.g. a hand-made article) also gets stamped, not just refreshed.
 const CSS_BUST_RE = /assets\/css\/style\.css(?:\?v=[a-z0-9]+)?/g;
+const NOTEBOOK_BUST_RE = /assets\/css\/notebook\.css(?:\?v=[a-z0-9]+)?/g;
 const ROBOTS_TAG = `<meta name="robots" content="noindex, nofollow">`;
 const ROBOTS_RE = /[ \t]*<meta\s+name=["']robots["']\s+content=["']noindex[^"']*["']\s*\/?>[ \t]*\r?\n?/gi;
 const entryBySlug = new Map(articles.map((a) => [a.slug, a]));
@@ -137,7 +138,7 @@ for (const name of fs.readdirSync(p("articles")).filter((n) => n.endsWith(".html
 
   // a) cache-bust (all article files, registered or not)
   const bustTo = `assets/css/style.css?v=${ASSET_VER}`;
-  const bustedHtml = html.replace(CSS_BUST_RE, bustTo);
+  const bustedHtml = html.replace(CSS_BUST_RE, bustTo).replace(NOTEBOOK_BUST_RE, `assets/css/notebook.css?v=${NOTEBOOK_VER}`);
   if (bustedHtml !== html) { busted++; html = bustedHtml; }
 
   // b) draft privacy (registered entries only)

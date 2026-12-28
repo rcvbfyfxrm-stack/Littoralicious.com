@@ -8,6 +8,7 @@
     <link rel="stylesheet" href="/terroir/_assets/port-call/port-call.css">
     <link rel="stylesheet" href="/terroir/_assets/port-call/port-call-card.css">
     <link rel="stylesheet" href="/terroir/_assets/port-call/port-call-shell.css">
+    <link rel="stylesheet" href="../assets/css/notebook.css">
 </head>
 <body>
 
@@ -44,98 +45,65 @@
 
             <div class="article__content container" style="max-width: 78ch; margin: 0 auto; padding: var(--space-8) var(--space-4);">
 
-                <!-- BODY:BEGIN — Template 09, PORT CALL (file port-call): the port, decoded from the berth. REBUILT 2026-09-08 to the founder brief: "I want all the information on a map, the same kind of map as the terroir guide… an easy way to read it with the three different angles so people can just pick what they want to read… an easy search bar… and cards for each place people can add as their favourite. Make it the level of the terroir guide, but for provisioning only."
+                <!-- READER RULES (founder, 2026-08-26): every rare word carries a click definition, span.term with data-def; concision is law. No contents list: the template's own device opens the page. -->
+<!-- BODY:BEGIN — Template 09, PORT CALL (file port-call), rebuilt 2026-12-28 (founder: "more unique, more direct, less long, more clear… the bible of yacht chefs… keeping kind of notebook feeling"). ONE port, for provisioning only: who sells what, when they are open, and who a yacht may not buy from. Eating out is the Terroir guide's job. Reference build: articles/palma.html. SPINE: the port's hard fact · the chart · the map · where the hours come from · the stops by time alongside · the local product in season · the days the port fails you · the agent's order in writing · the one box · the contacts · sources, folded. BUDGET: 1,300 words of prose at most; the chart, the contacts and the sources are extra. IDENTITY: OPENING = the port's single hard fact, the constraint that shapes every order · SIGNATURE = the chart (what you came ashore for, where, when) over the supplier map · PRO-HOOK = who really holds the card, the auction or the cold chain, and the one number to repeat at the pass · FORBIDDEN = a sous-chef line (it belongs to templates 02, 04 and 10); a supplier, address, phone number or opening time not read on the venue's own page; tourism prose; anything about eating out; a rating; a venue the piece cannot place on the map; borrowing terroir/_assets/guide/. THE MAP STAYS (founder ruling, 2026-09-08): Port Call carries a real supplier map on its own kit, terroir/_assets/port-call/. -->
+<!-- AUTHENTIC, AND NOT AI (founder, 2026-12-28: "make all authentic and doest read AI"). True only: every name, number, date and quote comes from a source read today, or from Arnaud. Never write "I", "we tested" or "tested at sea" for him. Plain sentences. At most two dashes in the whole piece. No list of three for rhythm. No turn of the kind "it is not this, it is that", and no paired slogan. A heading says something about its section; it never names the slot ("Ten minutes of hard boil bind the oil into the broth", never "The Mechanism"). No line under a heading, no numbers between sections, no contents list, no pull-quote box, no closing takeaway. The title is one plain statement a chef could repeat, with no colon, question or exclamation mark. A fact that needs a source names it in the sentence or takes a numbered marker; never an author and year in brackets. Say each thing once. SHORT IS THE RULE: the budget above is a ceiling. A longer piece is written only on a special topic Arnaud has named. -->
 
-     ⚠ THIS REVERSES A STANDING RULE. Until today Port Call was forbidden a graphic map — the Quick Map text table was its signature, precisely so it could never be confused with Terroir. The founder has overturned that: Port Call now carries a real map. CLAUDE.md's hard rule and the Identity Grid were updated in the same pass. What has NOT changed is the separation itself: Port Call is a tool for WORK — suppliers, sourcing, stocking the galley — and Terroir is a document for exploring a place. Same level of craft, its own kit, its own framing. This template loads NOTHING from terroir/_assets/guide/; it uses Port Call's own kit at terroir/_assets/port-call/.
+<p>[The port's hard fact: who may and may not buy where, and what that means for the first order. The one phrase to remember <mark>marked</mark>.]</p>
 
-     IDENTITY (META-PROMPT grid): OPENING REGISTER = the port's single hard fact, the constraint that shapes every supplier decision · SIGNATURE = the supplier map with the berth at its centre + the three angles (no time / a few hours / a day or more) + the search bar + the keep-list + the Agent Brief · PRO-HOOK = the one number a chef repeats at the pass, and who actually feeds the fishmongers · FORBIDDEN = tourism prose; anything about eating out (that is Terroir's job); an unverified supplier; a sous-chef line (this template does not carry one).
+<!-- THE CHART. The signature. One row per thing a chef comes ashore for, eight to twelve rows. "For" is the product in one or two words. "Where" is the venue and its street. "When" is the days and hours as the venue publishes them; leave the cell empty when it publishes none. "Note" is the one thing to know at that door. -->
+<table class="chart">
+    <thead><tr><th>For</th><th>Where</th><th>When</th><th>Note</th></tr></thead>
+    <tbody>
+        <tr><td>[fish]</td><td>[Venue, street]</td><td>[Mon&ndash;Sat 07:00&ndash;15:00. Closed Sun.]</td><td>[The one thing to know.]</td></tr>
+    </tbody>
+</table>
 
-     TO BUILD A PORT: write assets/js/port-call-<slug>-data.js setting window.PCV_DATA and window.PCV_CONFIG, then fill the prose slots below. EVERY venue is real and checked — name, address, phone, hours, and the date you checked it. Never invent a supplier, a price or an opening time: an unverified line sends a chef across a port for nothing, which is worse than leaving it out.
-
-     DATA CONTRACT — window.PCV_DATA = { VENUES, COLORS, CAT_LABELS, PRODUCT_COLORS }
-       VENUES[] : { id, cat, tier, priority, name, short, neighborhood, lat, lng, maps,
-                    badge, tags[], why, address, phone, email, hours, web, online, productTags[] }
-         tier   'berth_top' pins it to the berth band; otherwise 'notime' | 'several' | 'plenty'
-                — that field IS the three angles, so every supplier gets exactly one
-         cat    a SUPPLY category: fish · meat · produce · dry · specialist · chandler · agent
-         why    the one line saying why a chef goes there
-         online true if they ship to the boat rather than being walked to
-       window.PCV_CONFIG = { articleId, cardUrl, center:[lat,lng], zoom } -->
-
-<p class="pc-kicker">[The port in one line: what it is for a chef, and what it is not.]</p>
-
-<!-- THE ONE HARD FACT — the opening register. The single constraint that shapes every decision
-     in this port: the market that shuts at noon, the agent who owns the gate, the four hours
-     between the berth and the fish. Not a welcome, not a scene. -->
-<div class="pc-funfact"><strong>[The port's single hard fact]</strong> &mdash; [the constraint a chef plans around before anything else, with its number].</div>
-
-<!-- THE MAP — every supplier at once, the berth at the centre, pins coloured by category and the
-     legend generated from the data. It comes first because a provisioning decision is a geography
-     decision. The search bar, the three angles and the keep-list are injected directly beneath it
-     by port-call-shell.js; there is nothing to write for them. -->
+<!-- THE MAP. Port Call's own kit, fed by assets/js/port-call-{{SLUG}}-data.js. Every venue in the chart is in the data file with its coordinates, and the data file holds nothing the piece does not name. The link and script tags outside the BODY markers belong to this map: keep them. -->
 <div class="pcv-map-wrap">
-    <div class="pcv-map-head"><strong>The port from the berth</strong> &mdash; every supplier below is on this map.</div>
     <div id="pcv-map"></div>
     <div id="pcv-legend"></div>
 </div>
+<p>[Where the hours, addresses and phone numbers come from, and the date they were read.]</p>
 
-<!-- THE BERTH BAND — the two or three suppliers that matter whatever time you have.
-     Marked tier:'berth_top' in the data. -->
-<h2 id="berth">From the Berth</h2>
-<p class="pc-kicker">[What you can reach without leaving the port, and what it costs you.]</p>
-<div id="pcv-berths"></div>
+<h2>[The stops sorted by the time alongside, as a statement]</h2>
+<p>[With only hours: who delivers to the boat.]</p>
+<p>[With half a day: the markets, and what each is for.]</p>
+<p>[With a day or more: the people who hold the access a yacht does not have.]</p>
+<p>[How to buy there: the local habit that gets a boat served well.]</p>
 
-<!-- THE THREE ANGLES (founder rule 2026-09-08) — the same port read three ways, so a chef reads
-     only the band that matches the stop they actually have. The switcher above filters these; put
-     every supplier in exactly one, via its tier. -->
-<h2 id="notime">No Time &mdash; A Few Hours Alongside</h2>
-<p class="pc-kicker">[What is genuinely reachable and worth it on a short stop.]</p>
-<div id="pcv-list-notime"></div>
+<h2>[The local product in season, as a statement with its dates]</h2>
+<p>[What it is, the season as the authority sets it, and the limits.]</p>
+<p>[A price to check against, with its year and its source.]</p>
+<p>[How the place cooks it, and how to buy it.]</p>
 
-<h2 id="several">A Few Hours &mdash; Half a Day Ashore</h2>
-<p class="pc-kicker">[What opens up with a taxi and half a day.]</p>
-<div id="pcv-list-several"></div>
+<h2>[The days the port fails you, as a statement]</h2>
+<p>[The closed days, the thin days, the event that takes the quay. Each with its reason.]</p>
 
-<h2 id="plenty">A Day or More</h2>
-<p class="pc-kicker">[The trip worth making when the boat is not going anywhere &mdash; the inland market, the producer, the wholesaler.]</p>
-<div id="pcv-list-plenty"></div>
-
-<!-- THE AGENT BRIEF — verbatim, copy-and-send (founder addition 2026-08-24). The exact written
-     brief for the agent before arrival, with this port's real lead times and the agent's actual
-     channel. Locked note--action. -->
-<div class="note note--action" data-label="The agent brief">
-    <p>[Ready to send, as written: what you need, by when, delivered where, who signs for it, and the lead time this port actually runs on.]</p>
+<h2>[The agent's order in writing, as a statement]</h2>
+<p>[Where an order goes wrong in this port, and what the agents do and do not publish.]</p>
+<p>[The cold-chain figure that matters for this port's product, from a named authority.]</p>
+<!-- THE ONE BOX. The brief to send before arrival. -->
+<div class="note note--action" data-label="Before you arrive">
+    <p>[What the written brief must contain.]</p>
 </div>
+<ul>
+    <li><strong>[Name, and what they are]:</strong> [phone, email and address, as their own page gives them.]</li>
+</ul>
 
-<!-- THE PASS NUMBER — the pro-hook: the one figure a chef repeats, with its named agency; and
-     who actually feeds the fishmongers, which is the thing only working intel carries. -->
-<div class="note note--science">
-    <p>[The cold-chain or landing figure with its named source &mdash; and where the supply really comes from: who lands it, who trucks it, and which of the names above are buying from the same van.]</p>
-</div>
-
-<div class="note note--warning">
-    <p>[The trap in this port: the closure nobody mentions, the cash-only gate, the agent's cut, the market that sells retail volumes at wholesale prices.]</p>
-</div>
-
-<!-- REFERENCE — the check date, what moves with the season, and what could NOT be confirmed.
-     An unverified supplier is worse than a missing one; say which is which. -->
-<h2 id="reference">Reference</h2>
-<p>[Every entry checked on [date]. What moves with the season. What could not be confirmed, said plainly.]</p>
-
-<p><strong>Tested at sea.</strong></p>
-
-<!-- SOURCES, FOLDED. Keep the inner div.article-sources markup exactly as it is: the linter
-     exempts that block by matching this opening tag. -->
+<!-- IN ARNAUD'S HAND. Optional. A note from his own galley, in his own words, dictated or typed by him. A drafting or rewriting routine NEVER fills this slot and never invents it: leave it out.
+<p class="hand">[His words only.]</p>
+-->
+<!-- SOURCES, FOLDED. One paragraph per source, in the order the piece uses them, numbered when the piece carries markers. Say what was read and when. Keep the inner div.article-sources exactly as it is: the linter exempts that block by this opening tag. -->
 <details class="fold fold--sources">
     <summary><span class="fold__title">Sources</span><span class="fold__chev"></span></summary>
     <div class="fold__body">
         <div class="article-sources">
             <strong>Sources</strong>
-            <p>[Each supplier: how it was checked and when &mdash; a call, a visit, a named person. Plus the port authority, the fish auction, the agency and any published landing or price figure, with dates. No supplier appears here that was not confirmed.]</p>
+            <p>[Author or body. &ldquo;Title.&rdquo; <em>Publication</em>, date. DOI or page. What was read, and when.]</p>
         </div>
     </div>
 </details>
-
 <!-- BODY:END -->
 
                 <!-- Article Engagement -->

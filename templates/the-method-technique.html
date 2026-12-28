@@ -2,6 +2,7 @@
 <html lang="en" data-theme="light">
 <head>
 {{HEAD}}
+    <link rel="stylesheet" href="../assets/css/notebook.css">
 </head>
 <body>
 
@@ -38,136 +39,67 @@
 
             <div class="article__content container" style="max-width: 78ch; margin: 0 auto; padding: var(--space-8) var(--space-4);">
 
-                <!-- BODY:BEGIN — Template 02, TECHNIQUE v2 (file the-method-technique; redesigned 2026-09-28 on the founder brief: "a cooler design… smart and concise… straight to the point… clear, simple, direct… an animation to show the visual points… the most interesting article on the subject, full of insight for professional chefs"). Reference build: articles/freezing-protein.html. One technique, provoked, instructed, proved. TECHNIQUE IS NOT RECIPE: a dish with quantities is the Recipe Blueprint (05). THE LAB lives here as the optional Bench slot. IDENTITY (META-PROMPT grid): OPENING = the sous-chef line, then the failure everyone has had · SIGNATURE = the explainer (the mechanism, drawn live) + the numbered step rail (tq-steps) + The Numbers (tq-scale when the technique turns on one axis, else a data-table) + the When-It-Breaks rows (tq-breaks) · PRO-HOOK = the threshold a ten-year pro gets wrong, on a primary paper · FORBIDDEN = recipe content; steps without a reason; a table squeezed onto a phone; a box that repeats the sous-chef line. VOICE for v2: every paragraph ≤ 4 sentences; a claim carries a .ref marker, never a parenthetical; cut every sentence that does not change what the cook does or knows. Target 6–9 min. Components: DESIGN-LOCK "Technique v2". -->
+                <!-- READER RULES (founder, 2026-08-26): every rare word carries a click definition, span.term with data-def; concision is law. No contents list: the template's own device opens the page. -->
+<!-- BODY:BEGIN — Template 02, TECHNIQUE (file the-method-technique), rebuilt 2026-12-28 (founder: "more unique, more direct, less long, more clear… the bible of yacht chefs… keeping kind of notebook feeling"). ONE technique: the steps a cook runs, each with its reason, then the proof. Not a recipe: a dish with quantities is the Recipe Blueprint (05). Reference build: articles/freezing-protein.html. SPINE: the sous-chef line · the steps · how to tell it worked · the mechanism, with the explainer when the mechanism visibly moves · what the technique does not do · the numbers · the one box · on board · sources, folded. BUDGET: 1,350 words of prose at most; the steps count, the table and the sources do not. IDENTITY: OPENING = the sous-chef line, then the steps straight away · SIGNATURE = the steps: the instruction large, the reason as a note under it · PRO-HOOK = the threshold number a ten-year cook gets wrong, on a primary paper, marked once · FORBIDDEN = a step without its reason; recipe content; a second table; a failure story placed before the steps; a citation in brackets (use the marker); certainty about a test nobody ran. -->
+<!-- AUTHENTIC, AND NOT AI (founder, 2026-12-28: "make all authentic and doest read AI"). True only: every name, number, date and quote comes from a source read today, or from Arnaud. Never write "I", "we tested" or "tested at sea" for him. Plain sentences. At most two dashes in the whole piece. No list of three for rhythm. No turn of the kind "it is not this, it is that", and no paired slogan. A heading says something about its section; it never names the slot ("Ten minutes of hard boil bind the oil into the broth", never "The Mechanism"). No line under a heading, no numbers between sections, no contents list, no pull-quote box, no closing takeaway. The title is one plain statement a chef could repeat, with no colon, question or exclamation mark. A fact that needs a source names it in the sentence or takes a numbered marker; never an author and year in brackets. Say each thing once. SHORT IS THE RULE: the budget above is a ceiling. A longer piece is written only on a special topic Arnaud has named. -->
 
-<!-- SAY TO YOUR SOUS CHEF — first on the page. The move and its number, imperative, no hedge. Never restated at the foot. -->
+<!-- SAY TO YOUR SOUS CHEF. First on the page. The whole technique in one or two imperative sentences, with its numbers. Never restated lower down. -->
 <div class="sous">
-    <p>[The technique, said out loud: the move and its number.]</p>
-</div>
-<!-- THE SUM-UP — one line per section. Anchors must exist on the h2s below. Keep it to 5–7 rows. -->
-<div class="article-toc">
-    <p class="article-toc__title">In this piece</p>
-    <ol>
-        <li><a href="#problem">The Problem</a><span class="article-toc__desc">[what goes wrong the usual way, in one line]</span></li>
-        <li><a href="#move">The Move</a><span class="article-toc__desc">[the controls, and the explainer that shows why]</span></li>
-        <li><a href="#steps">The Steps</a><span class="article-toc__desc">[the control point, °C or timing]</span></li>
-        <li><a href="#numbers">The Numbers</a><span class="article-toc__desc">[the thresholds, and the hard line if there is one]</span></li>
-        <li><a href="#breaks">When It Breaks</a><span class="article-toc__desc">[the breaks and the saves]</span></li>
-    </ol>
+    <p>[One or two sentences, in the imperative.]</p>
 </div>
 
-<!-- PROVOKE. One paragraph: the usual way, and the break it produces. Optional warning note naming the failure flat out; DELETE it if the paragraph already did the job. -->
-<h2 id="problem">The Problem</h2>
-<p class="kicker">[The usual way costs you X, in one line.]</p>
-<p>[The usual way, and the specific failure it produces. Four sentences at most, with one number.]</p>
-<div class="note note--warning">
-    <p>[The failure, named with its <span class="term" data-def="[one or two lines that capture the word exactly]">term</span>.]</p>
-</div>
-
-<!-- INSTRUCT. The move in 3–4 sentences, then the key note that carries the loudest Learning-Contract fact in a <mark>, then the lineage (mandatory Grandmother beat, one .term for the traditional name or the person). A line of prose between every two boxes. -->
-<h2 id="move">The Move</h2>
-<p class="kicker">[The single shift that replaces the old method.]</p>
-<p>[What you do, what does the work, what it makes obsolete.]</p>
-<div class="note note--key">
-    <p><mark>[The fact a ten-year pro gets wrong.]</mark> [Why, with its source.]<sup class="ref" data-kind="source" data-word="[Author Year]" data-def="[Author, title, journal, year. DOI …]"></sup></p>
-</div>
-<p>[One line bridging to where the move came from.]</p>
-<div class="note" data-label="Where It Comes From"><p>[The coast, the kitchen or the person the move comes from, dated. Lineage, never invented-here.]</p></div>
-
-<!-- THE EXPLAINER — the signature of v2. When the mechanism has a visible process (a set point, a phase change, an emulsion forming, a crystal growing), SHOW it: a lit three.js scene, reader-driven (Play runs once + a scrubbable timeline), a gauge under the stage, a two-column readout that says in words what the frame shows, and a static SVG poster for no-WebGL. Self-explanatory from a paused frame with the text hidden: leader-line labels in small-caps serif, the threshold worded on the gauge. Motion lock: no autoplay, paused off-screen, final frame under reduced motion. Scene code lives in assets/js/<slug>-explainer.js; reference: assets/js/freeze-explainer.js. Lead in with one line of prose. If nothing in the technique moves, DELETE the slot; never decorate.
-<p>[One line: what the reader is about to see.]</p>
-<figure class="tq-explainer" id="fx" aria-label="[Interactive: what it shows]">
-    <p class="tq-explainer__kick">Under the lens &middot; press play or drag the timeline</p>
-    <div class="tq-explainer__stage">
-        [static SVG poster, class="tq-explainer__poster"]
-        <svg class="tq-explainer__labels" aria-hidden="true"></svg>
-    </div>
-    <div class="tq-explainer__controls">
-        <button class="tq-explainer__play" type="button">Play</button>
-        <input class="tq-explainer__range" type="range" min="0" max="1000" value="340" aria-label="Timeline">
-        <span class="tq-explainer__phase"></span>
-    </div>
-    <svg class="tq-explainer__gauge" role="img" aria-label="[what the gauge plots]"></svg>
-    <div class="tq-explainer__read"><p data-read="a"></p><p data-read="b"></p></div>
-    <figcaption>[What the figure shows, in two sentences; say which part is illustrative.]</figcaption>
-</figure>
-<script type="importmap">{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/" } }</script>
-<script type="module" src="../assets/js/[slug]-explainer.js?v=[date]"></script>
--->
-
-<!-- THE STEPS — the numbered rail. 3–6 steps. Each: the move (bold serif, imperative), the reason in one or two sentences (the mechanism, with a .ref where it carries weight), and the control number in the mono chip. A step without a reason is cut. -->
-<h2 id="steps">The Steps</h2>
-<p class="kicker">[Follow these in order; name the step where it is won.]</p>
-<ol class="tq-steps">
-    <li><p class="tq-step__do">[First move.]</p><p class="tq-step__why">[Why, one or two sentences.]</p><span class="tq-step__num">[number]</span></li>
-    <li><p class="tq-step__do">[The control point.]</p><p class="tq-step__why">[The mechanism in a clause.]</p><span class="tq-step__num">[°C · time]</span></li>
-    <li><p class="tq-step__do">[Finish.]</p><p class="tq-step__why">[What to watch.]</p><span class="tq-step__num">[number]</span></li>
+<!-- THE STEPS. The signature. Five to eight, in the order of work. Each one: the instruction in bold as a full sentence, one sentence of detail with its number, then the reason, starting "Why:". A step with no reason is cut. -->
+<ol class="steps">
+    <li><strong>[The instruction.]</strong> [The detail, with its number.] <span class="steps__why">Why: [the reason, in one sentence].</span></li>
+    <li><strong>[The instruction.]</strong> [The detail.] <span class="steps__why">Why: [the reason].</span></li>
 </ol>
+<p>It worked if [what a cook sees, feels or measures when it is right, with numbers].</p>
 
-<!-- THE VARIATIONS — OPTIONAL, only where the technique flexes across common contexts (fish / meat / egg; stock / cream). With a measured number per context, use the bars (--max = the largest value; a = outline, b = solid; the value always printed, a title on each bar). Without one, a note--key list, one line per context. DELETE if the technique does not flex.
-<h2 id="variations">[Context by Context]</h2>
-<p class="kicker">[What changes, and why.]</p>
-<figure class="tq-bars" style="--max:24" aria-label="[what the bars measure, and the source]">
-    <figcaption class="tq-bars__legend"><span class="tq-key tq-key--a">[series a]</span><span class="tq-key tq-key--b">[series b]</span><span>[unit (source)]</span></figcaption>
-    <div class="tq-bars__row"><p class="tq-bars__label">[Context]</p><p class="tq-bars__note">[Its weak point and the adjustment.]</p><div class="tq-bars__track"><span class="tq-bar tq-bar--a" style="--v:4" title="[context, a: value]">[value]</span><span class="tq-bar tq-bar--b" style="--v:12" title="[context, b: value]">[value]</span></div></div>
-</figure>
+<h2>[The mechanism, as a statement that names its controls]</h2>
+<p>[What happens, and at what temperature, time or concentration, with a marker for each source<sup class="ref" data-kind="source" data-word="[Author YEAR]" data-def="[Full citation, and the exact figures the source supplies.]"></sup>. One <mark>marked phrase</mark> for the number to remember. Define a rare word where it first appears: <span class="term" data-def="[one or two plain lines]">the word</span>.]</p>
+<!-- THE EXPLAINER. Only when the mechanism visibly moves (a phase change, a front, an emulsion forming). Reader-driven, never autoplay, readable from the paused frame with the text hidden. Contract: DESIGN-LOCK, "Motion lock" and "Technique v2". Paste the figure.tq-explainer block with its poster svg here, then its importmap and its module script (assets/js/[slug]-explainer.js). With no explainer, delete this comment. -->
+<p>[The second control.]</p>
+<p>[The third control, or what the mechanism means for the pack, the pan or the pass.]</p>
+
+<h2>[What the technique does not do, as a statement]</h2>
+<p>[The bad habits, and what to do with what each one leaves you:]</p>
+<ul>
+    <li><strong>[What you see.]</strong> [The cause.] [Whether it is safe to eat, and what to do with it.]</li>
+</ul>
+<p>[The safety limit, on the regulation's own terms, with its number and its marker.]</p>
+<p>[The honest ceiling: what the technique cannot beat.]</p>
+
+<h2>[The numbers, as a statement of what the table gives]</h2>
+<p>[What the figures are, who publishes them, and what they assume.]</p>
+<table class="data-table">
+    <thead><tr><th>[Product]</th><th>[Condition A]</th><th>[Condition B]</th></tr></thead>
+    <tbody>
+        <tr><td>[Row]</td><td>[figure]</td><td>[figure]</td></tr>
+    </tbody>
+</table>
+<p>[The cases the table leaves out, each with its source.]</p>
+
+<!-- THE ONE BOX. What to do tonight, before anything else. -->
+<div class="note note--action" data-label="Tonight">
+    <p>[The move.]</p>
+</div>
+<!-- ON BOARD. The one fixed place for what changes on a yacht: the store, the pass, the passage, the port. Use it ONLY when something true and specific follows from the piece; otherwise delete the line. Never general advice.
+<p class="onboard"><span class="onboard__tag">On board.</span> [One or two sentences.]</p>
 -->
-
-<!-- THE NUMBERS — ONE device. When the technique turns on one axis (°C), the SCALE, warmest first: a --band row for a zone, a --law row for a legal line. Otherwise ONE data-table (lever | number | what happens | adjust by). The loudest Learning-Contract fact lives here. Every number traces to Sources. -->
-<h2 id="numbers">The Numbers</h2>
-<p class="kicker">[The thresholds it turns on.]</p>
-<div class="tq-scale">
-    <div class="tq-scale__row tq-scale__row--band"><span class="tq-scale__num">[range]</span><span class="tq-scale__what"><strong>[The zone.]</strong> [What happens in it.]</span></div>
-    <div class="tq-scale__row"><span class="tq-scale__num">[number]</span><span class="tq-scale__what"><strong>[The threshold.]</strong> [What happens past it.]</span></div>
-    <div class="tq-scale__row tq-scale__row--law"><span class="tq-scale__num">[number]</span><span class="tq-scale__what"><strong>[The legal line.]</strong> [Cite the rule.]</span></div>
-</div>
-
-<!-- THE HARD LINE — OPTIONAL: the one number that is law or safety, not preference (a parasite kill, a pasteurisation hold, a cooling window). Navy panel, big mono number, two short paragraphs. Lead in with a prose paragraph (the safety context: what the technique does NOT make safe). DELETE if the technique has no hard line.
-<p>[What this technique does not make safe, and why the line below matters.]</p>
-<div class="tq-line">
-    <p class="tq-line__eyebrow">The hard line &middot; [where it applies]</p>
-    <p class="tq-line__num">[−20 °C × 24 h]</p>
-    <p>[The rule, with its reference. <mark>The trap pros fall into.</mark>]</p>
-    <p>[What to do about it on board.]</p>
-</div>
+<!-- IN ARNAUD'S HAND. Optional. A note from his own galley, in his own words, dictated or typed by him. A drafting or rewriting routine NEVER fills this slot and never invents it: leave it out.
+<p class="hand">[His words only.]</p>
 -->
-
-<!-- AGAINST THE ALTERNATIVE — OPTIONAL: the evidence on how the result compares with the thing it replaces (frozen against fresh; mounted against melted). One paragraph of named studies, then ONE quote line that says it honestly. Or THE BENCH (a counted test: prediction, protocol, every trial, Where It Disobeyed, confidence and limits). DELETE if neither is true of this piece. -->
-
-<!-- WHEN IT BREAKS — the rows: what you see, why, the save. 3–6 rows, the failures every cook actually hits, never exotic ones. The save carries a number, or the honest "start again". -->
-<h2 id="breaks">When It Breaks</h2>
-<p class="kicker">[The breaks, and the save for each.]</p>
-<div class="tq-breaks">
-    <div class="tq-break"><p class="tq-break__see">[The symptom at the bench]</p><p class="tq-break__why">[The mechanism, one clause.]</p><p class="tq-break__save">[The save, with a number.]</p></div>
-    <div class="tq-break"><p class="tq-break__see">[The second break]</p><p class="tq-break__why">[Why.]</p><p class="tq-break__save">[The save.]</p></div>
-</div>
-
-<!-- AT SEA · ON CHARTER — the Yacht-Chef beats side by side. At sea: the failure only a moving galley produces, with a number. On charter: cook once, serve two tiers. Lead in with one line of prose. -->
-<p>[One line into the sea.]</p>
-<div class="tq-duo">
-    <div class="tq-duo__cell"><p class="tq-duo__label">At sea</p><p>[The sea failure and its correction, with a number.]</p></div>
-    <div class="tq-duo__cell"><p class="tq-duo__label">On charter</p><p>[The guest version and the crew version off one pass.]</p></div>
-</div>
-
-<div class="divider" id="proof"><span class="divider__text">The Proof</span></div>
-<div class="note note--key">
-    <p><strong>You know it worked when:</strong> [the observable proof: appearance, texture, a number].</p>
-</div>
-<p>[One line from the proof to the person it is for.]</p>
-<!-- AT THE TABLE — the human fact, not a film (scene ban, 2026-09-05). One or two lines. DELETE if nothing true to say. -->
-<div class="note note--quote" data-label="At the Table"><p>[Who this gives what.]</p></div>
-
-<!-- SOURCES, FOLDED. Keep the inner div.article-sources exactly as it is; no nested div inside it. -->
+<!-- SOURCES, FOLDED. One paragraph per source, in the order the piece uses them, numbered when the piece carries markers. Say what was read and when. Keep the inner div.article-sources exactly as it is: the linter exempts that block by this opening tag. -->
 <details class="fold fold--sources">
     <summary><span class="fold__title">Sources</span><span class="fold__chev"></span></summary>
     <div class="fold__body">
         <div class="article-sources">
-        <strong>Sources</strong>
-        <p>[Every .ref above, in full: Author, title, journal, year, DOI. The primary paper carries the claim; a classic text may support it. Funding named where it is not independent.]</p>
+            <strong>Sources</strong>
+            <p>[Author or body. &ldquo;Title.&rdquo; <em>Publication</em>, date. DOI or page. What was read, and when.]</p>
         </div>
     </div>
 </details>
-                <!-- BODY:END -->
+<!-- BODY:END -->
 
                 <!-- Article Engagement -->
                 <div class="article-engagement">

@@ -24,6 +24,14 @@ export const ASSET_VER = (() => {
       .digest("hex").slice(0, 8);
   } catch { return "0"; }
 })();
+// The notebook set (assets/css/notebook.css, added 2026-12-28) is a second
+// stylesheet, linked only by the rebuilt templates. Same cache rule, own hash.
+export const NOTEBOOK_VER = (() => {
+  try {
+    return crypto.createHash("md5").update(read(p("assets", "css", "notebook.css")))
+      .digest("hex").slice(0, 8);
+  } catch { return "0"; }
+})();
 
 // ---- data/articles.json -----------------------------------------------------
 // loadArticlesRaw(): the PRISTINE parsed file — the only thing writers may

@@ -2,6 +2,7 @@
 <html lang="en" data-theme="light">
 <head>
 {{HEAD}}
+    <link rel="stylesheet" href="../assets/css/notebook.css">
 </head>
 <body>
 
@@ -38,75 +39,55 @@
 
             <div class="article__content container" style="max-width: 78ch; margin: 0 auto; padding: var(--space-8) var(--space-4);">
 
-                <!-- READER RULES (founder, 2026-08-26): every rare word carries a click definition — <span class="term" data-def="…">; tales sit inline or behind the word (data-kind="story"); concision is law. No sum-up on this short template: its own device opens it. -->
-<!-- READER RULES (founder, 2026-08-26): every rare word carries a click definition — <span class="term" data-def="…">; tales sit inline or behind the word (data-kind="story"); concision is law. -->
-<!-- BODY:BEGIN — Template 06, SUPPLY ALERT & FORECAST (file signal-fire): an ALERT, not an essay. RESTRUCTURED 2026-09-05 (founder: "way too big. It should just be an alert — what's happening, the context and how it affects us and what to do about it. That's it, in one section"). SPINE, and there is only one section: the sous-chef line → the Signal Board → What's Happening → The Context → How It Hits Us → What To Do About It → the Forecast Scorecard with its falsifier → we report back → Sources, folded. NO SUM-UP: a one-section piece needs no map, and the board pays off sooner than a contents list would. IDENTITY (META-PROMPT grid): OPENING REGISTER = the move, spoken, over the dated number · SIGNATURE = the Signal Board (number / direction / window) + the Forecast Scorecard with "Falsifies if" · PRO-HOOK = real provenance against the label, who clips the margin, and the second-order effect on the product itself — not just the price · FORBIDDEN = an essay without the board; an unfalsifiable call (it does not ship); "certain"; a call with no report-back date; fake urgency; re-growing the cut sections. LENGTH: 2-4 min, about 500-700 words. If it runs longer, it has stopped being an alert. WHAT WAS CUT 2026-09-05, and must not creep back: the sum-up, the separate Why-It's-Happening and At-the-Provisioning-End sections, the Signal Ledger, the case-against paragraph and its box, the referee note, the provisioning table, On the Plate, the trap, the hedge, the Watch List, the closing one-thing. The honesty they carried now lives compressed in "Falsifies if" — the single observable that kills the call. -->
+                <!-- READER RULES (founder, 2026-08-26): every rare word carries a click definition, span.term with data-def; concision is law. No contents list: the template's own device opens the page. -->
+<!-- BODY:BEGIN — Template 06, SUPPLY ALERT & FORECAST (file signal-fire), rebuilt 2026-12-28 (founder: "more unique, more direct, less long, more clear… the bible of yacht chefs… keeping kind of notebook feeling"). An ALERT: one product, one dated number, one order to place, and what would prove the call wrong. Reference build: articles/butter-freezer-window.html. SPINE: the ticket · what moved · what to buy · the one box · how long it keeps · on board · what would prove the call wrong, and the report-back date · sources, folded. BUDGET: 600 words of prose at most. If it runs longer it has stopped being an alert. IDENTITY: OPENING = the ticket: the price, the window, the order · SIGNATURE = the ticket, a docket torn off a pad, the only dashed block in the publication · PRO-HOOK = the gap between the quoted commodity and the named product a galley actually buys, and what the moment does to the product itself · FORBIDDEN = a sous-chef line (it belongs to templates 02, 04 and 10); a call with no falsifier and no report-back date (it does not ship); the word "certain"; urgency the number does not carry; a superlative with no source ("the cheapest in two years"); a second product; more than three headings. THE CALL-BACK LOOP (founder law, 2026-08-24): the piece ends on "We report back: [date]", and the Weekly Brief settles the call when its window closes. -->
+<!-- AUTHENTIC, AND NOT AI (founder, 2026-12-28: "make all authentic and doest read AI"). True only: every name, number, date and quote comes from a source read today, or from Arnaud. Never write "I", "we tested" or "tested at sea" for him. Plain sentences. At most two dashes in the whole piece. No list of three for rhythm. No turn of the kind "it is not this, it is that", and no paired slogan. A heading says something about its section; it never names the slot ("Ten minutes of hard boil bind the oil into the broth", never "The Mechanism"). No line under a heading, no numbers between sections, no contents list, no pull-quote box, no closing takeaway. The title is one plain statement a chef could repeat, with no colon, question or exclamation mark. A fact that needs a source names it in the sentence or takes a numbered marker; never an author and year in brackets. Say each thing once. SHORT IS THE RULE: the budget above is a ceiling. A longer piece is written only on a special topic Arnaud has named. -->
 
-<!-- SIGNATURE BLOCK 1 — The Signal Board: NOW. Number / direction / window, pinned under the sous-chef line. MANDATORY — a piece without the board is an essay. Three present-tense cells; no fourth. -->
-<div class="signal-board">
-    <span class="board-eyebrow">Signal</span>
-    <div class="signal-board__grid">
-        <div><span class="signal-board__num">00%</span><span class="signal-board__label">the number that moved</span></div>
-        <div><span class="signal-board__num">Rising</span><span class="signal-board__label">direction (rising / falling / holding)</span></div>
-        <div><span class="signal-board__num">0&ndash;0 wks</span><span class="signal-board__label">window to act</span></div>
-    </div>
-</div>
-<!-- WRITER: the number = the metric that actually moved (price/kg, landings %, quota cut), dated. Direction = one word. Window = how long the call stays open, or the window in which to position. -->
-
-<h2 id="alert">The Alert</h2>
-<p class="kicker">What moved, why, what it does to your pass, and the call to make about it.</p>
-
-<!-- THE THREE BEATS — one section, three bold lead-ins, and they are meant to run tight: roughly
-     150 words across all three. What's happening = the hard fact in two or three sentences: the metric
-     that changed, the date, the named primary source, how long the window stays open, the load-bearing
-     figure in a mark, and an honest strength (firm / provisional / single-season). Never dress a thin
-     signal as firm; never lean on an unnamed source.
-     The context = the cause in one short run — the biological, environmental or market mechanism behind
-     the number, set against last season or the longer trend — and, in the same breath, the provenance:
-     where this is actually landed or grown against the name on the label, the price band a yacht is
-     quoted now, and who clips the margin. If the label is honest, half a line and move on.
-     How it hits us = the consequence on the pass, not the spreadsheet: the dish that holds its place,
-     the one that gets dearer or smaller, the swap a guest never clocks — plus the second-order effect,
-     what the cause does to the ingredient itself (yield, fat, shelf life), not only to its price. -->
-
-<p><strong>What's happening.</strong> [The metric, the date, the source, the window &mdash; with <mark>the number that moved</mark> and its honest strength.]</p>
-
-<p><strong>The context.</strong> [The cause behind the number, against last season &mdash; and where it really comes from against the label, with the price band and who takes the margin.]</p>
-
-<p><strong>How it hits us.</strong> [What it does on the pass: the dish that holds, the one that gets dearer, the swap nobody clocks &mdash; and what the cause does to the ingredient itself, not just its price.]</p>
-
-<div class="note note--action" data-label="What to do about it">
-    <p>[The direct sourcing instruction, self-contained: what to order, when, the quantity, from whom, and the exact holding spec &mdash; days, &deg;C with &deg;F in parens, how it is stacked. Direct imperative: "Do this," never "consider". Include the one trap this signal makes tempting &mdash; over-ordering a crashing window, freezing what should not freeze &mdash; in a single clause, not a box of its own. If the answer is to wait, say so and name the reading you are waiting for.]</p>
+<!-- THE TICKET. The signature. "price" carries the figure, its unit, its date, and the move against last week and last year. "window" is dated. "do" is the order in a few words. The date line says when the figures were read and names the source of each. -->
+<div class="ticket">
+    <p class="ticket__what">[The product and the exact quotation: what is measured, and by whom]</p>
+    <dl>
+        <dt>price</dt><dd>[Figure and unit, week ending (date). Up or down x% on the week before, y% on the same period last year.]</dd>
+        <dt>window</dt><dd>[From when to when, with the date]</dd>
+        <dt>do</dt><dd>[The order, in a few words]</dd>
+        <dt>keeps</dt><dd>[How long the stock holds, and how]</dd>
+    </dl>
+    <p class="ticket__date">Figures as of [date], the date of this alert. Source: [the body that publishes the number]. Keeping time: [its source].</p>
 </div>
 
-<!-- SIGNATURE BLOCK 2 — The Forecast Scorecard: AHEAD. The call, its horizon and an honest confidence in one object; "Falsifies if" is the single observable that, if it appears, kills the call. A call you cannot disprove is not a forecast and does not ship. Since 2026-09-05 this line also carries the counter-case: it is the case against, compressed to the one thing that would settle it. -->
-<div class="forecast-scorecard">
-    <span class="board-eyebrow">Forecast</span>
-    <div class="forecast-scorecard__grid">
-        <div><span class="forecast-scorecard__num">The call</span><span class="forecast-scorecard__label">direction + magnitude, one line</span></div>
-        <div><span class="forecast-scorecard__num">20XX</span><span class="forecast-scorecard__label">horizon date</span></div>
-        <div><span class="forecast-scorecard__num">Watching</span><span class="forecast-scorecard__label">confidence (likely / watching / firm)</span></div>
-    </div>
-    <p class="forecast-scorecard__falsify"><strong>Falsifies if:</strong> [the one observable that, if it appears, kills this call &mdash; named as precisely as the call itself, with the reading that triggers it].</p>
+<h2>[What moved and by how much, as a statement]</h2>
+<p>[The number, who publishes it and the week it covers, with the one phrase to remember <mark>marked</mark>.]</p>
+<p>[Where the price sits in its own recent history, and why, as named sources explain it. What a source expects is reported as an expectation.]</p>
+
+<h2>[What to buy, named, and from whom, as a statement]</h2>
+<p>[The quoted commodity is not what a galley buys. The named product, its price, and where that price was read.]</p>
+<p>[What the moment does to the product itself: the season, the feed, the quality, with a source.]</p>
+<!-- THE ONE BOX. The order. -->
+<div class="note note--action" data-label="Order">
+    <p>[What, how much, in what pack, from which kind of supplier, by when. How to store it on arrival.]</p>
 </div>
-<!-- WRITER: state confidence honestly (watching / likely / firm), never "certain". For a short-lived signal the horizon is the end of the window and the call is what the number does when it closes. The falsify line is non-negotiable. -->
+<p>[How long it keeps and at what temperature, from a named source. The one handling mistake.]</p>
+<!-- ON BOARD. The one fixed place for what changes on a yacht: the store, the pass, the passage, the port. Use it ONLY when something true and specific follows from the piece; otherwise delete the line. Never general advice.
+<p class="onboard"><span class="onboard__tag">On board.</span> [One or two sentences.]</p>
+-->
 
-<!-- WE REPORT BACK — the call-back loop (founder law, 2026-08-24). Real dates, both of them: the Weekly Brief settles the window when it closes, and the call at its horizon or the week the falsifier appears. -->
-<p><em>We report back: in the Weekly Brief after this window closes ([date]) &mdash; held, missed, or overtaken &mdash; and again at the horizon ([date]), or the week the falsifier appears.</em></p>
+<h2>[What would prove the call wrong, as a statement]</h2>
+<p>[How likely the alert rates the move, and what it leans on. Then the observation that would falsify it, with its threshold.]</p>
+<p>We report back: [date].</p>
 
-<p><strong>Tested at sea.</strong></p>
-
-<!-- SOURCES, FOLDED (founder rule 2026-09-05). Keep the inner div.article-sources markup exactly as it is: the linter exempts that block by matching this opening tag, and nesting another div inside it would break the exemption. -->
+<!-- IN ARNAUD'S HAND. Optional. A note from his own galley, in his own words, dictated or typed by him. A drafting or rewriting routine NEVER fills this slot and never invents it: leave it out.
+<p class="hand">[His words only.]</p>
+-->
+<!-- SOURCES, FOLDED. One paragraph per source, in the order the piece uses them, numbered when the piece carries markers. Say what was read and when. Keep the inner div.article-sources exactly as it is: the linter exempts that block by this opening tag. -->
 <details class="fold fold--sources">
     <summary><span class="fold__title">Sources</span><span class="fold__chev"></span></summary>
     <div class="fold__body">
         <div class="article-sources">
             <strong>Sources</strong>
-            <p>Named and traceable: landings or fishery reports, market price indices, peer-reviewed seasonality studies, a documented outlook, first-hand field experience attributed to a person or vessel. No "analysts expect" without a name. Grade the load-bearing one and disclose any funder that could colour the call. | Source two. | Source three, <em>named report or journal</em>, year.</p>
+            <p>[Author or body. &ldquo;Title.&rdquo; <em>Publication</em>, date. DOI or page. What was read, and when.]</p>
         </div>
     </div>
 </details>
-
 <!-- BODY:END -->
 
                 <!-- Article Engagement -->

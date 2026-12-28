@@ -2,6 +2,7 @@
 <html lang="en" data-theme="light">
 <head>
 {{HEAD}}
+    <link rel="stylesheet" href="../assets/css/notebook.css">
 </head>
 <body>
 
@@ -38,193 +39,63 @@
 
             <div class="article__content container" style="max-width: 78ch; margin: 0 auto; padding: var(--space-8) var(--space-4);">
 
-                <!-- BODY:BEGIN — Heritage. Fill each slot; keep the focus components (summary-box, pull-quote, Key Point/Science/Action). -->
+                <!-- READER RULES (founder, 2026-08-26): every rare word carries a click definition, span.term with data-def; concision is law. No contents list: the template's own device opens the page. -->
+<!-- BODY:BEGIN — Template 03, HERITAGE (file littoral-heritage-article), rebuilt 2026-12-28 (founder: "more unique, more direct, less long, more clear… the bible of yacht chefs… keeping kind of notebook feeling"). ONE dish or tradition: what the documents show, what the legend says, how it is made and served, and what a chef may honestly tell a guest. Reference build: articles/bouillabaisse.html. SPINE: what the dish is, in one plain definition · the chronicle · the place and its produce · the legend, struck through, and the record · the method as first written down, with its mechanism · the one box · who guards the name and what their rule asks · what it is not · how it is served · sources, folded. BUDGET: 1,400 words of prose at most; the chronicle and the sources are extra. IDENTITY: OPENING = the definition a chef could give a guest, then the dates · SIGNATURE = the chronicle, dated entries on a rule, and the legend struck through · PRO-HOOK = the origin story the trade repeats, corrected against a named document · FORBIDDEN = a sous-chef line (it belongs to templates 02, 04 and 10); undated or round-number history ("for centuries"); an etymology with no dictionary behind it; a scene the record does not hold; quantities for the dish (Recipe Blueprint, 05); a timeline graphic, cards or a ledger table. -->
+<!-- AUTHENTIC, AND NOT AI (founder, 2026-12-28: "make all authentic and doest read AI"). True only: every name, number, date and quote comes from a source read today, or from Arnaud. Never write "I", "we tested" or "tested at sea" for him. Plain sentences. At most two dashes in the whole piece. No list of three for rhythm. No turn of the kind "it is not this, it is that", and no paired slogan. A heading says something about its section; it never names the slot ("Ten minutes of hard boil bind the oil into the broth", never "The Mechanism"). No line under a heading, no numbers between sections, no contents list, no pull-quote box, no closing takeaway. The title is one plain statement a chef could repeat, with no colon, question or exclamation mark. A fact that needs a source names it in the sentence or takes a numbered marker; never an author and year in brackets. Say each thing once. SHORT IS THE RULE: the budget above is a ceiling. A longer piece is written only on a special topic Arnaud has named. -->
 
-<!-- HERITAGE (03, file littoral-heritage-article) — Culture & history. Rhythm (founder-revised 2026-08-24): the two-minute version → Origin SCENE (+ Origin Card) → Heritage Timeline → Legend vs Record → the people (Whose Hands + the spoken line) → method + mechanism → Two Schools → the Tradition Ledger (Element | The Rule | Why It Holds) → why it endures → on board (+ recipe pointer) → pairing (ONLY when true) → sources. SIGNATURE = the Heritage Timeline ribbon (the ONLY template that shows time passing) + the Origin Card + the Tradition Ledger; these make the SHELL signal heritage so it never reads like an Ingredient Profile. MANDATORY food-facing beats: Whose Hands (warmth) + a sourced lineage. Keep all three pillars (grandmother / scientist / yacht chef). Science inline; history sourced to named records, documented fact kept distinct from legend. British cooking spelling. Banned: delicious, yummy, elevated, curated, artisanal, superfood, game-changer, hack. IDENTITY (META-PROMPT grid): OPENING REGISTER = a dated scene — a real recorded moment (year, place, hands), watched · PRO-HOOK = Legend vs Record — the origin story pros repeat, corrected against the record · FORBIDDEN = undated round-number history; ingredient-profile machinery (template 01's). LEARNING CONTRACT: three verified facts a ten-year pro doesn't know — one in the Timeline's dates, the loudest in Legend vs Record, one in The Mechanism. -->
+<p>[What the dish is: where, what goes in, how it is cooked and served, in three or four plain sentences. Then what the record shows about its age, with the one phrase to remember <mark>marked</mark>.]</p>
 
-<!-- NO PROMISE BOX (founder rule 2026-08-26). The piece opens on the two-minute version; the SUM-UP (article-toc with descriptions) follows it. -->
-<!-- The promise, up top, in three scannable lines. The reader sees the payoff before they read a word of history. -->
+<!-- THE CHRONICLE. The signature. Five to nine dated entries, each a thing a named document shows, one line each. "c." only where the source says so. An entry with no document behind it is cut. -->
+<ol class="chronicle">
+    <li><time>[Year]</time> [What happened, as the document has it.]</li>
+    <li><time>[Year]</time> [What happened.]</li>
+</ol>
 
-<!-- One-line prose bridge — the promise never butts onto the digest note. -->
-<p>The whole story, compressed — then the record itself:</p>
+<h2>[The place and what it gave the pot, as a statement]</h2>
+<p>[The coast, the catch or the crop, and why the dish is made of exactly these things. Define a local word where it first appears: <span class="term" data-def="[one or two plain lines]">the word</span>.]</p>
+<!-- THE LEGEND. Once per piece. The story everyone tells goes inside the s element, as it is told. Then who still tells it, what is undocumented, and what the earliest record holds, with its date. -->
+<p class="legend"><span class="legend__tag">The legend:</span> <s>[the story, as it is told.]</s> [Who repeats it. What no document supports. What the earliest record actually holds.]</p>
+<p>[The people in the record: who they were, how many, what they were paid or allowed, with the dates and the document named.]</p>
 
-<!-- THE TWO-MINUTE VERSION — DNA law for long formats (10-20 min): the dish compressed so depth is opt-in. Five clauses: what it is and where it was born · the founding constraint · the one rule that makes it genuine · the mechanism that makes it work · how it lands on board. A reader who stops here still leaves fed. -->
-<div class="note" data-label="The two-minute version"><p><strong>[The dish] in five lines:</strong> what it is and where it was born &middot; the constraint that made it &middot; the one rule that makes it genuine &middot; the mechanism that makes it work &middot; how you serve it on board. One clause each — the record below earns the details.</p></div>
-
-<!-- THE SUM-UP (founder rule 2026-08-26): every section with a one-line description; anchors on the h2s below. -->
-<div class="article-toc">
-    <p class="article-toc__title">In this piece</p>
-    <ol>
-        <li><a href="#origin">Origin</a><span class="article-toc__desc">[the coast, the constraint, the legend against the record]</span></li>
-        <li><a href="#people">The People</a><span class="article-toc__desc">[whose hands, and who defends it]</span></li>
-        <li><a href="#method">The Method</a><span class="article-toc__desc">[the steps, and the mechanism the tradition encodes]</span></li>
-        <li><a href="#fixed">What's Fixed, What's Not</a><span class="article-toc__desc">[the non-negotiables]</span></li>
-        <li><a href="#endures">Why It Endures</a><span class="article-toc__desc">[the cost of the shortcut]</span></li>
-        <li><a href="#onboard">On Board</a><span class="article-toc__desc">[provisioning and timing at sea]</span></li>
-        <li><a href="#pairing">Pairing</a><span class="article-toc__desc">[the regional bottle]</span></li>
-    </ol>
+<h2>[The method and why it works, as a statement]</h2>
+<p>[The method as the first written recipe has it, with its author and year.]</p>
+<p>[Why it works: the mechanism, in kitchen words, with its source.]</p>
+<p>[Where it fails, and what the failure looks like.]</p>
+<!-- THE ONE BOX. What to keep when you cook it aboard. -->
+<div class="note note--action" data-label="Keep">
+    <p>[The part of the method that cannot be dropped, with its numbers.]</p>
 </div>
 
-<h2 id="origin">Origin</h2>
-<p class="kicker">Why here, why this — the geography that made this dish inevitable, in one line.</p>
-<p>One-line placeholder: name the dish, the coastline or town, and <mark>the single material fact that explains why it exists</mark>.</p>
-<!-- THE OPENING SCENE — the register this template owns: the FIRST paragraph is a dated, documented moment, watched — a year, a place, named hands (the lagoon freeze of 1929, the guild charter being signed, the market morning a traveller wrote down). Sourced, never staged: if the record gives no scene, open on the document itself — who wrote it, when, why. Then widen: why HERE — geography, poverty, what the sea gave for free, what was scarce. The condition that made the dish inevitable. 2–3 short paras of real history. -->
+<h2>[Who guards the name and what their rule asks, as a statement]</h2>
+<p>[The charter, appellation or association: when it was written, by whom, and why.]</p>
+<p>[What it requires, item by item, as the text has it.]</p>
 
-<!-- NO ORIGIN CARD (founder rule 2026-09-05: "food history — don't have the origin card"). The
-     dark five-cell Identity Card is retired from this template. The founding facts it used to hold
-     — where it was born, the need it met, the constraint that fixed its form, the first hands, who
-     guards it now — belong ON THE ARROW below, where they carry their dates. The prose carries the
-     detail; the arrow is the skim-path. Do not re-add the card. -->
+<h2>[What it is not, as a statement]</h2>
+<p>[The shortcut sold under the name, and what to call it.]</p>
+<p>[The neighbouring dishes it is confused with, and what separates them.]</p>
+<!-- ON BOARD. The one fixed place for what changes on a yacht: the store, the pass, the passage, the port. Use it ONLY when something true and specific follows from the piece; otherwise delete the line. Never general advice.
+<p class="onboard"><span class="onboard__tag">On board.</span> [One or two sentences.]</p>
+-->
 
-<p>Those founding facts have dates. Here is the tradition moving through them.</p>
+<h2>[How it is served, as a statement]</h2>
+<p>[The service as the first written source describes it.]</p>
+<p>[What goes beside it, and what is poured with it.]</p>
+<p>[What to tell the guests: only what the record supports.]</p>
 
-<!-- THE HISTORICAL ARROW — THE SIGNATURE of this template (founder rule 2026-09-05): the only
-     Littoralicious format that shows time passing, and now it shows a direction too. A chronological
-     spine running left to right, a square tick at each dated stop, an arrowhead at the present.
-     MANDATORY — it is what makes a Heritage piece unmistakable at a glance.
-     Each stop takes a DATE, a LABEL (what happened, in the reader's terms) and, where the stop is one
-     of the founding facts the Origin Card used to hold, a FACT line in italic — the named hands, the
-     constraint, the body that defends it now. 3-6 stops, every one a real sourced event; the last is
-     always the present, and it is what the arrow points at. Never invent a date: if the record gives
-     only a century, write "c. 1590" and say why in the prose. Mono numerals are automatic. -->
-<div class="heritage-timeline">
-    <div class="heritage-timeline__stop"><span class="heritage-timeline__date">c. 0000</span><span class="heritage-timeline__label">first record — the dated beginning</span><span class="heritage-timeline__fact">born: [coastline] &middot; of necessity: [the hunger or surplus that made it]</span></div>
-    <div class="heritage-timeline__stop"><span class="heritage-timeline__date">c. 0000</span><span class="heritage-timeline__label">the constraint that fixed its form</span><span class="heritage-timeline__fact">first cooked by: [fishing families / market women / monks]</span></div>
-    <div class="heritage-timeline__stop"><span class="heritage-timeline__date">0000</span><span class="heritage-timeline__label">the spread or turning point — trade, conquest, a named dish</span></div>
-    <div class="heritage-timeline__stop"><span class="heritage-timeline__date">0000</span><span class="heritage-timeline__label">codified, protected or written down</span><span class="heritage-timeline__fact">now defended by: [PDO / town / named house]</span></div>
-    <div class="heritage-timeline__stop"><span class="heritage-timeline__date">Today</span><span class="heritage-timeline__label">who keeps it, and what threatens it</span></div>
-</div>
-
-<!-- LEGEND vs RECORD — the pro-hook. STRONG OPTION: include whenever the dish carries a repeated origin story (most do). The tale every menu and guide retells, then what the record actually shows — dated document against folklore, each half sourced. A corrected origin story is the fact a pro chef repeats at the pass; it may carry the loudest Learning-Contract fact. The prose line leads in so the note never stacks on the timeline. DELETE both lines if the dish has no living legend — never invent one to break. -->
-<p>Every dish this old carries a story cooks repeat. Here is what the record actually says:</p>
-<div class="note" data-label="Legend vs Record"><p><strong>The legend:</strong> the origin story as the trade tells it, one sentence. <strong>The record:</strong> the dated document, dig, or register that corrects or complicates it — named here and landed in Sources. Say plainly which parts are documented and which are story.</p></div>
-
-<h2 id="people">The People</h2>
-<p class="kicker">Whose hands — the constraint that shaped every later cook, in one line.</p>
-<p>One-line placeholder: who cooked it first and what their constraint was.</p>
-<!-- The grandmother pillar. Fishing families, market women, a named tradition (anonymise any private-source names). Whose hands, whose kitchen, what they could and couldn't afford. Keep it warm, keep it true. -->
-
-<!-- WHOSE HANDS — MANDATORY nurture beat (food-facing). The LIVING lineage: not just who cooked it first, but who keeps it alive now, and the table it belongs to. The warmth pillar made structural. THE SPOKEN LINE (founder addition, 2026-08-24): where a documented interview, archive, or book records the keeper's own words, close the note with ONE verbatim quoted sentence — cited in Sources, never invented, never a paraphrase dressed in quotation marks. If no documented line exists, the note stands without one. -->
-<div class="note note--quote" data-label="Whose Hands"><p>The named family, guild, market stall, or village that still makes it the old way — and the table it belongs to. One warm, true, sourced line: who you would learn it from if you sailed in tomorrow. Close, when the record allows, with the keeper's own words — one verbatim, cited sentence.</p></div>
-
-<div class="divider"><span class="divider__text">Techniques &amp; Recipes</span></div>
-
-<h2 id="method">The Method</h2>
-<p class="kicker">How it is actually made — the austere steps, no embellishment.</p>
-<p>One-line placeholder: the austere, canonical preparation in plain steps. Define the one term that carries the tradition, e.g. a <span class="term">placeholder technique</span>.</p>
-<!-- How it is actually made in the tradition — terse, specific, numbers where they matter. End by setting up the one moment where the science bites (temperature, timing, order). -->
-
-<div class="note note--warning" data-label="Where It Breaks">
-    <p>One-line placeholder: the shortcut that quietly kills the dish — wrong <span class="term">placeholder variable</span>, wrong order, wrong heat.</p>
-</div>
-<!-- The failure mode. The move that looks harmless and isn't. -->
-
-<p>That failure is not superstition — the tradition is encoding a mechanism.</p>
-
-<div class="note note--science" data-label="The Mechanism">
-    <p>One-line placeholder: the compound/temperature/reaction that explains why the traditional move is correct — the grandmothers were right, here is why. Name the <span class="term">placeholder compound</span> and its °C window.</p>
-</div>
-<!-- Inline science note. Name the compound, the °C window, the denaturation/oxidation threshold. Sourced or clearly framed as mechanism, never "studies show". -->
-
-<!-- OPTIONAL — THE SMART EXPLAINER (founder rule, 2026-08-24: techniques AND science get an animated explainer — "not always, but when it speaks"). When THIS mechanism has a visible process worth seeing — a set point, a phase change, an emulsion forming, a diffusion front, a crystal growing — carry an interactive explainer here: lit real-time 3D (three.js via CDN importmap), monochrome tone from light, a little functional colour only where it aids reading; SELF-EXPLANATORY from a paused frame with the article text hidden (leader-line labels naming the parts, thresholds worded on the gauge, each part's state legible); a Play button — reader-driven, never autoplay; motion lock applies (pauses off-screen, collapses to the final frame under prefers-reduced-motion). Bar and reference build: _pencil-art/interactive/egg-explainer.html; the full rule lives in templates/the-method-technique.html (THE EXPLAINER) and META-PROMPT. If nothing visibly moves, SKIP — never decorate. -->
-
-<p>Strip the chemistry away and one line of the tradition remains.</p>
-
-<div class="note note--quote">
-    <p>One-line placeholder: a single striking line — the tradition reduced to one truth that re-hooks the eye.</p>
-</div>
-<!-- Mid-piece pull-quote. One line, no padding, lands between the mechanism and the rules. -->
-
-<p>This coast is not the only one to claim the dish.</p>
-<!-- OPTIONAL — TWO SCHOOLS: a cross-cultural split, one sourced line, only where a real one exists (one coast cures it, the next port smokes it). Cultural tension is what holds a serious reader. DELETE this bridge line + the box if there is no genuine divergence — never invent one. -->
-<div class="note" data-label="Two Schools"><p>How a neighbouring coast or culture does the same thing differently — two named treatments, one sentence each, both sourced. The disagreement is the depth.</p></div>
-
-<h2 id="fixed">What's Fixed, What's Not</h2>
-<p class="kicker">The non-negotiables — what you can change and what you must never.</p>
-<!-- THE TRADITION LEDGER — the heritage-specific named table. Lock the three columns (Element | The Rule | Why It Holds); this is the device that separates a Heritage piece from a Shore Larder profile. 3-5 rows: the dish's non-negotiables and why each one survives. -->
-<div style="overflow-x: auto; margin: var(--space-6) 0;">
-    <table class="data-table">
-        <thead>
-            <tr>
-                <th>Element</th>
-                <th>The Rule</th>
-                <th>Why It Holds</th>
-            </tr>
-        </thead>
-        <tbody>
-            <tr>
-                <td>Placeholder element</td>
-                <td>Placeholder rule</td>
-                <td>Placeholder mechanism / reason it holds</td>
-            </tr>
-            <tr>
-                <td>Placeholder element</td>
-                <td>Placeholder rule</td>
-                <td>Placeholder mechanism / reason it holds</td>
-            </tr>
-            <tr>
-                <td>Placeholder element</td>
-                <td>Placeholder rule</td>
-                <td>Placeholder mechanism / reason it holds</td>
-            </tr>
-        </tbody>
-    </table>
-</div>
-
-<h2 id="endures">Why It Endures</h2>
-<p class="kicker">What's lost without it — the cost of the shortcut, named.</p>
-<p>One-line placeholder: what keeps this dish alive when easier substitutes exist.</p>
-<!-- The heritage payoff. Tradition vs convenience; what is lost when shortcuts creep in; why the constraint is the point. Connect the history back to the cook reading at 11 PM. -->
-
-<div class="divider"><span class="divider__text">On Board</span></div>
-
-<h2 id="onboard">On Board</h2>
-<p class="kicker">From anchorage to plate — the provisioning and timing that carry it at sea.</p>
-<div class="note note--action" data-label="The Service">
-    <p>One-line placeholder: how to source and serve it on charter — provisioning, timing from anchorage, what to tell the guests.</p>
-</div>
-<!-- The yacht-chef pillar. Where to buy at which port/market, freshness window, minutes from pan to plate, how to present the story to guests. Practical and exact. "Tested at sea." energy. -->
-
-<!-- THE RECIPE POINTER — founder addition (2026-08-24): when the dish has a Littoralicious Recipe Blueprint (or one is coming), close On Board with ONE plain-prose line pointing to it — the story-to-stove funnel between templates. DELETE this line if no Blueprint exists or is planned. -->
-<p><!-- WRITER (optional): e.g. "The engineered version — ratio, scaler, galley cards — is in the Blueprint: <a href='the-dish-blueprint.html'>[Dish]: The Blueprint</a>." DELETE if none. --></p>
-
-<!-- OPTIONAL — PAIRING (founder call, 2026-08-24: only when TRUE). Include ONLY when the regional pairing logic is real and documented — same coastline, named producers, a mineral or flavour reason that holds. For dishes with no honest bottle story, DELETE the whole section rather than force one. -->
-<h2 id="pairing">Pairing</h2>
-<p class="kicker">Same coastline, same logic — why the regional bottle fits.</p>
-<div class="note note--key">
-    <p><strong>Wine:</strong> One-line placeholder — a regional, same-coastline pairing with a named producer and why it fits.</p>
-</div>
-<!-- Keep the pairing tight: regional logic, one or two named producers, the flavour/mineral reason. -->
-
-<!-- THE PAIRING WHEEL (founder rule 2026-08-26, second pass) — one line closing the pairing: point at the Pairing
-     Wheel in the Spoon Lab (it is being built for exactly this — wine, spirits and non-alcoholic pairings to dishes)
-     and say plainly that it is simmering, not ready. Never promise a date. The link carries data-open-lab, which opens
-     the lab panel; the href is a same-page anchor so a reader without JS simply stays put. Say something TRUE about
-     what this dish will need from the wheel. -->
-<div class="note note--quote" data-label="Still simmering"><p>[What a reader would want next] &mdash; the <a href="#pairing" data-open-lab><strong>Pairing Wheel</strong></a> in the Spoon Lab is being built for it: the dish in the middle, the bottles that hold up around the rim. It is not ready. It is simmering.</p></div>
-
-<p>Pour it, and the whole tradition comes down to one thing.</p>
-
-<div class="note note--key" data-label="The One Thing">
-    <p>One-line placeholder: the single takeaway the chef keeps — the constraint is the dish, hold it. Tested at sea.</p>
-</div>
-<!-- Close on one thing. The takeaway that survives the 11 PM read. -->
-
-<p>Every date and every degree above has a record behind it.</p>
-
-<!-- SOURCES, FOLDED (founder rule 2026-09-05). Keep the inner div.article-sources markup exactly as it is: the linter exempts that block by matching this opening tag, and nesting another div inside it would break the exemption. -->
+<!-- IN ARNAUD'S HAND. Optional. A note from his own galley, in his own words, dictated or typed by him. A drafting or rewriting routine NEVER fills this slot and never invents it: leave it out.
+<p class="hand">[His words only.]</p>
+-->
+<!-- SOURCES, FOLDED. One paragraph per source, in the order the piece uses them, numbered when the piece carries markers. Say what was read and when. Keep the inner div.article-sources exactly as it is: the linter exempts that block by this opening tag. -->
 <details class="fold fold--sources">
     <summary><span class="fold__title">Sources</span><span class="fold__chev"></span></summary>
     <div class="fold__body">
         <div class="article-sources">
-        <strong>Sources</strong>
-        <p>One-line placeholder: named regional culinary documentation, books, or studies behind the history and the mechanism — no "they say".</p>
+            <strong>Sources</strong>
+            <p>[Author or body. &ldquo;Title.&rdquo; <em>Publication</em>, date. DOI or page. What was read, and when.]</p>
         </div>
     </div>
 </details>
-<!-- HIGH BAR — every claim traceable. History: named historians, archaeology, primary records (a dated cookbook, a guild charter, a parish account); distinguish documented fact from legend and say which is which. Mechanism: a PRIMARY paper (journal, year) for the temperature/chemistry, never a reference book alone. -->
-
-                <!-- BODY:END -->
+<!-- BODY:END -->
 
                 <!-- Article Engagement -->
                 <div class="article-engagement">

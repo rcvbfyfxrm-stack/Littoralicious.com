@@ -4,6 +4,10 @@
 > components and their **exact markup** — verbatim from the live stylesheet (littoralicious.com). **Use these
 > classes; never hand-roll an inline card or invent CSS.** Pairs with `DNA.md` → *Captivating design*. To use:
 > build the BODY only from the blocks below; head/masthead/footer are generated at publish.
+>
+> **2026-12-28 — the notebook set.** The rebuilt templates add one signature device each, as NEW classes
+> in a second stylesheet, `assets/css/notebook.css`. `style.css` stays sealed and unchanged. Contracts:
+> *The notebook set*, below.
 
 ## Tokens (do not change)
 - Paper `#fafafa` · ink `#0a0a0a` · sea `#2d4a5e` · salt `#94a3b8`. Identity-card navy `#1a2a3a` + gold `#c4a35a`.
@@ -20,7 +24,7 @@
 ```
 
 
-### Sum-up — `article-toc` + `article-toc__desc` (the opener on every template since 2026-08-26)
+### Sum-up — `article-toc` + `article-toc__desc` (the opener on pages built before 2026-12-28; a rebuilt template carries none)
 ```html
 <div class="article-toc"><p class="article-toc__title">In this piece</p><ol>
   <li><a href="#science">The Science</a><span class="article-toc__desc">one line on what the section holds</span></li>
@@ -82,7 +86,7 @@ Opens the Spoon Lab panel instead of navigating — the way an article points at
 Handled in `assets/js/tools-widget.js`; the `href` is the no-JS fallback, so make it a same-page anchor and
 the reader stays where they are. Say the tool is **simmering**; never promise a date.
 
-### Say to your sous chef — `sous` (the opening block of EVERY article, added 2026-09-05)
+### Say to your sous chef — `sous` (added 2026-09-05; Technique, Study Decoded and Equipment Review only since 2026-09-08)
 ```html
 <div class="sous"><p>Board goes back in the rack on its edge, never flat.</p></div>
 ```
@@ -382,6 +386,83 @@ The founder's redesign brief for Technique: *"a cooler design… smart and conci
 - **Explainer:** the frame is shared; each explainer brings its own scene script (`assets/js/<slug>-explainer.js`, three.js via the importmap). Motion lock applies.
 - `lint.mjs` counts every `<div class="tq-…">` as a visual beat.
 
+### The notebook set — `assets/css/notebook.css` (rebuilt templates only, added 2026-12-28)
+
+One signature device per template, as new classes in a second stylesheet. A page gets it with
+`<link rel="stylesheet" href="../assets/css/notebook.css">` after the `style.css` link; the rebuilt
+templates carry the line and `npm run build` stamps its `?v=` hash. **`style.css` is not edited for this
+set**, so no page built before 2026-12-28 changes. A device is used on its own template only.
+
+**01 Ingredient Profile — the specimen label**, above `figure.specimen` (the pen sketch). Eight rows at most.
+```html
+<dl class="specimen-tag"><dt>name</dt><dd>True bay</dd><dt>latin</dt><dd><em>Laurus nobilis</em></dd><dt>best form</dt><dd>Whole dried leaves</dd></dl>
+```
+**02 Technique — the steps.** The numeral is drawn by CSS; never type it. Every step carries its reason.
+```html
+<ol class="steps"><li><strong>Freeze it the day you buy it.</strong> Day one, never day four. <span class="steps__why">Why: the cold holds it as it is that day.</span></li></ol>
+```
+**03 Heritage — the chronicle and the legend.** One legend per piece; the story as it is told goes inside `<s>`.
+```html
+<ol class="chronicle"><li><time>1324</time> The king's officers record the consuls of the fishermen.</li></ol>
+<p class="legend"><span class="legend__tag">The legend:</span> <s>the story, as it is told.</s> What the record holds.</p>
+```
+**04 Study Decoded — the library slip and the checked line.** Stamps: BENCH ONLY · ANIMALS ONLY · ONE SMALL TRIAL · TRIALS AGREE. The row "not tested" is mandatory.
+```html
+<div class="slip"><span class="slip__stamp">BENCH ONLY</span><p class="slip__mark">Grade C: laboratory only, no people</p>
+  <dl><dt>tested</dt><dd>…</dd><dt>not tested</dt><dd>…</dd><dt>paid by</dt><dd>…</dd><dt>paper</dt><dd>…</dd><dt>by</dt><dd>…</dd></dl></div>
+<p class="checked">Checked on 28 December 2026. How each source was read. Corrections on record.</p>
+```
+**06 Supply Alert & Forecast — the ticket.**
+```html
+<div class="ticket"><p class="ticket__what">EU butter, anonymous 82% block</p>
+  <dl><dt>price</dt><dd>…</dd><dt>window</dt><dd>…</dd><dt>do</dt><dd>…</dd><dt>keeps</dt><dd>…</dd></dl>
+  <p class="ticket__date">Figures as of 25 August 2026. Source: …</p></div>
+```
+**07 Career & Industry — the ledger.** Three columns: the post, the money exactly as the source prints it, the source.
+```html
+<table class="ledger"><thead><tr><th>Post, yacht</th><th>Base per month</th><th>Source</th></tr></thead>
+  <tbody><tr><td>Sole chef, under 30 m</td><td>€4,500–6,000</td><td>Guide, 2026</td></tr></tbody></table>
+```
+**08 Galley Operations — the ticks.** A line that opens a new place or moment is a `ticks__stage`.
+```html
+<ul class="ticks"><li class="ticks__stage"><span class="ticks__when">At the tailgate</span> Probe every chilled crate before it moves.</li><li>Write the reading on the cardboard.</li></ul>
+```
+**09 Port Call — the chart**, above the map (`div.pcv-map-wrap` > `#pcv-map` + `#pcv-legend`).
+```html
+<table class="chart"><thead><tr><th>For</th><th>Where</th><th>When</th><th>Note</th></tr></thead>
+  <tbody><tr><td>fish</td><td>Venue, street</td><td>Mon–Sat 07:00–15:00</td><td>The one thing to know.</td></tr></tbody></table>
+```
+**10 Equipment Review — the verdict and what was tested.** BUY and SKIP only. Every `tested` cell after the first repeats its column heading in `data-h`, which is what a phone shows.
+```html
+<div class="verdict"><p><span class="stamp">BUY</span> Type, make and model, for what: the measured reason.</p>
+  <p><span class="stamp stamp--skip">SKIP</span> Type, make and model: the reason.</p></div>
+<table class="tested"><thead><tr><th>Board</th><th>Price</th><th>Lets go at</th></tr></thead>
+  <tbody><tr><td>Synthetic rubber</td><td data-h="Price">$140</td><td data-h="Lets go at">not before 45°</td></tr></tbody></table>
+```
+**11 Weekly Brief — the log.** Three to five entries.
+```html
+<dl class="log"><dt>Vacuum-packed raw fish</dt><dd>What the source says, with its name, date and figure. What to do.</dd></dl>
+```
+**12 Essay — one sentence set apart.** Once per piece, in the essay's own words.
+```html
+<p class="pull">The sentence the argument turns on.</p>
+```
+**Shared.** What changes on a yacht, in one fixed place (the tag may read "In port."), and the slot only Arnaud fills.
+```html
+<p class="onboard"><span class="onboard__tag">On board.</span> One or two sentences.</p>
+<p class="hand">His words only.</p>
+```
+**Page rhythm.** The file also sets the paragraph spacing, the heading margins, and a smaller masthead and
+header on phones, for the pages that link it. It is a proposal for the whole site: moving it into
+`style.css` changes every article, and waits for the founder.
+
+**What a rebuilt template no longer writes** (the CSS stays in `style.css` for the older pages):
+`article-toc`, `p.kicker`, `divider`, `note--key`, `note--science`, `note--warning`, `note--quote`, `glance`,
+`id-card`, `citation-card`, `pair-cards`, `tiles`, `fold--specimen`, `heritage-timeline`, `signal-board`,
+`forecast-scorecard`, `payslip`, `tw-*`, `galley-plan`, `verdict-chip`, `cook-this-port`, the `tq-*` rail,
+scale and break rows (the `tq-explainer` figure stays), and the Port Call cards by time (`#pcv-berths`,
+`#pcv-list-*`). The Recipe Blueprint (05) is untouched: `rcp-*` and the galley card stay locked.
+
 ---
 
 ## Rules of use (the lock)
@@ -391,8 +472,9 @@ The founder's redesign brief for Technique: *"a cooler design… smart and conci
 2. **One idea per block; SIGNAL only.** No stacked boxes; short stays short. Build the scannable spine (boxes +
    bold lead-ins + h2s alone tell the whole story); ≤~150 words of prose before a visual beat re-grabs the eye.
 3. **Vary the devices piece to piece** — predictable = invisible. Rotate which blocks you use.
-   The one fixed exception: **`.sous` opens every article** and the closing takeaway box is retired
-   everywhere (founder rule 2026-09-05). Answer first, argue after.
+   The fixed points: **`.sous` opens Technique, Study Decoded and Equipment Review** (founder ruling
+   2026-09-08) and the closing takeaway box is retired everywhere (founder rule 2026-09-05). Answer
+   first, argue after.
 4. **Evidence:** primary peer-reviewed source + visible grade in a `citation-card`; never reference books alone.
    Dual grade where it applies (absorption · clinical).
 5. **Match the latest `style.css`** — if a class here ever changes live, the live stylesheet wins; re-capture and
@@ -404,6 +486,9 @@ The founder's redesign brief for Technique: *"a cooler design… smart and conci
    matters; the stylesheet now lays a paper veil over every light inline fill (`#a..`–`#f..`) in light mode and
    retints it to a dark panel in dark mode, so it can never glare on a phone. Don't fight this with inline
    `!important`, and don't add hex-by-hex overrides to the CSS — the rule is structural and covers all colours.
+8. **On a rebuilt template (2026-12-28) rules 2 and 3 read differently.** One signature device, one box
+   at most, no paragraph over 130 words, and the device does not rotate: it is what makes the template
+   itself. See *The notebook set*.
 
 *Reference draft using the full set: `_drafts/draft-the-pairing-does-the-healing.html`.*
 
@@ -436,6 +521,8 @@ curl -fsSL https://www.littoralicious.com/assets/css/style.css -o /tmp/litt-live
 # 2. list every locked component class still present (should match this doc)
 grep -oE '\.(summary-box|article-toc|term-pop|pair-card|fold|note|glance|id-card|citation-card|divider|register-ladder|heritage-timeline|cook-this-port|data-table|term|highlight|kicker|galley-plan|science-box|article-toc|article-sources|signal-board|signal-ledger|forecast-scorecard|tw-case-grid|tw-hub-grid|tw-band-ladder|rcp-[a-z]+)[a-z0-9_-]*(__[a-z-]+)?(--[a-z-]+)?' /tmp/litt-live.css | sort -u
 # (Port Call classes live in assets/css/port-call-content.css — check that file, not style.css)
+# (the notebook set lives in assets/css/notebook.css: specimen-tag, steps, chronicle, legend, slip, ticket,
+#  ledger, ticks, chart, verdict, stamp, tested, log, pull, onboard, hand, checked)
 
 # 3. confirm the auto-labels haven't changed
 grep -A1 -E '\.note--(key|science|action|warning)::before' /tmp/litt-live.css | grep content:

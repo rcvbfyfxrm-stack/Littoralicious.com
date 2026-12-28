@@ -19,6 +19,7 @@
     <meta name="twitter:image" content="https://www.littoralicious.com/assets/logo/og-image.png">
     <link rel="alternate" type="application/rss+xml" title="Littoralicious" href="https://www.littoralicious.com/feed.xml">
     <link rel="stylesheet" href="../assets/css/style.css?v=2bd0e0b4">
+    <link rel="stylesheet" href="../assets/css/notebook.css?v=26e72396">
     <link rel="icon" type="image/svg+xml" href="../assets/logo/favicon.svg">
     <script type="application/ld+json">
 {
@@ -82,45 +83,6 @@
 
                 <!-- BODY:BEGIN — Template 10, EQUIPMENT REVIEW. Rebuilt 2026-09-07 on the restructured spine: the answer, then the engineering. Cut from 2,872 words to the template's 4–6 min. Nothing sourced was dropped; the elaboration was. -->
 <!-- PROOF CSS, 28 Dec 2026: the new Equipment Review shape, kept inside this one draft so that no other page changes. On approval these rules move to the site stylesheet as new classes and this block is deleted. -->
-<style>
-/* The verdict: one stamped line per board, then what was measured */
-.verdict { margin: var(--space-8) 0 var(--space-6); border-top: 2px solid var(--color-ink); }
-.verdict p { position: relative; margin: 0; padding: 0.75rem 0 0.75rem 4.6rem; border-bottom: 1px solid var(--color-border); }
-.stamp { position: absolute; left: 0; top: 0.78rem; transform: rotate(-4deg); padding: 0.05rem 0.45rem; border: 2px solid var(--color-sea); font-family: var(--font-mono); font-size: 0.8125rem; font-weight: 700; letter-spacing: 0.06em; color: var(--color-sea); }
-.stamp--skip { border-color: var(--note-warning-border); color: var(--note-warning-border); }
-.tested { width: 100%; border-collapse: collapse; margin: var(--space-6) 0 var(--space-8); font-size: 0.875rem; }
-.tested th { padding: 0.5rem 0.8rem 0.5rem 0; border-bottom: 1px solid var(--color-ink); text-align: left; font-family: var(--font-mono); font-size: 0.75rem; font-weight: 400; color: var(--color-muted); }
-.tested td { padding: 0.55rem 0.8rem 0.55rem 0; border-bottom: 1px solid var(--color-border); vertical-align: top; }
-.tested td:not(:first-child) { font-family: var(--font-mono); font-size: 0.8125rem; }
-@media (max-width: 700px) {
-  .tested, .tested tbody, .tested tr, .tested td { display: block; }
-  .tested thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
-  .tested tr { padding: 0.7rem 0; border-bottom: 1px solid var(--color-border); }
-  .tested td { padding: 0; border: 0; }
-  .tested td:first-child { margin-bottom: 0.3rem; font-weight: 600; }
-  .tested td:not(:first-child) { display: grid; grid-template-columns: 9.5rem minmax(0, 1fr); column-gap: 0.5rem; }
-  .tested td:not(:first-child)::before { content: attr(data-h); color: var(--color-muted); }
-}
-/* On board: the one fixed place for what changes on a yacht */
-.onboard { margin: var(--space-6) 0; padding-left: var(--space-4); border-left: 3px double var(--color-sea); }
-.onboard__tag { font-family: var(--font-serif); font-style: italic; color: var(--color-sea); margin-right: 0.35em; }
-/* Proposal for every article, shown on this draft only: room between paragraphs, and a header that leaves the first phone screen to the article */
-.article__content > p { margin: 0 0 1em; }
-.article__content > h2 { margin: 1.9em 0 0.55em; }
-.article__content > ul:not([class]), .article__content > ol:not([class]) { margin: 0 0 1em; padding-left: 1.25rem; }
-.article__content > ul:not([class]) > li, .article__content > ol:not([class]) > li { margin-bottom: 0.35em; }
-@media (max-width: 600px) {
-  .masthead { padding: 0.7rem 0 0.6rem; }
-  .masthead__logo { font-size: 1.15rem; letter-spacing: 0.08em; }
-  .masthead__logo img { height: 26px !important; display: inline-block !important; vertical-align: -5px; margin: 0 0.45rem 0 0 !important; }
-  .masthead__tagline { display: none; }
-  .article__header { padding: 1.4rem var(--space-4) 1rem; margin-bottom: 1.25rem; }
-  .article__title { font-size: 1.85rem; margin-bottom: 0.7rem; }
-  .article__lede { font-size: 1.05rem; margin-bottom: 0.4rem; }
-  .article__content.container { padding-top: 0.25rem !important; }
-  .article__content > h2 { font-size: 1.6rem; line-height: 1.2; }
-}
-</style>
 
 <div class="sous">
     <p>Run a fingernail across every board on Sunday and bin whatever catches. The scar is the hazard, whatever the board is made of.</p>

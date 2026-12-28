@@ -2,6 +2,7 @@
 <html lang="en" data-theme="light">
 <head>
 {{HEAD}}
+    <link rel="stylesheet" href="../assets/css/notebook.css">
 </head>
 <body>
 
@@ -38,70 +39,48 @@
 
             <div class="article__content container" style="max-width: 78ch; margin: 0 auto; padding: var(--space-8) var(--space-4);">
 
-                <!-- BODY:BEGIN — Template 08, GALLEY OPERATIONS (file tight-ship): one galley problem, solved. RESTRUCTURED 2026-09-05 (founder: "should be more like a straight read about a technique — context, how to solve it and why it works. Not a long article. Something like how to clean dishes faster, how to not make your oven tray dirty with all the foil and baking papers, those kind of things"). SPINE, and it is short: the sous-chef line → The Problem (the context, in numbers) → The Fix (the procedure, in order) → Why It Works (the mechanism) → What It Costs (the honest trade and where it fails) → Sources, folded. IDENTITY (META-PROMPT grid): OPENING REGISTER = the fix, spoken — the procedure in one imperative line · SIGNATURE = the numbered fix a chef runs tonight, timed, plus the Station Map (.galley-plan) ONLY where the problem is genuinely spatial · PRO-HOOK = the mechanism with its number, and the honest count from real service · FORBIDDEN = a whole-galley system essay; a seven-section protocol; a Setup Checklist; a Proof-It-Scales section; anything that cannot be done tonight. LENGTH: 3-5 min, about 600-900 words. SCOPE: ONE problem per piece. "How the galley runs" is not a subject; "how to stop scrubbing oven trays" is. If the piece needs more than one fix, it is two pieces. WHAT WAS CUT 2026-09-05 and must not creep back: the multi-component sections, the daily-habit section, Proof It Scales, the Setup Checklist, the closing one-thing. -->
+                <!-- READER RULES (founder, 2026-08-26): every rare word carries a click definition, span.term with data-def; concision is law. No contents list: the template's own device opens the page. -->
+<!-- BODY:BEGIN — Template 08, GALLEY OPERATIONS (file tight-ship), rebuilt 2026-12-28 (founder: "more unique, more direct, less long, more clear… the bible of yacht chefs… keeping kind of notebook feeling"). ONE job in the galley, set out as the list a chef works down, then why it runs in that order. "How to receive a week of provisions", never "how the galley runs". Reference build: articles/provisioning-day.html. SPINE: the job and its result, in numbers · the ticks · why this order · where it breaks and what it costs · the numbers that run it · the one box · sources, folded. BUDGET: 1,000 words of prose at most; the ticks count. IDENTITY: OPENING = the job in numbers, then the list · SIGNATURE = the ticks: a list with a box to tick, grouped by where you stand · PRO-HOOK = the rulebook number behind a habit everyone half-knows, with the rule named · FORBIDDEN = a sous-chef line (it belongs to templates 02, 04 and 10); more than one job; a tick that cannot be done today; a count from a service nobody counted (say plainly when the publication has no count of its own); a station map unless the job is about space; a protocol in seven sections. -->
+<!-- AUTHENTIC, AND NOT AI (founder, 2026-12-28: "make all authentic and doest read AI"). True only: every name, number, date and quote comes from a source read today, or from Arnaud. Never write "I", "we tested" or "tested at sea" for him. Plain sentences. At most two dashes in the whole piece. No list of three for rhythm. No turn of the kind "it is not this, it is that", and no paired slogan. A heading says something about its section; it never names the slot ("Ten minutes of hard boil bind the oil into the broth", never "The Mechanism"). No line under a heading, no numbers between sections, no contents list, no pull-quote box, no closing takeaway. The title is one plain statement a chef could repeat, with no colon, question or exclamation mark. A fact that needs a source names it in the sentence or takes a numbered marker; never an author and year in brackets. Say each thing once. SHORT IS THE RULE: the budget above is a ceiling. A longer piece is written only on a special topic Arnaud has named. -->
 
-<h2 id="problem">The Problem</h2>
-<p class="kicker">[the cost of doing it the usual way, in minutes or in ruined kit]</p>
+<p>[The job, its size in numbers, and what is true at the end of it when it went well.]</p>
 
-<p>[The context in two or three sentences: what the job is, how it is normally done, and exactly what that costs &mdash; the minutes per service, the litres of water, the trays written off in a season, the burn that will not come off. Put the number in <mark>a mark</mark>. Be concrete: a chef recognises their own galley in this paragraph or they stop reading.]</p>
+<!-- THE TICKS. The signature. Eight to fourteen lines, in the order of work. A line that opens a new place or moment carries class="ticks__stage" and names it in span.ticks__when. Each line is one action with its number. -->
+<ul class="ticks">
+    <li class="ticks__stage"><span class="ticks__when">[Where you stand, or when]</span> [The action, with its number.]</li>
+    <li>[The action.]</li>
+    <li class="ticks__stage"><span class="ticks__when">[The next place]</span> [The action.]</li>
+    <li>[The action.]</li>
+</ul>
 
-<p>[One line naming why the obvious fix does not work &mdash; the thing everybody already tries, and where it fails. This is what earns the next section.]</p>
+<h2>[Why the work runs in this order, as a statement]</h2>
+<p>[The rule and its number, named to the rulebook that prints it, with the one phrase to remember <mark>marked</mark>.]</p>
+<p>[What the rule means for the first step, and why the obvious order fails.]</p>
 
-<h2 id="fix">The Fix</h2>
-<p class="kicker">[the procedure in one line &mdash; what changes, and how long it takes]</p>
+<h2>[Where it breaks, as a statement]</h2>
+<p>[What it costs in minutes and kit. If the publication has no count from a real service, say so in one sentence.]</p>
+<p>[The moment the procedure comes under pressure, and the smallest version of it that still holds.]</p>
 
-<p>[One line framing the procedure before the steps, so the list does not sit straight under the heading.]</p>
-
-<ol>
-    <li><strong>[The step, as an instruction.]</strong> [The detail that makes it work &mdash; the temperature, the side, the order, the timing. Never "prepare the tray"; always "cold tray, one sheet, dull side up".]</li>
-    <li><strong>[Step two.]</strong> [Its detail.]</li>
-    <li><strong>[Step three.]</strong> [Its detail.]</li>
-    <li><strong>[Step four, if it genuinely needs one.]</strong> [Its detail. Four steps is usually the ceiling: past that it is a protocol, not a fix.]</li>
-</ol>
-
-<!-- OPTIONAL — THE STATION MAP. Locked .galley-plan wrapper around one data-table, and Tight Ship's only signature object. Use it ONLY when the problem is genuinely spatial — who stands where, what lives on which shelf, the run order across a bench. For a problem about a technique or a material (foil, water temperature, detergent, stacking) it is decoration: DELETE the whole block. Never wrap a non-operational table in it.
-<div class="galley-plan">
-    <p class="galley-plan__title">STATION MAP — [galley zone, e.g. MAIN GALLEY, 6.2 m²]</p>
-    <table class="data-table">
-        <thead><tr><th>Zone</th><th>What lives here</th><th>Why here</th></tr></thead>
-        <tbody>
-            <tr><td>[Zone]</td><td>[contents]</td><td>[the reason, in one line]</td></tr>
-        </tbody>
-    </table>
+<h2>[The numbers that run it, as a statement]</h2>
+<p>[Each number, the rulebook it comes from, and what to do at the limit. Where two rulebooks differ, give both and say which is stricter.]</p>
+<!-- THE ONE BOX. The habit that keeps the job honest the next morning. Its label names the habit. -->
+<div class="note note--action" data-label="[The habit, named]">
+    <p>[What to do, when, and what to write down.]</p>
 </div>
+
+<!-- IN ARNAUD'S HAND. Optional. A note from his own galley, in his own words, dictated or typed by him. A drafting or rewriting routine NEVER fills this slot and never invents it: leave it out.
+<p class="hand">[His words only.]</p>
 -->
-
-<h2 id="why">Why It Works</h2>
-<p class="kicker">[the mechanism, in one line &mdash; the reason this is not just a preference]</p>
-
-<div class="note note--science">
-    <p>[The mechanism where it bites: the physics or chemistry with its number and its named source &mdash; the surface temperature at which sugars fuse to steel, the surfactant that stops working below a stated &deg;C, the <span class="term" data-def="[one or two plain lines, exactly the sense of the word]">term</span> that explains it. One paragraph. This is what separates a Littoralicious fix from a forum tip.]</p>
-</div>
-
-<p>[One line on the tradition or the trade practice this confirms or overturns &mdash; the thing every chef was taught, and whether the mechanism backs it. Warmth belongs here, not in a box.]</p>
-
-<h2 id="cost">What It Costs</h2>
-<p class="kicker">[the honest trade, and the case where you should not do this]</p>
-
-<p>[The trade, stated plainly: the consumable it burns, the extra thirty seconds at setup, the dish it is wrong for. Then the honest count from real service &mdash; "held on 14 of 16 charter days", never a clean claim you cannot support.]</p>
-
-<div class="note note--warning">
-    <p>[The failure mode: the condition under which this fix makes things worse, and the tell that you have hit it.]</p>
-</div>
-
-<p><strong>Tested at sea.</strong></p>
-
-<!-- SOURCES, FOLDED (founder rule 2026-09-05). Keep the inner div.article-sources markup exactly as it is: the linter exempts that block by matching this opening tag, and nesting another div inside it would break the exemption. -->
+<!-- SOURCES, FOLDED. One paragraph per source, in the order the piece uses them, numbered when the piece carries markers. Say what was read and when. Keep the inner div.article-sources exactly as it is: the linter exempts that block by this opening tag. -->
 <details class="fold fold--sources">
     <summary><span class="fold__title">Sources</span><span class="fold__chev"></span></summary>
     <div class="fold__body">
         <div class="article-sources">
             <strong>Sources</strong>
-            <p>[The named standard, manufacturer specification, food-safety authority or peer-reviewed paper behind the mechanism &mdash; plus the documented service count behind any figure from our own galley. No "studies show" without a name.]</p>
+            <p>[Author or body. &ldquo;Title.&rdquo; <em>Publication</em>, date. DOI or page. What was read, and when.]</p>
         </div>
     </div>
 </details>
-
 <!-- BODY:END -->
 
                 <!-- Article Engagement -->

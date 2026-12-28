@@ -2,6 +2,7 @@
 <html lang="en" data-theme="light">
 <head>
 {{HEAD}}
+    <link rel="stylesheet" href="../assets/css/notebook.css">
 </head>
 <body>
 
@@ -38,90 +39,62 @@
 
             <div class="article__content container" style="max-width: 78ch; margin: 0 auto; padding: var(--space-8) var(--space-4);">
 
-                <!-- READER RULES (founder, 2026-08-26): every rare word carries a click definition — <span class="term" data-def="…">; tales sit inline or behind the word (data-kind="story"); concision is law. No sum-up on this short template: its own device opens it. -->
-<!-- READER RULES (founder, 2026-08-26): every rare word carries a click definition — <span class="term" data-def="…">; tales sit inline or behind the word (data-kind="story"); concision is law. No sum-up on this short template: its own device opens it. -->
-<!-- BODY:BEGIN — Template 04, STUDY DECODED (file the-evidence): one paper, one galley move. RESTRUCTURED 2026-09-05 (founder: "don't put (Salazar et al. 2020, PLOS ONE) inline — add the source at the end, folded, and put a number after the fact that you can click to check the claim against the source"). SPINE: the sous-chef line → The Claim (prose) → The Paper (Citation Card) → The Mechanism → What Cooks Already Knew → Galley Implications → What This Does NOT Mean → Limitations + the best evidence against → Sources, folded. IDENTITY (META-PROMPT grid): OPENING REGISTER = the finding as a sentence a chef says out loud tonight · SIGNATURE = the Citation Card with its grade chip; this is the only template that opens on one decoded paper · PRO-HOOK = What Cooks Already Knew + honest limitations including The Best Evidence Against · FORBIDDEN = multi-study essays; running past 2 min; any stacked box; a parenthetical citation in the body prose. LENGTH: 1-2 min. MANDATORY food-facing beats: Evidence Grade, Who Paid where it matters, What Cooks Already Knew. Every claim traceable to a PRIMARY peer-reviewed paper — never a reference book. British cooking spelling. -->
+                <!-- READER RULES (founder, 2026-08-26): every rare word carries a click definition, span.term with data-def; concision is law. No sum-up on this short template: its own device opens it. -->
+<!-- BODY:BEGIN — Template 04, STUDY DECODED, rebuilt 2026-12-28 (founder: "more unique, more direct, less long… the bible of yacht chefs… authentic, and it must not read as AI"). ONE paper, read for what it shows and for what it cannot show. SPINE: the sous-chef line · the library slip · three headings that name the subject (what was done and found · what it does not prove, with the trials in people · what a chef does with it) · the checked line · sources, folded. BUDGET: 450 words of prose; the slip, the click definitions and the sources are extra. IDENTITY: OPENING = what the evidence lets a chef say or stop saying · SIGNATURE = the library slip, the only typed catalogue card in the publication · PRO-HOOK = the row "not tested" and the best evidence in people · FORBIDDEN = a schedule, a dose or a number the paper did not test; a figure you computed and the paper does not print; a health claim the evidence cannot carry; a fourth heading; any box other than The move; a line under a heading; a citation in brackets inside the prose; a second paper decoded. -->
 
-<!-- HOW CITATIONS WORK HERE (founder rule 2026-09-05) — the prose never carries a parenthetical. A fact that needs a source gets a numbered marker straight after it; the reader clicks the number and the source opens in place, so they can check the claim without leaving the sentence. The numeral is drawn by a CSS counter, so re-ordering the prose never renumbers anything by hand. The element is EMPTY; data-word names the source in the popover's heading; data-def carries the full citation and, where it exists, the specific figure the paper supplies. data-def is plain text — no markup, and a DOI in it is not clickable, which is why the full copyable citation still sits in the folded Sources block at the foot. Markup, copied exactly:
-     <sup class="ref" data-kind="source" data-word="Salazar et al. 2020" data-def="Salazar, J.K. et al. Listeria monocytogenes growth kinetics in refrigerated ready-to-eat dips and dip components. PLOS ONE 15(6):e0235472, 2020. DOI 10.1371/journal.pone.0235472 — Table 1: guacamole = mashed avocado 71%, diced tomato 10%, diced onion 8%, lemon juice 5%, jalapeno 3.5%, cilantro 1.5%, salt 1%; pH 4.82 against 6.82 for plain avocado."></sup>
--->
+<!-- AUTHENTIC, AND NOT AI (founder, 2026-12-28). True only: every name, count and quote comes from a source read today, or from Arnaud. Never write "I", "we tested" or "tested at sea" for him. Plain sentences. At most two dashes in the whole piece. No list of three for rhythm. No turn of the kind "it is not this, it is that", and no paired slogan of the kind "keep this, change that". A heading names the subject of its section, never the slot ("Four sourdoughs, five days at 30 °C", never "The Mechanism"). The title is one plain statement of what was found, no colon. If the paper says a thing got smaller, say whether it reports less of it. Verbs follow the paper: if it shows a size fell and does not show cutting, write "got smaller", never "is cut". What a paper mentions in its introduction is not what it tested: write "tested nothing about", never "says nothing about". Describe the people in a trial as they were recruited, and each funder as the paper does, by name, never softer. -->
 
-<!-- SAY TO YOUR SOUS CHEF (founder rule 2026-09-05) — THE FIRST BLOCK ON THE PAGE. The finding turned into one sentence a chef says out loud, at the pass, tonight: imperative and usable, not a bare statistic. Everything below is the science behind it. This block REPLACED the closing "Say it at the pass" box — the piece no longer ends on a repeat. -->
+<!-- SAY TO YOUR SOUS CHEF. First on the page. What the evidence lets a chef say, or stop saying, tonight. Every word of it must stand on a source cited lower down: no taste, texture or benefit that no source tested. Never restated lower down. -->
 <div class="sous">
-    <p>[The finding, said out loud &mdash; the move it earns, in the imperative. "Lime the guacamole, press the film flat to the surface, hold it at 4 &deg;C, and make it for this service, not the next."]</p>
+    <p>[One or two sentences, in the imperative.]</p>
 </div>
 
-<h2>The Claim</h2>
-<p class="kicker">The finding, in one line you can act on tonight.</p>
-<p>[Two or three sentences of prose stating the finding plainly: what the study found, <mark>what it changes for a working cook</mark>, and why it is worth two minutes of their watch. Attach a numbered marker to the load-bearing figure<sup class="ref" data-kind="source" data-word="[Author et al. YEAR]" data-def="[Full citation: Author(s). Title. Journal vol(issue):pages, year. DOI 10.0000/xxxxx — and the specific figure this paper supplies.]"></sup> rather than a parenthetical. No hype, no banned words.]</p>
-<!-- WRITER: prose only here — no boxes, no notes, and never a card as the first thing after an h2. -->
-
-<h2>The Paper</h2>
-<p class="kicker">One named study &mdash; graded, so you know how much weight it holds.</p>
-<p>[One sentence introducing the study: who ran it, and the question they set out to answer.]</p>
-
-<!-- SIGNATURE BLOCK — The Citation Card. The unmistakable "one study, decoded" object that owns this template. MANDATORY: stand on ONE primary, peer-reviewed paper. A reference book (McGee, Modernist Cuisine) may support but NEVER replaces it. The grade chip tells the reader the weight before they reach the mechanism. -->
-<div class="citation-card">
-    <span class="citation-card__eyebrow">The study</span>
-    <p style="margin: 0 0 var(--space-2);"><strong>Author(s)</strong> (Year). Title of the paper. <span class="citation-card__journal">Journal Name</span>. <span class="citation-card__doi">DOI: 10.0000/xxxxx</span></p>
-    <span class="citation-card__grade">Design &middot; n = 00 &middot; Strength: strong / moderate / observational / in&nbsp;vitro</span>
+<!-- THE LIBRARY SLIP. The signature of this template: the paper typed like a catalogue card. The rows a chef needs come first. "tested" is in kitchen words and names the exact material (an experimental flour is not shop flour). "not tested" is MANDATORY and is where most overreach dies: name what the reader will assume was tested and was not (a dish, a commercial product, people). "paid by" names the funders as the paper names them; say what a funder is when its name does not. The stamp is the evidence in two words: BENCH ONLY · ANIMALS ONLY · ONE SMALL TRIAL · TRIALS AGREE. The first line gives the Evidence Grade (A, B or C; in vitro and animal work is always C) and says in plain words what it means. -->
+<div class="slip">
+    <span class="slip__stamp">[BENCH ONLY]</span>
+    <p class="slip__mark">Grade [A / B / C]: [what that means here, e.g. laboratory only, no people]</p>
+    <dl>
+        <dt>tested</dt><dd>[What went into the experiment: the food, the amounts, the temperature, the time, how many people if any]</dd>
+        <dt>not tested</dt><dd>[What a reader will assume and the paper did not do]</dd>
+        <dt>paid by</dt><dd>[Funders, and what they are]</dd>
+        <dt>paper</dt><dd>&ldquo;[The exact title]&rdquo;, <em>[Journal]</em> [volume:pages, year]</dd>
+        <dt>by</dt><dd>[Family names, and where they work]</dd>
+    </dl>
 </div>
-<p>[One sentence on what the study actually measured, and how &mdash; including, where it matters, exactly what was in the thing they measured. A dish named in a paper is often not the dish a cook means by that name; if it diverges, say so here rather than letting the reader assume.]</p>
 
-<!-- OPTIONAL "Who Paid" note — include ONLY when funding is industry-linked or otherwise non-trivial enough to colour the claim; otherwise fold a half-line ("independently funded") into the sentence above and DELETE this:
-<div class="note note--science" data-label="Who Paid"><p>Funder &middot; declared conflict &middot; whether it colours the claim.</p></div>
+<h2>[What was done, named by its subject and its numbers]</h2>
+<p>[What they did and what they found, with the figures as the paper prints them and their units. One <mark>marked phrase</mark> for the number to remember, then the source marker, once per source<sup class="ref" data-kind="source" data-word="[Author et al. YEAR]" data-def="[Full citation and DOI, the version read, and the exact figures the paper supplies.]"></sup>. Define a rare word or unit where it first appears, with one everyday comparison if there is a true one: <span class="term" data-def="[one or two plain lines]">the word</span>.]</p>
+<p>[One true human detail from the paper, if it has one: whose kitchen, whose bread, whose hands. Leave this paragraph out when the paper has none.]</p>
+<p>[Why it happens, only as far as a source goes. Give the paper's own explanation first, in its own strength: a suggestion stays a suggestion. If another source proposes something else, name it<sup class="ref" data-kind="source" data-word="[Author et al. YEAR]" data-def="[Full citation and how much of it was read.]"></sup>.]</p>
+
+<h2>[What it does not prove: the result in people, stated plainly]</h2>
+<p>[The limits of this paper in two sentences: what it measured, what broke its own trend.]</p>
+<p>[The trials that tested in people the claim a reader will want to make. Each one: where, how many, who they were, what they ate or did, for how long, what was found, with its marker<sup class="ref" data-kind="source" data-word="[Author et al. YEAR]" data-def="[Full citation, design, n, the key figures, who paid.]"></sup>. A result that leans the other way is reported with the same care. If no trial in people was found, say so and say where you looked.]</p>
+<p>[Who paid for those trials and how big they were, when it matters.]</p>
+
+<h2>[What a chef does with it, as a plain statement]</h2>
+<!-- The move is the only box. If the paper changes nothing in the method, say exactly that: "Keep your method" is a finding. Never give a time, a temperature or a dose the paper did not test. -->
+<div class="note note--action" data-label="The move">
+    <p>[What to do, or what to stop saying. Numbers only if the paper tested them.]</p>
+</div>
+<!-- ON BOARD. The one place for what changes on a yacht: the preference sheet, the pass, the store, the passage. It closes the page. Use it ONLY when something true follows from the evidence above; otherwise delete the line.
+<p class="onboard"><span class="onboard__tag">On board.</span> [One or two sentences.]</p>
 -->
 
-<h2>The Mechanism</h2>
-<p class="kicker">The molecule, the &deg;C, the reaction &mdash; why the result holds.</p>
-<p>[One line naming the compound, temperature or reaction that explains the result. Define one jargon word with <span class="term" data-def="[one or two plain lines]">a click definition</span> so the reader never leaves the page. Two or three sentences, no more.]</p>
-<div class="note note--science"><p>[The reaction itself, in plain language &mdash; where it bites, with its figure and marker<sup class="ref" data-kind="source" data-word="[Author et al. YEAR]" data-def="[Full citation and the figure it supplies.]"></sup>.]</p></div>
-
-<!-- OPTIONAL — THE SMART EXPLAINER (founder rule 2026-08-24: techniques AND science get an animated explainer — "not always, but when it speaks"). When THIS mechanism has a visible process worth seeing — a set point, a phase change, an emulsion forming, a diffusion front — carry an interactive explainer here: lit real-time 3D (three.js via CDN importmap), self-explanatory from a paused frame, a Play button and never autoplay, motion lock applies. Reference build: _pencil-art/interactive/egg-explainer.html; full rule in templates/the-method-technique.html and META-PROMPT. If nothing visibly moves, SKIP — never decorate. -->
-
-<p>[One short bridge line carrying the reader from the mechanism to the technique their kitchen already trusts.]</p>
-
-<div class="note note--key" data-label="What Cooks Already Knew"><p>[The traditional practice this paper now explains &mdash; the move used for generations that the data has only just caught up to. Name the dish, region or lineage. MANDATORY in this food-facing template: the study says WHY; the cook already knew WHAT.]</p></div>
-
-<p>[One line of prose carrying the reader from the tradition into the galley.]</p>
-
-<div class="note note--quote"><p>[One striking line that re-hooks the eye &mdash; the finding as a sentence a chef repeats at the pass.]</p></div>
-
-<h2>Galley Implications</h2>
-<p class="kicker">The science, turned into one move you make in a 4 m&sup2; galley.</p>
-<p>[One line on the call this finding settles, then the concrete move it earns.]</p>
-<div class="note note--action" data-label="How To Use It">
-    <p>[Direct, specific instruction: what to do with this finding in a 4 m&sup2; galley, on charter, under real constraints. Numbers, temperatures, timings.]</p>
-</div>
-
-<!-- OPTIONAL "At Sea" note — include ONLY if the charter-specific consequence earns a scan (holding temp, swell, a substitute sourced in port; one number where you have one). Write a half-line of prose first so it never stacks:
-<div class="note" data-label="At Sea"><p>How the finding changes under real charter constraints — one line, with a number.</p></div>
+<!-- IN ARNAUD'S HAND. Optional. A note from his own galley, in his own words, dictated or typed by him. A drafting or rewriting routine NEVER fills this slot and never invents it: leave it out.
+<p class="hand">[His words only.]</p>
 -->
 
-<h2>What This Does NOT Mean</h2>
-<p class="kicker">The overreach to refuse before it costs you a service.</p>
-<p>[Name the overreach the data does not support, then the failure mode it tempts.]</p>
-<div class="note note--warning" data-label="Important Distinction">
-    <p>[The claim the data does NOT support &mdash; and the failure mode it tempts: push this past its tested range and here is what breaks. One box, not two.]</p>
-</div>
+<!-- THE CHECKED LINE. MANDATORY. The date the sources were read, how each one was read (full text, preprint, abstract), what was not read, and whether a correction or retraction is on record. -->
+<p class="checked">Checked on [day month year]. [How each source was read, and what was not read]. [Crossref records no correction or retraction / the correction, named].</p>
 
-<h2>Limitations</h2>
-<p class="kicker">Exactly how far the evidence reaches &mdash; and no further.</p>
-<p>[One or two lines on what the study cannot tell you: sample, scope, paywall, brand or age variance, raw against cooked &mdash; and whether the thing measured was really the thing a cook means. Be candid: "worked 14 of 16 trials" honesty.]</p>
-
-<!-- THE BEST EVIDENCE AGAINST — MANDATORY (founder call, 2026-08-24; canon test 7 made structural). One prose line, bold lead-in, no box: the null trial, failed replication, contradicting meta-analysis or retraction check against this finding, named with its year — or the honest "none found" plus WHERE you looked (Cochrane, Retraction Watch via Crossref, PubMed). The reader sees the whole scale, not one pan of it. -->
-<p><strong>The best evidence against:</strong> [the named null trial, failed replication or contradicting review, with its year and a marker &mdash; or "none found in [named databases]". One sentence.]</p>
-
-<p><em>Tested at sea.</em></p>
-
-<!-- SOURCES, FOLDED (founder rule 2026-09-05) — the full, copyable citations behind one click. Every numbered marker above has its entry here. Keep the inner div.article-sources markup exactly as it is: the linter exempts that block by matching this opening tag, and nesting another div inside it would break the exemption. -->
+<!-- SOURCES, FOLDED. One numbered paragraph per marker, in the order the markers appear. Keep the inner div.article-sources exactly as it is: the linter exempts that block by this opening tag. -->
 <details class="fold fold--sources">
     <summary><span class="fold__title">Sources</span><span class="fold__chev"></span></summary>
     <div class="fold__body">
         <div class="article-sources">
             <strong>Sources</strong>
-            <p>Author(s). &ldquo;Title.&rdquo; <em>Journal</em> vol(issue):pages, year. DOI 10.0000/xxxxx (design, n, or the specific figure the paper supplies).</p>
-            <!-- WRITER: lead with the PRIMARY peer-reviewed paper — academic-grade only; a reference book may support but never replace it. One paragraph per reference, numbered in the order the markers appear. No "studies show" without a name. -->
+            <p>1. Author(s). &ldquo;Title.&rdquo; <em>Journal</em> vol(issue):pages, year. DOI 10.0000/xxxxx. [Version read; funding as the paper states it.]</p>
         </div>
     </div>
 </details>

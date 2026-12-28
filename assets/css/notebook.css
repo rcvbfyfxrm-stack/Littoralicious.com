@@ -1,0 +1,163 @@
+/* ==========================================================================
+   notebook.css — the notebook set (added 2026-12-28)
+   The signature device of each rebuilt template, as NEW classes only.
+   Linked by the rebuilt templates and the articles made from them, AFTER
+   style.css. Nothing here restyles a class that style.css defines, except the
+   block marked "page rhythm", which applies only to pages that link this file.
+   Contracts: content/DESIGN-LOCK.md, "The notebook set".
+   ========================================================================== */
+
+/* --- shared ------------------------------------------------------------ */
+/* On board: the one fixed place for what changes on a yacht */
+.onboard { margin: var(--space-6) 0; padding-left: var(--space-4); border-left: 3px double var(--color-sea); }
+.onboard__tag { font-family: var(--font-serif); font-style: italic; color: var(--color-sea); margin-right: 0.35em; }
+.checked { margin-top: var(--space-8); font-family: var(--font-serif); font-style: italic; font-size: var(--text-sm); color: var(--color-muted); }
+/* In Arnaud's hand: his own words only, never written by a routine */
+.hand { margin: var(--space-6) 0; padding: 0.2rem 0 0.2rem var(--space-4); border-left: 1px solid var(--color-ink); font-family: var(--font-serif); font-style: italic; }
+
+/* --- page rhythm (pages that link this file only) ---------------------- */
+/* Proposal for every article, shown on this draft only: room between paragraphs, and a header that leaves the first phone screen to the article */
+.article__content > p { margin: 0 0 1em; }
+.article__content > h2 { margin: 1.9em 0 0.55em; }
+.article__content > ul:not([class]), .article__content > ol:not([class]) { margin: 0 0 1em; padding-left: 1.25rem; }
+.article__content > ul:not([class]) > li, .article__content > ol:not([class]) > li { margin-bottom: 0.35em; }
+@media (max-width: 600px) {
+  .masthead { padding: 0.7rem 0 0.6rem; }
+  .masthead__logo { font-size: 1.15rem; letter-spacing: 0.08em; }
+  .masthead__logo img { height: 26px !important; display: inline-block !important; vertical-align: -5px; margin: 0 0.45rem 0 0 !important; }
+  .masthead__tagline { display: none; }
+  .article__header { padding: 1.4rem var(--space-4) 1rem; margin-bottom: 1.25rem; }
+  .article__title { font-size: 1.85rem; margin-bottom: 0.7rem; }
+  .article__lede { font-size: 1.05rem; margin-bottom: 0.4rem; }
+  .article__content.container { padding-top: 0.25rem !important; }
+  .article__content > h2 { font-size: 1.6rem; line-height: 1.2; }
+}
+
+/* --- 01 Ingredient Profile --------------------------------------------- */
+/* The specimen label: the ingredient on one label, as on a herbarium sheet */
+.specimen-tag { display: grid; grid-template-columns: 5.5rem minmax(0, 1fr); gap: 0.4rem 1rem; max-width: 34rem; margin: var(--space-8) 0; padding: 1.15rem 1.35rem 1.25rem; border: 3px double var(--color-ink); font-family: var(--font-serif); font-size: 1rem; line-height: 1.4; }
+.specimen-tag dt { padding-top: 0.25em; font-family: var(--font-mono); font-size: 0.75rem; color: var(--color-muted); }
+.specimen-tag dd { margin: 0; }
+.specimen-tag dd:first-of-type { font-size: var(--text-lg); line-height: 1.15; }
+@media (max-width: 480px) { .specimen-tag { grid-template-columns: 4.6rem minmax(0, 1fr); gap: 0.4rem 0.75rem; padding: 1rem 1rem 1.1rem; } }
+
+/* --- 02 Technique ------------------------------------------------------ */
+/* The steps: the instruction in the page's hand, the reason as a note under it */
+.steps { list-style: none; counter-reset: step; margin: var(--space-8) 0; padding: 0; border-top: 2px solid var(--color-ink); }
+.steps > li { counter-increment: step; position: relative; margin: 0; padding: 1rem 0 1rem 2.75rem; border-bottom: 1px solid var(--color-border); }
+.steps > li::before { content: counter(step); position: absolute; left: 0.1rem; top: 0.8rem; font-family: var(--font-serif); font-size: 2rem; line-height: 1; color: var(--color-sea); }
+.steps > li > strong { display: block; margin-bottom: 0.3rem; font-family: var(--font-serif); font-weight: 400; font-size: var(--text-lg); line-height: 1.25; }
+.steps__why { display: block; margin-top: 0.5rem; padding-left: 0.8rem; border-left: 1px solid var(--color-sea); font-family: var(--font-serif); font-style: italic; font-size: 0.9375rem; color: var(--color-muted); }
+@media (max-width: 480px) { .steps > li { padding-left: 2.1rem; } .steps > li::before { font-size: 1.6rem; top: 0.95rem; } }
+
+/* --- 03 Heritage ------------------------------------------------------- */
+/* The chronicle: what the documents show, date by date */
+.chronicle { list-style: none; margin: var(--space-8) 0 var(--space-8) 0.3rem; padding: 0 0 0 1.25rem; border-left: 1px solid var(--color-ink); }
+.chronicle > li { position: relative; margin: 0 0 1rem; }
+.chronicle > li:last-child { margin-bottom: 0; }
+.chronicle > li::before { content: ""; position: absolute; left: calc(-1.25rem - 4.5px); top: 0.42rem; width: 8px; height: 8px; border: 1px solid var(--color-ink); border-radius: 50%; background: var(--color-paper); }
+.chronicle time { display: block; font-family: var(--font-mono); font-size: 0.8125rem; color: var(--color-sea); }
+/* The story everyone tells, struck through, then what replaces it */
+.legend__tag { margin-right: 0.3em; font-family: var(--font-serif); font-style: italic; font-size: var(--text-lg); line-height: 1.35; color: var(--color-sea); }
+.legend s { font-family: var(--font-serif); font-style: italic; font-size: var(--text-lg); line-height: 1.35; color: var(--color-muted); text-decoration-color: var(--note-warning-border); text-decoration-thickness: 1.5px; }
+.legend s::after { content: ""; display: block; height: 0.7rem; }
+
+/* --- 04 Study Decoded -------------------------------------------------- */
+/* The library slip: one paper, typed like a catalogue card */
+.slip { position: relative; max-width: 36rem; margin: var(--space-8) 0; padding: 1.35rem 1.5rem 1.4rem; background: var(--note-key); border: 1px solid var(--color-ink); font-family: var(--font-mono); font-size: 0.8125rem; line-height: 1.55; color: var(--color-ink); }
+.slip__mark { margin: 0 0 0.9rem; padding-bottom: 0.6rem; border-bottom: 1px solid var(--color-sea); color: var(--color-sea); }
+.slip dl { display: grid; grid-template-columns: 6.25rem minmax(0, 1fr); gap: 0.4rem 1rem; margin: 0; }
+.slip dt { color: var(--color-muted); }
+.slip dd { margin: 0; overflow-wrap: anywhere; }
+.slip__stamp { position: absolute; top: 0.75rem; right: 1.1rem; transform: rotate(-4deg); padding: 0.1rem 0.6rem; border: 2px solid var(--color-sea); color: var(--color-sea); font-weight: 700; letter-spacing: 0.06em; }
+@media (max-width: 480px) {
+  .slip { padding: 1.1rem 1.1rem 1.2rem; }
+  .slip dl { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .slip dt { margin-top: 0.55rem; }
+  .slip__stamp { position: static; display: inline-block; margin: 0 0 0.75rem; transform: rotate(-3deg); }
+}
+
+/* --- 06 Supply Alert & Forecast ---------------------------------------- */
+/* The ticket: the alert as a docket torn off a pad */
+.ticket { max-width: 34rem; margin: var(--space-8) 0; padding: 1rem 0 0.9rem; border-top: 2px dashed var(--color-ink); border-bottom: 2px dashed var(--color-ink); font-family: var(--font-mono); font-size: 0.8125rem; line-height: 1.55; }
+.ticket__what { margin: 0 0 0.8rem; font-weight: 700; }
+.ticket dl { display: grid; grid-template-columns: 4.25rem minmax(0, 1fr); margin: 0; }
+.ticket dt, .ticket dd { margin: 0; padding: 0.45rem 0; border-top: 1px dotted var(--color-salt); }
+.ticket dt { color: var(--color-muted); }
+.ticket__date { margin: 0; padding-top: 0.6rem; border-top: 1px dotted var(--color-salt); font-size: 0.75rem; color: var(--color-muted); }
+
+/* --- 07 Career & Industry ---------------------------------------------- */
+/* The ledger: pay set out as in an account book, the money in its own ruled column */
+.ledger { width: 100%; border-collapse: collapse; margin: var(--space-8) 0; border-top: 2px solid var(--color-ink); border-bottom: 2px solid var(--color-ink); font-size: 0.9375rem; }
+.ledger th { padding: 0.5rem 0.7rem; border-bottom: 1px solid var(--color-ink); text-align: left; font-family: var(--font-mono); font-size: 0.75rem; font-weight: 400; color: var(--color-muted); }
+.ledger td { padding: 0.5rem 0.7rem; border-bottom: 1px solid var(--color-border); vertical-align: top; }
+.ledger th:first-child, .ledger td:first-child { padding-left: 0; }
+.ledger th:nth-child(2), .ledger td:nth-child(2) { border-left: 1px solid var(--note-warning-border); border-right: 1px solid var(--note-warning-border); font-family: var(--font-mono); white-space: nowrap; }
+.ledger td:nth-child(3) { font-size: 0.8125rem; color: var(--color-muted); }
+@media (max-width: 600px) {
+  .ledger, .ledger tbody { display: block; }
+  .ledger thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .ledger tr { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 0.75rem; padding: 0.55rem 0; border-bottom: 1px solid var(--color-border); }
+  .ledger tbody tr:last-child { border-bottom: 0; }
+  .ledger td { display: block; padding: 0; border: 0; }
+  .ledger td:nth-child(2) { padding-left: 0.75rem; border: 0; border-left: 1px solid var(--note-warning-border); text-align: right; }
+  .ledger td:nth-child(3) { grid-column: 1 / -1; margin-top: 0.15rem; }
+}
+
+/* --- 08 Galley Operations ---------------------------------------------- */
+/* The ticks: the list you work down with a pen, grouped by where you stand */
+.ticks { list-style: none; margin: var(--space-8) 0; padding: 0; border-bottom: 2px solid var(--color-ink); }
+.ticks > li { position: relative; margin: 0; padding: 0.55rem 0 0.55rem 2rem; border-top: 1px solid var(--color-border); }
+.ticks > li::before { content: ""; position: absolute; left: 0.1rem; bottom: auto; top: 0.8rem; width: 0.95rem; height: 0.95rem; border: 1.5px solid var(--color-ink); border-radius: 2px; }
+.ticks > li.ticks__stage { margin-top: 0.9rem; padding-top: 0.6rem; border-top: 2px solid var(--color-ink); }
+.ticks > li.ticks__stage:first-child { margin-top: 0; }
+.ticks > li.ticks__stage::before { top: 2.15rem; }
+.ticks__when { display: block; margin-bottom: 0.2rem; font-family: var(--font-mono); font-size: 0.75rem; line-height: 1.5; color: var(--color-sea); }
+
+/* --- 09 Port Call ------------------------------------------------------ */
+/* The chart: what you came ashore for, where it is, when it is open */
+.chart { width: 100%; border-collapse: collapse; margin: var(--space-8) 0; border-top: 2px solid var(--color-ink); font-size: 0.9375rem; }
+.chart th { padding: 0.5rem 0.8rem 0.5rem 0; border-bottom: 1px solid var(--color-ink); text-align: left; font-family: var(--font-mono); font-size: 0.75rem; font-weight: 400; color: var(--color-muted); }
+.chart td { padding: 0.65rem 0.8rem 0.65rem 0; border-bottom: 1px solid var(--color-border); vertical-align: top; }
+.chart td:first-child { width: 6.5rem; font-family: var(--font-mono); font-size: 0.8125rem; color: var(--color-sea); }
+.chart td:nth-child(2) { font-weight: 600; }
+.chart td:nth-child(3) { font-family: var(--font-mono); font-size: 0.8125rem; }
+@media (max-width: 700px) {
+  .chart, .chart tbody, .chart tr, .chart td { display: block; }
+  .chart thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .chart tr { padding: 0.75rem 0; border-bottom: 1px solid var(--color-border); }
+  .chart td { width: auto; padding: 0; border: 0; }
+  .chart td:first-child { width: auto; margin-bottom: 0.15rem; }
+  .chart td:nth-child(3) { margin: 0.15rem 0; }
+  .chart td:empty { display: none; }
+}
+
+/* --- 10 Equipment Review ----------------------------------------------- */
+/* The verdict: one stamped line per board, then what was measured */
+.verdict { margin: var(--space-8) 0 var(--space-6); border-top: 2px solid var(--color-ink); }
+.verdict p { position: relative; margin: 0; padding: 0.75rem 0 0.75rem 4.6rem; border-bottom: 1px solid var(--color-border); }
+.stamp { position: absolute; left: 0; top: 0.78rem; transform: rotate(-4deg); padding: 0.05rem 0.45rem; border: 2px solid var(--color-sea); font-family: var(--font-mono); font-size: 0.8125rem; font-weight: 700; letter-spacing: 0.06em; color: var(--color-sea); }
+.stamp--skip { border-color: var(--note-warning-border); color: var(--note-warning-border); }
+.tested { width: 100%; border-collapse: collapse; margin: var(--space-6) 0 var(--space-8); font-size: 0.875rem; }
+.tested th { padding: 0.5rem 0.8rem 0.5rem 0; border-bottom: 1px solid var(--color-ink); text-align: left; font-family: var(--font-mono); font-size: 0.75rem; font-weight: 400; color: var(--color-muted); }
+.tested td { padding: 0.55rem 0.8rem 0.55rem 0; border-bottom: 1px solid var(--color-border); vertical-align: top; }
+.tested td:not(:first-child) { font-family: var(--font-mono); font-size: 0.8125rem; }
+@media (max-width: 700px) {
+  .tested, .tested tbody, .tested tr, .tested td { display: block; }
+  .tested thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .tested tr { padding: 0.7rem 0; border-bottom: 1px solid var(--color-border); }
+  .tested td { padding: 0; border: 0; }
+  .tested td:first-child { margin-bottom: 0.3rem; font-weight: 600; }
+  .tested td:not(:first-child) { display: grid; grid-template-columns: 9.5rem minmax(0, 1fr); column-gap: 0.5rem; }
+  .tested td:not(:first-child)::before { content: attr(data-h); color: var(--color-muted); }
+}
+
+/* --- 11 Weekly Brief --------------------------------------------------- */
+/* The log: the week entered item by item, as in a ship's log */
+.log { margin: var(--space-8) 0; padding: 0; border-top: 2px solid var(--color-ink); }
+.log dt { margin: 0; padding: 0.85rem 0 0.2rem; font-family: var(--font-serif); font-size: var(--text-lg); line-height: 1.25; }
+.log dd { margin: 0; padding: 0 0 0.9rem; border-bottom: 1px solid var(--color-border); }
+
+/* --- 12 Essay ---------------------------------------------------------- */
+/* The essay keeps a plain page and one sentence set apart */
+.pull { margin: var(--space-8) 0; padding: 1.1rem 0; border-top: 1px solid var(--color-ink); border-bottom: 1px solid var(--color-ink); font-family: var(--font-serif); font-style: italic; font-size: var(--text-lg); line-height: 1.35; }

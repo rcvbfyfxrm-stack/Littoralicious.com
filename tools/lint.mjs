@@ -6,6 +6,12 @@
 // words, headline rules, the opening payoff (.summary-box), the scannable spine
 // (<mark>), unsourced claims, ~150-word focus runs, and British cooking spelling.
 //
+// Pages built on the rebuilt templates (2026-12-28) link assets/css/notebook.css.
+// On those pages the opening device may be any of the notebook set, the 150-word
+// rule gives way to a paragraph-length rule, and four "authentic, and not AI"
+// tells are checked: dashes, a claim to have tested, a second box, a citation
+// in brackets.
+//
 // What it deliberately does NOT judge: the soul of a piece — the three pillars,
 // the "tired chef at 11 PM" test, "close on one thing". Those stay a human read.
 // This narrows that bottleneck to real editorial judgement; it never replaces it.
@@ -104,10 +110,15 @@ function lintArticle(a) {
   // (founder rule 2026-08-25): the Study Decoded pays off with its Citation Card, the Supply Alert with
   // its Signal Board, the Weekly Brief with the Since-last-week note, the ingredient piece with the
   // specimen case. So: accept ANY locked payoff device, as long as it lands inside the first ~150 words.
-  const PAYOFF = /<div\s+class="(sous|article-toc|summary-box|signal-board|citation-card|forecast-scorecard|glance|id-card|note)\b/i;
+  const PAYOFF = /<(?:div|dl|ol|ul|table)\s+class="(sous|article-toc|summary-box|signal-board|citation-card|forecast-scorecard|glance|id-card|note|slip|specimen-tag|steps|chronicle|ticket|ledger|ticks|chart|verdict|log)\b/i;
+  // The rebuilt templates link the notebook stylesheet. The Essay (12) opens on a plain paragraph by design.
+  const NOTEBOOK = /assets\/css\/notebook\.css/.test(html);
+  const ESSAY = NOTEBOOK && /^essay$/i.test(a.subtag || "");
   const openBody = body.replace(/<!--[\s\S]*?-->/g, " ");
   const payoffAt = openBody.search(PAYOFF);
-  if (payoffAt < 0) {
+  if (ESSAY) {
+    // the answer is the first paragraph; nothing to check mechanically
+  } else if (payoffAt < 0) {
     W(`no opening payoff device — the focus law's payoff-up-top (a promise box, or the template's own: Signal Board, Citation Card, specimen case, Since-last-week)`);
   } else {
     const wordsBefore = (text(openBody.slice(0, payoffAt)).match(/\S+/g) || []).length;
@@ -116,19 +127,43 @@ function lintArticle(a) {
   }
 
   // 7) The scannable spine — at least one <mark>/highlight. WARN.
-  if (!/<mark\b/i.test(body) && !/class="highlight"/i.test(body))
+  if (!ESSAY && !/<mark\b/i.test(body) && !/class="highlight"/i.test(body))
     W(`no <mark> / highlight — build the skim-path (boxes + marks + h2s = the whole argument)`);
 
   // 8) Focus runs — ~150 words of unbroken prose before a visual beat. WARN.
   // Locked visual blocks (DESIGN-LOCK) count as beats too — glance/id-card/citation-card/… re-grab the eye exactly like a note.
-  const BEAT = /<(h2|h3|h4|blockquote|ul|ol|li|table|thead|tbody|tr|td|th|caption|dl|dt|dd|img|figure|hr|pre|details|summary|nav)\b|<div\s+class="(note|sous|payslip|summary-box|divider|identity|pairing|stat|at-a-glance|science|glance|id-card|citation-card|register-ladder|heritage-timeline|heritage-arrow|cook-this-port|galley-plan|signal-board|forecast-scorecard|article-toc|article-sources|pair-cards|tiles|fold|tw-|pc-|three-berths|tb-col|pfold|verdict|lab-|tq-)/gi;
+  const BEAT = /<(h2|h3|h4|blockquote|ul|ol|li|table|thead|tbody|tr|td|th|caption|dl|dt|dd|img|figure|hr|pre|details|summary|nav)\b|<div\s+class="(note|sous|payslip|summary-box|divider|identity|pairing|stat|at-a-glance|science|glance|id-card|citation-card|register-ladder|heritage-timeline|heritage-arrow|cook-this-port|galley-plan|signal-board|forecast-scorecard|article-toc|article-sources|pair-cards|tiles|fold|tw-|pc-|three-berths|tb-col|pfold|verdict|lab-|tq-|slip|ticket)|<p\s+class="(onboard|pull|legend|checked|hand)\b/gi;
   // The closing reference strip is a list of citations, not prose — leave it out of the focus-run count.
   const proseBody = body.replace(/<div\s+class="article-sources">[\s\S]*?<\/div>/gi, " ");
   const chunks = proseBody.replace(BEAT, "\u0000$&").split("\u0000"); // NUL as the beat separator (was a raw NUL byte; escaped so the file stays text)
   let longRuns = 0;
+  if (NOTEBOOK) {
+    // The notebook page is plain prose under headings that state their content. The measure is the paragraph.
+    for (const m of proseBody.matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>/gi)) {
+      const words = (text(m[1]).match(/\S+/g) || []).length;
+      if (words > 130 && longRuns < 3) { longRuns++; W(`a paragraph of ~${words} words — split it (130 at most on a rebuilt template)`); }
+    }
+  } else
   for (const ch of chunks) {
     const words = (text(ch).match(/\S+/g) || []).length;
     if (words > 150 && longRuns < 3) { longRuns++; W(`~${words} words of unbroken prose before a visual beat — one hook per ~150 words`); }
+  }
+
+  // 9) Authentic, and not AI (founder, 2026-12-28) — rebuilt templates only. WARN.
+  if (NOTEBOOK) {
+    const dashes = (prose.match(/\u2014|\s\u2013\s/g) || []).length;
+    if (dashes > 2) W(`${dashes} dashes in the prose — two at most on a rebuilt template`);
+    const claim = /\b(tested at sea|we tested|in our galley|our own test)\b/i.exec(prose);
+    if (claim) W(`"${claim[0]}" — a test is claimed only where Arnaud ran it and said so: ${around(prose, claim.index)}`);
+    const boxes = (body.replace(/<!--[\s\S]*?-->/g, " ").match(/<div\s+class="note\b/gi) || []).length;
+    if (boxes > 1) W(`${boxes} boxes — a rebuilt template carries one, the move`);
+    // a bracket that holds only a date ("(June 2022)", "(21 December 2021)") is a date, not a citation
+    const DATE_ONLY = /^\((?:\d{1,2} )?(?:January|February|March|April|May|June|July|August|September|October|November|December|Spring|Summer|Autumn|Winter),? (?:19|20)\d\d\)$/;
+    const cites = (prose.match(/\((?:[A-Z][^()]{2,60}?(?:19|20)\d\d[^()]{0,30})\)/g) || []).filter(c => !DATE_ONLY.test(c));
+    if (cites.length) W(`${cites.length} citation(s) in brackets — name the source in the sentence or use a numbered marker: ${cites.slice(0, 2).join("  ·  ")}`);
+    if (/:/.test(a.title)) W(`headline has a colon — on a rebuilt template the title is one plain statement: "${a.title}"`);
+    if (/<div\s+class="sous"/i.test(body) && !/^(technique|study decoded|gear review|equipment review)$/i.test(a.subtag || ""))
+      W(`a sous-chef line on "${a.subtag || "?"}" — it belongs to Technique, Study Decoded and Equipment Review only`);
   }
 
   return { E: errs, W: warns };

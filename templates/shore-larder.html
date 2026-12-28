@@ -2,6 +2,7 @@
 <html lang="en" data-theme="light">
 <head>
 {{HEAD}}
+    <link rel="stylesheet" href="../assets/css/notebook.css">
 </head>
 <body>
 
@@ -38,210 +39,86 @@
 
             <div class="article__content container" style="max-width: 78ch; margin: 0 auto; padding: var(--space-8) var(--space-4);">
 
-                <!-- BODY:BEGIN — Template 01, INGREDIENT PROFILE (file/slug shore-larder; category label: Ingredients): the fast, warm FIELD PROFILE of one ingredient. IDENTITY (META-PROMPT grid): PROMISE = the fast, warm field profile · OPENING REGISTER = THE SPECIMEN CASE, first thing on the page (the sketch on the glass, the Latin name as its label, the name and the origin folded inside), then THE TASTE — NO scene-setting line above it (founder, 2026-09-01: "never put this part: 0540, the dry store…"); the intro IS the history, one click deep · SIGNATURE = the specimen case + the pairing cards + the galley tiles · PRO-HOOK = The Blind Spot opening The Science, plus one brigade-test number in the glance · FORBIDDEN = a promise box; a Cook's Reason box (warmth runs through the prose); a Stories section (tales sit inline or behind a click on the word); a Quick Reference card; a Galley Batch Prep box UNLESS the procedure is genuinely something a pro would not know; a second stat grid; repeating any fact twice. LEARNING CONTRACT: three verified facts a ten-year pro doesn't know — one in the glance, one in The Blind Spot, one free. CONCISION LAW: say it once — clear, direct, efficient, no lost substance. Target 6-9 min.
-     SPINE (founder-revised 2026-09-05): THE SOUS-CHEF LINE (the first block on the page, on every template) → THE SPECIMEN CASE, OPEN by default so the reader can start reading before unfolding anything (founder, 2026-09-05: "have the intro of the article not folded in, so people can start the lecture before to unfold"), opening the piece (details.fold.fold--specimen — the sketch on the glass; the Latin name + a one-line hint as the label; inside: THE NAME, then THE ORIGIN around one note--key) → THE TASTE ("In the mouth", always visible, closing on what it does in the hand) → SUM-UP (outside the case) → the old habit, teased, into #science → The Science (THE FOUR NUMBERS at its top, then the Blind Spot and the chemistry) → The Pairings (cards, four registers, 2–5 ingredients each) → Galley Intel (the carreaux tile field) → How to Buy (varieties, provenance, The Clean Way, the signals, the rejection rule) → the printable ingredient card → Sources, folded. NO closing "one thing" box: the sous-chef line at the top is the takeaway. NEVER hand-roll a card. -->
+                <!-- READER RULES (founder, 2026-08-26): every rare word carries a click definition, span.term with data-def; concision is law. No contents list: the template's own device opens the page. -->
+<!-- BODY:BEGIN — Template 01, INGREDIENT PROFILE (file shore-larder), rebuilt 2026-12-28 (founder: "more unique, more direct, less long, more clear… the bible of yacht chefs… keeping kind of notebook feeling"). ONE ingredient: what to buy, how to keep it, how to use it, and what the trade has wrong about it. Reference build: articles/bay-leaf.html. SPINE: the specimen label · the sketch · what to buy and how to keep it · where the flavour sits · the form to buy and what processing does to it · how to use it · the belief the dock repeats, checked · the look-alikes and namesakes · sources, folded. BUDGET: 1,600 words of prose at most; the label, the tables and the sources are extra. IDENTITY: OPENING = the specimen label, then the order to give the supplier · SIGNATURE = the specimen label, the only double-ruled herbarium label in the publication, beside the pen sketch · PRO-HOOK = the blind spot: what most professionals have wrong about this everyday ingredient, with the paper that shows it · FORBIDDEN = a sous-chef line (it belongs to templates 02, 04 and 10); a fold around anything but the sources; pairing cards, tiles or a stat grid; a remedy claim the trials cannot carry; a history section (one dated fact where it explains the kitchen, otherwise the piece is Heritage, 03); a recipe for a dish (Recipe Blueprint, 05). -->
+<!-- AUTHENTIC, AND NOT AI (founder, 2026-12-28: "make all authentic and doest read AI"). True only: every name, number, date and quote comes from a source read today, or from Arnaud. Never write "I", "we tested" or "tested at sea" for him. Plain sentences. At most two dashes in the whole piece. No list of three for rhythm. No turn of the kind "it is not this, it is that", and no paired slogan. A heading says something about its section; it never names the slot ("Ten minutes of hard boil bind the oil into the broth", never "The Mechanism"). No line under a heading, no numbers between sections, no contents list, no pull-quote box, no closing takeaway. The title is one plain statement a chef could repeat, with no colon, question or exclamation mark. A fact that needs a source names it in the sentence or takes a numbered marker; never an author and year in brackets. Say each thing once. SHORT IS THE RULE: the budget above is a ceiling. A longer piece is written only on a special topic Arnaud has named. -->
 
-<!-- NO ENCOUNTER, NO SCENE LINE (founder rule 2026-09-01: "never put this part: 0540, the dry store. A 250 g export bag from İzmir on the bench…"). The snap, the crack, the smell of breaking it open close the taste, further down — never above it.
-     THE ONE THING THAT MAY SIT ABOVE THE CASE (founder rule 2026-09-05): the sous-chef line. It is not a scene line — it is the payoff, the sentence the whole piece exists to earn, and it opens every template in the publication now. Atmosphere above the case stays banned; the answer does not. Decided, not drifted. -->
+<!-- THE SPECIMEN LABEL. The signature. Eight rows at most, each a fact a chef uses at the supplier or in the store. "best form" is the order to give. "never" is the one mistake. Leave a row out when no source supports it. -->
+<dl class="specimen-tag">
+    <dt>name</dt><dd>[Kitchen name]</dd>
+    <dt>latin</dt><dd><em>[Genus species]</em></dd>
+    <dt>best form</dt><dd>[The form and grade to order]</dd>
+    <dt>source</dt><dd>[Where it really comes from, with the share if a source gives one]</dd>
+    <dt>keeps</dt><dd>[How to store it]</dd>
+    <dt>dose</dt><dd>[A working quantity, per litre or per kilo]</dd>
+    <dt>look-alike</dt><dd>[What it is confused with, and how to tell]</dd>
+    <dt>never</dt><dd>[The one mistake]</dd>
+</dl>
 
-<!-- THE SPECIMEN CASE (founder rule 2026-09-01) — the intro's fold, and THE FIRST THING ON THE PAGE, with the SKETCH ON THE GLASS: a herbarium sheet under its pane. Closed, it is the ingredient's whole identity in one glance — the Latin name, a one-line hint naming the four hooks inside (the word, the family, the origin, the dock), the drawing with its buyer's caption, and the "+". Open, it carries THE NAME and THE ORIGIN; the reader who wants the pot walks past, the reader who wants the story clicks. The taste and the sum-up NEVER go inside it. Markup is locked (DESIGN-LOCK.md): details.fold.fold--specimen > summary > [span > fold__title + fold__hint] + fold__art [svg + fold__caption] + fold__chev, then fold__body. -->
-<details class="fold fold--specimen" open>
-    <summary>
-        <span><span class="fold__title">[Genus species]</span><span class="fold__hint">[One line, four hooks — the name, the family, the origin, the dock — each a beat inside the case.]</span></span>
-        <!-- SPECIMEN SKETCH — the ingredient's own mark, Volta/galley-sketch register: one inline hatched black-ink drawing, ~200px, on the glass. Form-following hatch on the shaded half, cross-hatch darks at the base, contour in pure #0a0a0a, NO grey, NO labels or digits inside the drawing, a short horizontal hatch patch for the ground shadow, hand-wobble via the inline feTurbulence filter, transparent ground. Anything behind must be CLIPPED OUT of the foreground silhouette — a transparent drawing cannot wipe with paper colour. Build: scratchpad/sketch.py (the proof-sheet generator ported to Python); reference sheet _pencil-art/galley-sketches/. -->
-        <span class="fold__art">[inline SVG sketch — generated, not hand-written]<span class="fold__caption">[one line: what the drawing shows a buyer to look for]</span></span>
-        <span class="fold__chev"></span>
-    </summary>
-    <div class="fold__body">
-        <!-- THE NAME — the word and where it comes from; the other names and WHY they exist (a port, a mistake, a trade); the family, and the one thing the kinship tells a cook. Never invent a folk etymology. Rare words carry data-def; a name with a story carries data-kind="story". -->
-        <p>[The name and where the word comes from. The other names and the reason they exist. The family, and what the kinship tells a cook — with the look-alike that shares the look but not the safety.]</p>
-        <!-- THE ORIGIN — two short paragraphs around one note--key: wild origin and earliest dated evidence; the fact a tired chef remembers lives in the note, said ONCE and never pre-stated in the prose. Tales go behind a click on the word (data-kind="story"), never in a section of their own. -->
-        <p>[Wild origin, first gathering, earliest dated evidence — one traceable fact per claim.]</p>
-        <div class="note note--key"><p>[The one arresting, sourced origin fact.]</p></div>
-        <!-- THE THREE VOICES — MANDATORY, and it sits HERE: inside the case, directly after the box (founder rule 2026-09-05). Three claims about the same ingredient in one breath, in this order: what the dock says (the trade's working belief), what tradition says (the grandmother's move, the nonna's habit), and what the science says — which is usually the opposite of one or both, and usually less flattering. It carries the status flip too: the named figure or book that turned its standing, and the form it holds on your dock now. Link the science clause into #science; the answer, honest either way, is settled down there. The founder's own model, kept as the calibration:
-             "The dock says the tin is what you open when the market is shut, and every nonna scoops the seeds over the side before the sauce goes on. The science says the opposite of both, and is less kind to the tomato's reputation as a medicine." -->
-        <p>[The dock says [the trade's belief], and [tradition's move, named — whose hands, which region]. <a href="#science">The science says [what it actually shows]</a>, [and what that costs the ingredient's reputation]. [The named figure or book that turned its standing, and the form it holds on your dock today.]]</p>
-    </div>
-</details>
+<!-- THE SKETCH. The pen drawing from _pencil-art/galley-sketches/sketch.py, with one caption that says what to look for on the real thing. No stock photograph. Delete the figure when there is no drawing yet. -->
+<figure class="specimen">
+    [inline svg from the sketch generator]
+    <figcaption>[What to look for, out of the bag.]</figcaption>
+</figure>
 
-<!-- THE TASTE — MANDATORY and always visible, directly under the case: the flavour in the mouth before any number. Two to four sentences, opening bold "In the mouth:" — attack, middle, finish; bitterness, astringency or texture where they matter; what it does to the food around it (the intro's one <mark>); fresh against dried where they differ. CLOSE ON THE HAND (founder rule 2026-08-26): the last line is what the ingredient does when you break, snap, crush or cut it open — the sound and the smell it releases. That beat belongs HERE, NEVER up in the encounter. -->
-<p><strong>In the mouth:</strong> [attack &mdash; middle &mdash; finish; what it does to the pot; fresh against dried]. [And what it does in the hand: the snap, the crack, the cut &mdash; and the smell that comes off it.]</p>
+<p>[What to buy, in what pack, and how to keep it: the order a chef gives the supplier, with the one phrase to remember <mark>marked</mark>. Then what it does in the pot, in one sentence.]</p>
 
-<!-- THE SUM-UP — the opener of every template since 2026-08-26 (the promise box is retired): every section below with a one-line description, so the reader clicks to what they came for. It sits AFTER the taste and OUTSIDE the case — never inside it, or the map disappears. -->
-<div class="article-toc">
-    <p class="article-toc__title">In this piece</p>
-    <ol>
-        <li><a href="#science">The Science</a><span class="article-toc__desc">[the numbers, the blind spot, the mechanism]</span></li>
-        <li><a href="#pairings">The Pairings</a><span class="article-toc__desc">[the classics, the shared-molecule surprises, the one from the shore]</span></li>
-        <li><a href="#galley">Galley Intel</a><span class="article-toc__desc">[the ideas, the dose, the locker]</span></li>
-        <li><a href="#buy">How to Buy</a><span class="article-toc__desc">[the varieties, where it really comes from, the clean way, the rejection rule]</span></li>
-    </ol>
+<h2>[Where the flavour sits and what carries it, as a statement]</h2>
+<p>[What it tastes and smells of, in kitchen words.]</p>
+<p>[The compounds behind each note, with their share as the papers print it and a marker for each source<sup class="ref" data-kind="source" data-word="[Author YEAR]" data-def="[Full citation, and the exact figures the source supplies.]"></sup>. Define a rare word where it first appears: <span class="term" data-def="[one or two plain lines]">the word</span>.]</p>
+<p>[What that means at the stove: what dissolves it, what drives it off, when to add it.]</p>
+
+<h2>[The form to buy and what drying, freezing or grinding does to it, as a statement]</h2>
+<p>[The blind spot: the habit most kitchens have, and the measurement that contradicts it, with its source.]</p>
+<p>[How to judge quality by eye, hand and nose. The grades and their trade names.]</p>
+<p>[Where it comes from and who handles it between the grower and the galley, with the figures a named source gives.]</p>
+<!-- ON BOARD. The one fixed place for what changes on a yacht: the store, the pass, the passage, the port. Use it ONLY when something true and specific follows from the piece; otherwise delete the line. Never general advice.
+<p class="onboard"><span class="onboard__tag">On board.</span> [One or two sentences.]</p>
+-->
+
+<h2>[How to use it, as an order]</h2>
+<p>[When it goes in, and with what.]</p>
+<!-- One table, only when there are preparations with a quantity, a heat and a time. Otherwise delete it. -->
+<table class="data-table">
+    <thead><tr><th>Into</th><th>Quantity</th><th>Heat and time</th></tr></thead>
+    <tbody>
+        <tr><td>[250 g butter]</td><td>[6 leaves, cracked in half]</td><td>[60 &deg;C for 40 minutes, strain]</td></tr>
+    </tbody>
+</table>
+<p>[Name] pairs with:</p>
+<ul>
+    <li><strong>[Two to four ingredients.]</strong> [Why they work together, in one or two sentences. Five entries at most.]</li>
+</ul>
+<!-- THE ONE BOX. A use in the galley a professional may not know, with its quantities. Delete it when there is none. -->
+<div class="note note--action" data-label="In the galley">
+    <p>[The move, with its numbers.]</p>
 </div>
 
-<!-- THE BRIDGE — one line from the sum-up into the science. The old habit itself now lives in THE THREE VOICES inside the case (moved there 2026-09-05), so do NOT tell it twice: this line only carries the reader across. Where another Littoralicious piece is genuinely the same subject, link it here or in a card — subtly, in the run of the sentence, never a "related articles" list. -->
-<p>[One line carrying the reader from the map into the mechanism.]</p>
+<h2>[The belief the dock repeats, corrected, as a statement]</h2>
+<p>[What is said, and what the record or the paper shows.]</p>
+<p>[If there is a dangerous look-alike: what it is, what it contains, how many cases a source reports.]</p>
+<!-- The look-alike table. Delete it when there is no look-alike. -->
+<table class="data-table">
+    <thead><tr><th></th><th>[This ingredient]</th><th>[The look-alike]</th></tr></thead>
+    <tbody>
+        <tr><td>[Stalk]</td><td>[red]</td><td>[green]</td></tr>
+    </tbody>
+</table>
+<p>[Is it a remedy? What the trials in people show, how many people, who ran them. If the evidence is weak, say so in those words and stop.]</p>
 
-<div class="divider"><span class="divider__text">Why It Works</span></div>
+<h2>[The other things sold under the name, as a statement]</h2>
+<p>[Each namesake: its Latin name, what it tastes of, whether it can stand in, and at what quantity.]</p>
 
-<!-- THE SCIENCE — the four numbers first (this is the ONLY stat grid in the piece; it moved here from the intro on 2026-08-26 because the numbers only mean anything beside the mechanism), then the Blind Spot, then the chemistry, ending bold on the move. -->
-<h2 id="science">The Science: [The Mechanism / Why It Works]</h2>
-<p class="kicker">[the numbers, then the mechanism that makes them matter]</p>
-
-<!-- VITAL SIGNS — locked .glance, 4 cells, real sourced numbers: concentration, the temperature that frees it, the temperature that wrecks it, how fast it fades — or a truer vital sign (season window, price per kg). Delete a cell rather than print 000. At least ONE must pass the brigade test. -->
-<div class="glance">
-    <div class="glance__cell"><span class="glance__num">00%</span><span class="glance__label">Key compound, by mass</span></div>
-    <div class="glance__cell"><span class="glance__num">00&deg;C</span><span class="glance__label">Frees the flavour</span></div>
-    <div class="glance__cell"><span class="glance__num">000&deg;C</span><span class="glance__label">Destroys it past</span></div>
-    <div class="glance__cell"><span class="glance__num">00 d</span><span class="glance__label">Storage half-life</span></div>
-</div>
-
-<!-- THE BLIND SPOT — MANDATORY pro-hook. One verified claim most working chefs have wrong; <mark> the jolt; the named source in the same beat. -->
-<div class="note note--science" data-label="The Blind Spot"><p>[The counter-intuitive, sourced fact: <mark>the clause a ten-year chef rereads</mark> — stated flat, with the named source.]</p></div>
-
-<p>Here is the chemistry that proves it:</p>
-
-<div class="science-box">
-    <div class="science-box__label">The Chemistry</div>
-    <div class="science-box__title">[What is in it, and why it behaves as it does]</div>
-    <div class="science-box__content">
-        <ul>
-            <li><strong>[Compound / form]</strong> &mdash; [reaction or property, mechanism, source].</li>
-            <li><strong>[Compound / form]</strong> &mdash; [one line].</li>
-            <li><strong>[Compound / form]</strong> &mdash; [one line].</li>
-        </ul>
-    </div>
-</div>
-
-<p>[The single biggest scientific point in plain language. <strong>End bold on the one-sentence mechanism a chef can act on — compound, temperature, what changes.</strong>]</p>
-
-<!-- IS IT A REMEDY? (founder rule 2026-08-26) — every ingredient carries a health claim or a folk cure; settle it here, in a short beat, and never inflate it. TWO halves, in this order: (1) what the human trials actually show, each with n, design, duration, journal and an honest strength line — and, where it applies, the DOSE GAP: the amount that moved the number against the amount a pot delivers; (2) the folk use that DOES hold up, if there is one, in a note--key labelled for it — the grandmother's hack the evidence confirms — followed by the HOW-TO-USE-IT note: where, how much, how often, and the honest limit. If neither half has real sourced content, cut the whole beat: absence beats a stretched claim. -->
-<h3>Is it a remedy?</h3>
-<p>[One line framing the two answers.]</p>
-
-<div class="note note--science" data-label="What the trials actually show">
-    <ul>
-        <li><strong>[What was measured]</strong> [finding with its number, n, design, duration, journal and year. <em>Strength: [tier] — [why].</em>]</li>
-        <li><strong>[The dose gap]</strong> [what a kitchen portion actually delivers against the trial dose — <mark>the clause that settles it</mark>.]</li>
-    </ul>
-</div>
-
-<p>[Bridge: the folk use that does hold up.]</p>
-
-<div class="note note--key" data-label="[The grandmother was right]"><p>[The traditional habit the evidence confirms, with the paper that confirms it.]</p></div>
-
-<!-- IF IT WORKS, SAY EXACTLY HOW TO USE IT (founder rule 2026-08-26). A benefit stated without its
-     method is a claim, not knowledge: whenever the remedy beat lands on something real, this note
-     follows it with WHERE it applies, HOW MUCH, HOW OFTEN, and THE HONEST LIMIT — what the evidence
-     does NOT cover, so nobody stretches it. If the honest answer is "don't" — the effective dose is a
-     supplement, not a seasoning — say that in the trials note above and delete this box. -->
-<div class="note note--action" data-label="How to use it that way"><ul>
-    <li><strong>Where:</strong> [the exact application — which food, which container, which moment].</li>
-    <li><strong>How much:</strong> [the amount, in the form that carries the effect].</li>
-    <li><strong>How often:</strong> [the interval, and the sign that it has stopped working].</li>
-    <li><strong>Its honest limit:</strong> [what the study conditions were, and what this therefore will not do].</li>
-</ul></div>
-
-<!-- OPTIONAL — THE SMART EXPLAINER: when THIS mechanism has a visible process (a set point, a phase change, an emulsion forming, a diffusion front), carry an interactive explainer here (three.js via CDN importmap; self-explanatory from a paused frame; Play button, never autoplay; motion lock). Reference build: _pencil-art/interactive/egg-explainer.html. If nothing visibly moves, SKIP. -->
-<!-- OPTIONAL — HEALTH EVIDENCE (ONLY when real): each claim ONE measured number on a PRIMARY peer-reviewed paper with an honest strength tier; otherwise leave DELETED. -->
-
-<div class="divider"><span class="divider__text">What Every Cuisine Found</span></div>
-
-<!-- THE PAIRINGS — cards, and FOUR REGISTERS (founder rule 2026-08-26). Each card names TWO TO FIVE ingredients, never more, and carries a .pair-card__reg chip:
-       · Traditional — what the old kitchens actually cook, with the reason it works.
-       · Modern — the same logic reworked for a plate served now.
-       · Compound — the SURPRISE: a partner that shares this ingredient's own molecules. Name the compound and the percentage in BOTH, each with its paper. This is the pro-hook of the section; two of these is right when the chemistry supports two.
-       · From the littoral — the coast's own answer, defensible and sourced; starred with pair-card--wild.
-     The pairing on the card, the reason on click. Never a table here. -->
-<h2 id="pairings">The Pairings: [Proven, Molecular, and One from the Shore]</h2>
-<p class="kicker">[two to five things on a card — the classics, the shared-molecule surprises, the one guests remember]</p>
-
-<div class="pair-cards">
-    <details class="pair-card"><summary><span class="pair-card__reg">Traditional</span><span class="pair-card__name">[Ingredient + 1–4 partners]</span><span class="pair-card__region">[Cuisine / region]</span></summary><div class="pair-card__body"><p>[Why it works — the reason, sourced.]</p></div></details>
-    <details class="pair-card"><summary><span class="pair-card__reg">Traditional</span><span class="pair-card__name">[Ingredient + partners]</span><span class="pair-card__region">[Region]</span></summary><div class="pair-card__body"><p>[Reason.]</p></div></details>
-    <details class="pair-card"><summary><span class="pair-card__reg">Modern</span><span class="pair-card__name">[Ingredient + partners]</span><span class="pair-card__region">[Where it comes from, reworked]</span></summary><div class="pair-card__body"><p>[The move, with its temperature or timing.]</p></div></details>
-    <details class="pair-card"><summary><span class="pair-card__reg">Compound</span><span class="pair-card__name">[Ingredient + the molecular twin + 1–3 carriers]</span><span class="pair-card__region">The shared-molecule surprise</span></summary><div class="pair-card__body"><p>[<mark>The shared molecule</mark>, its share of BOTH oils with a named paper each, and the dish that proves it.]</p></div></details>
-    <details class="pair-card pair-card--wild"><summary><span class="pair-card__reg">From the littoral</span><span class="pair-card__name">[Ingredient + shore partner + carrier]</span><span class="pair-card__region">[The coast it comes from]</span></summary><div class="pair-card__body"><p>[Reads wrong on paper, lands on the plate — the logic, with <mark>the surprise</mark> marked, and the sourced tradition behind it.]</p></div></details>
-</div>
-
-<!-- THE PAIRING WHEEL — one line after the cards, and only in a piece whose pairings were found by shared compounds: point the reader at the Pairing Wheel in the Spoon Lab, and say plainly that it is simmering, not ready. The link carries data-open-lab (opens the lab panel; without JS the href is a same-page anchor, so the reader stays put). Never promise a date. -->
-<div class="note note--quote" data-label="Still simmering"><p>[The one line that ties the cards to the map] &mdash; that map is becoming the <a href="#pairings" data-open-lab><strong>Pairing Wheel</strong></a> in the Spoon Lab: [the ingredient] in the middle, everything that shares a compound with it around the rim. It is not ready. It is simmering.</p></div>
-
-<div class="divider"><span class="divider__text">Tested at Sea</span></div>
-
-<!-- GALLEY INTEL — the carreaux tile field (founder rule 2026-08-26): every idea a tile, each with its own hue via the inline --t custom property, .tile--wide for the two or three that deserve the room. Concrete uses with the temperature and the reason (which compound, which fat), then the working tiles: dose, storage, provisioning. NO Galley Batch Prep box unless the procedure is genuinely something a pro would not know; NO Quick Reference card. Do not repeat a pairing here. -->
-<h2 id="galley">Galley Intel: [What to Do With It, and How It Keeps]</h2>
-<p class="kicker">[the one rule that runs every tile below]</p>
-
-<div class="tiles">
-    <div class="tile tile--wide" style="--t:#2d4a5e"><span class="tile__name">[The best idea]</span><span class="tile__how">[method, temperature, time — and why it works]</span></div>
-    <div class="tile" style="--t:#6f8a6a"><span class="tile__name">[Idea]</span><span class="tile__how">[one line]</span></div>
-    <div class="tile" style="--t:#a8664f"><span class="tile__name">[Idea]</span><span class="tile__how">[one line]</span></div>
-    <div class="tile" style="--t:#c4a35a"><span class="tile__name">[Idea]</span><span class="tile__how">[one line]</span></div>
-    <div class="tile" style="--t:#46618a"><span class="tile__name">[Idea]</span><span class="tile__how">[one line]</span></div>
-    <div class="tile tile--wide" style="--t:#7a6a8a"><span class="tile__name">[Idea worth the room]</span><span class="tile__how">[method and reason]</span></div>
-    <div class="tile" style="--t:#2d4a5e"><span class="tile__name">Dose</span><span class="tile__how">[the amounts, with the weight of a unit]</span></div>
-    <div class="tile" style="--t:#a8664f"><span class="tile__name">Storage &amp; buying at sea</span><span class="tile__how">[how it keeps, and where it is cheap]</span></div>
-</div>
-
-<!-- OPTIONAL — one inline note--quote for the myth or the medical fact that belongs beside the tiles. Only if it earns it. -->
-
-<div class="divider"><span class="divider__text">At the Dock</span></div>
-
-<!-- HOW TO BUY — last, because the reader now knows what it tastes of, what it does and what to make with it (founder rule 2026-08-26). Four beats, no repetition: (1) THE VARIETIES as cards, the same locked component as the pairings (delete for single-variety ingredients) — each card carries three beats in this order: FLAVOUR PROFILE (the compound named where it explains the difference), BEST FOR (the use it wins at, and the swap to refuse), and A LITTLE STORY (one or two sourced sentences of colour that appear NOWHERE else in the piece — never a second telling of the origin fold). The .pair-card__reg chip says what the thing IS ("The real one", "Not a Laurus", "A cinnamon relative"); (2) WHERE IT REALLY COMES FROM in prose — the real region against the label, the price band, what a yacht pays; (3) THE CLEAN WAY — what the trade may do to it (irradiation, fumigants, sprays, colour — sourced, with the law) and the most natural route (wild or organic certification, the form, the words on the label, the plant in a pot); (4) HOW TO BUY — 3-4 quality signals. Then the rejection rule. -->
-<h2 id="buy">How to Buy: [What to Look For]</h2>
-<p class="kicker">[most of the eating quality is decided here]</p>
-
-<div class="pair-cards">
-    <details class="pair-card"><summary><span class="pair-card__reg">[What it is]</span><span class="pair-card__name">[Named variety / cultivar &mdash; <em>Botanical name</em>]</span><span class="pair-card__region">[Where it grows]</span></summary><div class="pair-card__body">
-        <p><strong>Flavour profile:</strong> [concrete sensory profile — the compound named where it explains the difference].</p>
-        <p><strong>Best for:</strong> [the use it wins at — and the swap to refuse].</p>
-        <p>[A little story: one or two sourced sentences told nowhere else in the piece.]</p>
-    </div></details>
-
-    <details class="pair-card"><summary><span class="pair-card__reg">[What it is]</span><span class="pair-card__name">[Named variety / cultivar]</span><span class="pair-card__region">[Where it grows]</span></summary><div class="pair-card__body">
-        <p><strong>Flavour profile:</strong> [profile, one line].</p>
-        <p><strong>Best for:</strong> [best use].</p>
-        <p>[The little story.]</p>
-    </div></details>
-</div>
-
-<p>[Where it really comes from: the real top region against the label, the price band per kg, what a yacht pays through an agent — follow the money, once.]</p>
-
-<div class="note note--action" data-label="The Clean Way">
-    <ul>
-        <li><strong>What the trade may do to it:</strong> [the treatment, the law that allows it, the label word that reveals it — sourced].</li>
-        <li><strong>The most natural route:</strong> [wild-collected / certified organic and what that certification requires; the form to buy; the words on the label].</li>
-        <li><strong>The chef's own supply:</strong> [the plant in a pot, the market stall, the branch from the tree — where honest].</li>
-    </ul>
-</div>
-
-<div class="note note--action" data-label="How to Buy">
-    <ul>
-        <li><strong>[Form / grade]</strong> &mdash; [what it is, what it is good for, the quality signals to check].</li>
-        <li><strong>[Form / grade]</strong> &mdash; [description + buying signals].</li>
-        <li><strong>[Form / grade]</strong> &mdash; [description + buying signals].</li>
-    </ul>
-</div>
-
-<p>And the specimen you hand straight back:</p>
-<div class="note note--warning"><p>[The single rejection rule, and the look-alike to refuse.]</p></div>
-
-<!-- NO CLOSING "ONE THING" BOX (founder rule 2026-09-05) — the sous-chef line at the top is the takeaway. Do not restate it here; the piece ends on the card and the sources. -->
-
-<!-- THE PRINTABLE INGREDIENT CARD (founder rule 2026-09-05) — one A4 page of this ingredient for the galley wall: the drawing, the flavour profile, the cousin varieties, the pairings, the galley uses with dose and storage, the buying signals and the rejection rule, and the one or two stories that travel. Built from templates/ingredient-card.html and rendered to print/<slug>-ingredient-card.pdf. Delete this note only if no card exists yet for the piece. -->
-<div class="note note--action" data-label="Print the card">
-    <p>The whole ingredient on one page for the galley wall &mdash; <a href="../print/[slug]-ingredient-card.pdf" download>[Ingredient] &middot; ingredient card (PDF, A4)</a>.</p>
-</div>
-
-<p style="font-style: italic; color: var(--color-muted);">Tested at sea.</p>
-
-<!-- SOURCES, FOLDED (founder rule 2026-09-05). Keep the inner div.article-sources markup exactly as it is: the linter exempts that block by matching this opening tag, and nesting another div inside it would break the exemption. -->
+<!-- IN ARNAUD'S HAND. Optional. A note from his own galley, in his own words, dictated or typed by him. A drafting or rewriting routine NEVER fills this slot and never invents it: leave it out.
+<p class="hand">[His words only.]</p>
+-->
+<!-- SOURCES, FOLDED. One paragraph per source, in the order the piece uses them, numbered when the piece carries markers. Say what was read and when. Keep the inner div.article-sources exactly as it is: the linter exempts that block by this opening tag. -->
 <details class="fold fold--sources">
     <summary><span class="fold__title">Sources</span><span class="fold__chev"></span></summary>
     <div class="fold__body">
         <div class="article-sources">
             <strong>Sources</strong>
-            <p>[Author, "Title," <em>Journal</em>, vol(issue), year, DOI &middot; pipe-separated &middot; no "studies show" without a name.]</p>
+            <p>[Author or body. &ldquo;Title.&rdquo; <em>Publication</em>, date. DOI or page. What was read, and when.]</p>
         </div>
     </div>
 </details>

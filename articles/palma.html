@@ -50,6 +50,7 @@
     <link rel="stylesheet" href="/terroir/_assets/port-call/port-call.css">
     <link rel="stylesheet" href="/terroir/_assets/port-call/port-call-card.css">
     <link rel="stylesheet" href="/terroir/_assets/port-call/port-call-shell.css">
+    <link rel="stylesheet" href="../assets/css/notebook.css?v=26e72396">
 </head>
 <body>
 
@@ -88,43 +89,6 @@
 
                 <!-- BODY:BEGIN — Template 09, PORT CALL. Rebuilt 2026-09-08 on the supplier map: the twelve real venues now live in assets/js/port-call-palma-data.js and render as pins and cards, so the prose stops repeating addresses and hours. Coordinates geocoded from the published addresses against OpenStreetMap on 2026-09-08; several resolved on the venue name itself. Nothing invented — where a venue publishes no cut-off or minimum, the card says so. -->
 <!-- PROOF CSS, 28 Dec 2026: the new Port Call shape, kept inside this one draft so that no other page changes. On approval these rules move to the site stylesheet as new classes and this block is deleted. -->
-<style>
-/* The chart: what you came ashore for, where it is, when it is open */
-.chart { width: 100%; border-collapse: collapse; margin: var(--space-8) 0; border-top: 2px solid var(--color-ink); font-size: 0.9375rem; }
-.chart th { padding: 0.5rem 0.8rem 0.5rem 0; border-bottom: 1px solid var(--color-ink); text-align: left; font-family: var(--font-mono); font-size: 0.75rem; font-weight: 400; color: var(--color-muted); }
-.chart td { padding: 0.65rem 0.8rem 0.65rem 0; border-bottom: 1px solid var(--color-border); vertical-align: top; }
-.chart td:first-child { width: 6.5rem; font-family: var(--font-mono); font-size: 0.8125rem; color: var(--color-sea); }
-.chart td:nth-child(2) { font-weight: 600; }
-.chart td:nth-child(3) { font-family: var(--font-mono); font-size: 0.8125rem; }
-@media (max-width: 700px) {
-  .chart, .chart tbody, .chart tr, .chart td { display: block; }
-  .chart thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
-  .chart tr { padding: 0.75rem 0; border-bottom: 1px solid var(--color-border); }
-  .chart td { width: auto; padding: 0; border: 0; }
-  .chart td:first-child { width: auto; margin-bottom: 0.15rem; }
-  .chart td:nth-child(3) { margin: 0.15rem 0; }
-  .chart td:empty { display: none; }
-}
-/* On board: the one fixed place for what changes on a yacht */
-.onboard { margin: var(--space-6) 0; padding-left: var(--space-4); border-left: 3px double var(--color-sea); }
-.onboard__tag { font-family: var(--font-serif); font-style: italic; color: var(--color-sea); margin-right: 0.35em; }
-/* Proposal for every article, shown on this draft only: room between paragraphs, and a header that leaves the first phone screen to the article */
-.article__content > p { margin: 0 0 1em; }
-.article__content > h2 { margin: 1.9em 0 0.55em; }
-.article__content > ul:not([class]), .article__content > ol:not([class]) { margin: 0 0 1em; padding-left: 1.25rem; }
-.article__content > ul:not([class]) > li, .article__content > ol:not([class]) > li { margin-bottom: 0.35em; }
-@media (max-width: 600px) {
-  .masthead { padding: 0.7rem 0 0.6rem; }
-  .masthead__logo { font-size: 1.15rem; letter-spacing: 0.08em; }
-  .masthead__logo img { height: 26px !important; display: inline-block !important; vertical-align: -5px; margin: 0 0.45rem 0 0 !important; }
-  .masthead__tagline { display: none; }
-  .article__header { padding: 1.4rem var(--space-4) 1rem; margin-bottom: 1.25rem; }
-  .article__title { font-size: 1.85rem; margin-bottom: 0.7rem; }
-  .article__lede { font-size: 1.05rem; margin-bottom: 0.4rem; }
-  .article__content.container { padding-top: 0.25rem !important; }
-  .article__content > h2 { font-size: 1.6rem; line-height: 1.2; }
-}
-</style>
 
 <p>Settle whose card you are buying on before the boat is alongside. Mercapalma opens to professionals only, at 05:40 on Tuesdays and Fridays. The Llotja auctions fish from 04:30 to buyers who hold a food contract and a deposit, nine minutes on foot from the Moll Vell. Your route into that auction is the fishmonger at Mercat de Santa Catalina. The market trades Monday to Saturday, 07:00 to 15:00, and its fish stalls are closed on Mondays.</p>
 
